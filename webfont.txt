@@ -157,7 +157,7 @@ Latin-2 table), but the other vowels don't, in the Smith & Stutely book.  Is
 this a mistake?
 
   (7) The symbol <nsc/ is used for "N small capitals", used in
-pronunciations to represent the soun fo the nasal N in French words.
+pronunciations to represent the sound for the nasal N in French words.
 
   (8) A weak accent (when not in pronunciations) is symbolized by <prime/,
 the "minutes" (of a degree) symbol.  A strong accent is symbolized by
