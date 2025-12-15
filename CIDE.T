@@ -20225,10 +20225,10 @@ diverging at right angles; -- said of certain spicules of
 sponges.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>-in</ent><br/
+<p><ent>Tetrazin</ent><br/
 <ent>Tetrazine</ent><br/
 <mhw>{ <hw>Tet*raz"ine</hw> <pr>(?)</pr>, <pos>n.</pos> Also
-<hw>-in</hw> }</mhw>. <ety>[<ets>Tetrazo-</ets> +
+<hw>Tet*raz"in</hw> }</mhw>. <ety>[<ets>Tetrazo-</ets> +
 <ets>-ine</ets>.]</ety> <fld>(Chem.)</fld> <def>A hypothetical compound,
 <chform>C2H2N4</chform> which may be regarded as benzene with four
 <chform>CH</chform> groups replaced by nitrogen atoms; also, any of
@@ -59236,11 +59236,11 @@ vessel with tree banks, or tiers, of oars.</def><br/
 rhombic faces or sides.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>-rid</ent><br/
+<p><ent>Trisaccharid</ent><br/
 <ent>Trisaccharide</ent><br/
 <mhw><hw>Tri*sac"cha*ride</hw> <pr>(?)</pr>, <pos>n.</pos> Also
-<hw>-rid</hw></mhw>. <fld>(Chem.)</fld> <def>A complex sugar, as
-raffinose, yielding by hydrolysis three simple sugar
+<hw>Tri*sac"cha*rid</hw></mhw>. <fld>(Chem.)</fld> <def>A complex sugar,
+as raffinose, yielding by hydrolysis three simple sugar
 molecules.</def><br/
 [<source>Webster 1913 Suppl.</source>]</p>
 

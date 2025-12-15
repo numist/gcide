@@ -29880,9 +29880,9 @@ an acid carbonate; -- sometimes called
 <altname>supercarbonate</altname>.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>-retted</ent><br/
+<p><ent>Bicarburetted</ent><br/
 <ent>Bicarbureted</ent><br/
-<mhw>{<hw>Bi*car"bu*ret`ed</hw> or <hw>-ret`ted</hw> }</mhw>
+<mhw>{<hw>Bi*car"bu*ret`ed</hw> or <hw>Bi*car"bu*ret`ted</hw> }</mhw>
 <pr>(<?/)</pr>, <pos>a.</pos> <ety>[Pref. <ets>bi-</ets> +
 <ets>carbureted</ets>.]</ety> <fld>(Chem.)</fld> <def>Containing two
 atoms or equivalents of carbon in the molecule.</def> <mark>[Obs. or
@@ -57849,14 +57849,14 @@ Brahmani.</def><br/
 also <asp>Brahmanee</asp>.]</altsp><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>ical</ent><br/
+<p><ent>Brahminical</ent><br/
 <ent>Brahminic</ent><br/
-<ent>-ical</ent><br/
+<ent>Brahmanical</ent><br/
 <ent>Brahmanic</ent><br/
-<mhw>{ <hw>Brah*man"ic</hw> <pr>(<?/)</pr>, <hw>-ic*al</hw>
-<pr>(<?/)</pr>, <hw>Brah*min"ic</hw> <pr>(<?/)</pr>, <hw>*ic*al</hw>
-<pr>(<?/)</pr>,}</mhw> <pos>a.</pos> <def>Of or pertaining to the
-Brahmans or to their doctrines and worship.</def><br/
+<mhw>{ <hw>Brah*man"ic</hw> <pr>(<?/)</pr>, <hw>Brah*man"ic*al</hw>
+<pr>(<?/)</pr>, <hw>Brah*min"ic</hw> <pr>(<?/)</pr>,
+<hw>Brah*min"ic*al</hw> <pr>(<?/)</pr>,}</mhw> <pos>a.</pos> <def>Of or
+pertaining to the Brahmans or to their doctrines and worship.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Brahminism</ent><br/

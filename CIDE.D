@@ -69852,11 +69852,11 @@ pulling one oar.</cd></cs><br/
 kind of rowing in which the rowers sit side by side in twos, a pair of
 oars being worked from each bank or thwart.</def></p>
 
-<p><ent>-barrelled</ent><br/
+<p><ent>Double-barrelled</ent><br/
 <ent>Double-barreled</ent><br/
 <mhw>{ <hw>Dou"ble-bar`reled</hw> <pr>(?)</pr>, <it>or</it>
-<hw>-bar`relled</hw> }</mhw>, <pos>a.</pos> <def>Having two barrels; --
-applied to a gun.</def><br/
+<hw>Dou"ble-bar`relled</hw> }</mhw>, <pos>a.</pos> <def>Having two
+barrels; -- applied to a gun.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Double-beat valve</ent><br/

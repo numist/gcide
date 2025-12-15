@@ -122981,10 +122981,11 @@ evidence</as>.</def> -- <wordforms><wf>Strat`i*graph"ic*al*ly</wf>,
 <pos>adv.</pos></wordforms><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>-ical</ent><br/
+<p><ent>Stratigraphical</ent><br/
 <ent>Stratigraphic</ent><br/
-<mhw>{ <hw>Strat`i*graph"ic</hw>, <hw>-ic*al</hw> }</mhw>, <pos>a.</pos>
-<fld>(Mil.)</fld> <def>See <er>Stratographic</er>.</def><br/
+<mhw>{ <hw>Strat`i*graph"ic</hw>, <hw>Strat`i*graph"ic*al</hw> }</mhw>,
+<pos>a.</pos> <fld>(Mil.)</fld> <def>See
+<er>Stratographic</er>.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Stratigraphy</ent><br/

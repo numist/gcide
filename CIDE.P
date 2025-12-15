@@ -30060,13 +30060,14 @@ pentane.</def><br/
 <er>Valylene</er>.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>-sane</ent><br/
+<p><ent>Pentosane</ent><br/
 <ent>Pentosan</ent><br/
 <mhw>{ <hw>Pen"to*san</hw> <pr>(?)</pr>, <pos>n.</pos> Also
-<hw>-sane</hw> <pr>(?)</pr> }</mhw>. <ety>[From <er>Pentose</er>.]</ety>
-<fld>(Chem.)</fld> <def>One of a class of substances (complex
-carbohydrates widely distributed in plants, as in fruits, gums, woods,
-hay, etc.) which yield pentoses on hydrolysis.</def><br/
+<hw>Pen"to*sane</hw> <pr>(?)</pr> }</mhw>. <ety>[From
+<er>Pentose</er>.]</ety> <fld>(Chem.)</fld> <def>One of a class of
+substances (complex carbohydrates widely distributed in plants, as in
+fruits, gums, woods, hay, etc.) which yield pentoses on
+hydrolysis.</def><br/
 [<source>Webster 1913 Suppl.</source>]</p>
 
 <p><ent>Pentose</ent><br/
@@ -52522,14 +52523,14 @@ and a thousand species, mostly tropical plants with pungent and aromatic
 qualities.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>-zin</ent><br/
+<p><ent>Piperazin</ent><br/
 <ent>Piperazine</ent><br/
 <mhw>{ <hw>Pi*per"a*zine</hw> <pr>(?)</pr>, <pos>n.</pos> Also
-<hw>-zin</hw> }</mhw>. <ety>[<ets>Piper</ets>idine + <ets>az</ets>ote +
-<ets>-ine</ets>.]</ety> <fld>(Chem.)</fld> <def>A crystalline substance,
-<chform>(C2H4NH)2</chform>, formed by action of ammonia on ethylene
-bromide, by reduction of pyrazine, etc. It is a strong base, and is used
-as a remedy for gout.</def><br/
+<hw>Pi*per"a*zin</hw> }</mhw>. <ety>[<ets>Piper</ets>idine +
+<ets>az</ets>ote + <ets>-ine</ets>.]</ety> <fld>(Chem.)</fld> <def>A
+crystalline substance, <chform>(C2H4NH)2</chform>, formed by action of
+ammonia on ethylene bromide, by reduction of pyrazine, etc. It is a
+strong base, and is used as a remedy for gout.</def><br/
 [<source>Webster 1913 Suppl.</source>]</p>
 
 <p><ent>Piperic</ent><br/
@@ -113847,11 +113848,11 @@ crystals or massive, and is of a dark red or black color with a metallic
 adamantine luster.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>-zin</ent><br/
+<p><ent>Pyrazin</ent><br/
 <ent>Pyrazine</ent><br/
 <mhw>{ <hw>Pyr"a*zine</hw> <pr>(?)</pr>, <pos>n.</pos> Also
-<hw>-zin</hw> }</mhw>. <ety>[<ets>Pyr</ets>idine + Gr. <?/ not + <?/
-life.]</ety> <fld>(Org. Chem.)</fld> <def>A feebly basic solid,
+<hw>Pyr"a*zin</hw> }</mhw>. <ety>[<ets>Pyr</ets>idine + Gr. <?/ not +
+<?/ life.]</ety> <fld>(Org. Chem.)</fld> <def>A feebly basic solid,
 <chform>C4H4N2</chform>, obtained by distilling piperazine with zinc
 dust, and in other ways. Also, by extension, any of various derivatives
 of the same.</def><br/

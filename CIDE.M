@@ -56785,10 +56785,10 @@ composition in verse, in which all the lines end with the same
 rhyme.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>-rid</ent><br/
+<p><ent>Monosaccharid</ent><br/
 <ent>Monosaccharide</ent><br/
 <mhw>{ <hw>Mon`o*sac"cha*ride</hw> <pr>(?)</pr>, <pos>n.</pos> Also
-<hw>-rid</hw> }</mhw>. <ety>[<ets>Mono-</ets> +
+<hw>Mon`o*sac"cha*rid</hw> }</mhw>. <ety>[<ets>Mono-</ets> +
 <ets>saccharide</ets>.]</ety> <fld>(Chem.)</fld> <def>A simple sugar;
 any of a number of sugars (including the trioses, tetroses, pentoses,
 hexoses, etc.), not decomposable into simpler sugars by hydrolysis.
