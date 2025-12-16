@@ -53349,11 +53349,11 @@ out of a <ex>molehill</ex></as>.</def><br/
 
 <p><-- p. 937 --></p>
 
-<p><ent>molendinarious</ent><br/
-<ent>mMolendinaceous</ent><br/
-<mhw>{ <hw>mMo*len`di*na"ceous</hw>
+<p><ent>Molendinarious</ent><br/
+<ent>Molendinaceous</ent><br/
+<mhw>{ <hw>Mo*len`di*na"ceous</hw>
 <pr>(m<osl/*l<ecr/n`d<icr/*n<amac/"sh<ucr/s)</pr>,
-<hw>mo*len`di*na"ri*ous</hw>
+<hw>Mo*len`di*na"ri*ous</hw>
 <pr>(m<osl/*l<ecr/n`d<icr/*n<amac/"r<icr/*<ucr/s)</pr>, }</mhw>
 <pos>a.</pos> <ety>[L. <ets>molendinarius</ets>, fr.
 <ets>molendinum</ets> a mill, fr. <ets>molere</ets> to grind.]</ety>
