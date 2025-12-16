@@ -38990,8 +38990,8 @@ part of one volt.</def><br/
 Infusoria.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>Microzo0spore</ent><br/
-<hw>Mi`cro*zo"o*spore</hw>
+<p><ent>Microzoospore</ent><br/
+<hw>Mi`cro*zo"<oum/*spore</hw>
 <pr>(m<imac/`kr<osl/*z<omac/"<osl/*sp<omac/r)</pr>, <pos>n.</pos>
 <ety>[<ets>Micro-</ets> + <ets>zoospore</ets>.]</ety> <fld>(Bot.)</fld>
 <def>A small motile spore furnished with two vibratile cilia, found in
