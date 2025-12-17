@@ -11583,7 +11583,7 @@ warm climates.</def> <au>RHUD</au><br/
 <hw>Cap"ful</hw> <pr>(?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
 <er>Capfuls</er> <pr>(<?/)</pr></plu>. <def>As much as will fill a
 cap.</def><br/
-[<source>1913 Webster</source>] <source>+PJC</source></p>
+[<source>1913 Webster</source> <source>+PJC</source>]</p>
 
 <p><cs><col><b>A capful of wind</b></col> <fld>(Naut.)</fld>, <cd>a
 light puff of wind.</cd></cs><br/

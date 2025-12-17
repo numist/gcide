@@ -4782,7 +4782,7 @@ opus</qex> <it>The Ego and Its Own</it>, which was published in November
 <p><ent>magnus hitch</ent><br/
 <hw>magnus hitch</hw> <pos>n.</pos> <def>A rolling hitch similar to a
 clove hitch.</def><br/
-<source>WordNet 1.5</source></p>
+[<source>WordNet 1.5</source>]</p>
 
 <p><ent>mag tape</ent><br/
 <hw>mag tape</hw> <pos>n.</pos> <def>Same as <er>magnetic

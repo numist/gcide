@@ -21175,7 +21175,7 @@ pineapple, etc. See <er>Exogen</er>.</def><br/
 <pos>adj.</pos> <sn>1.</sn> <fld>(Biol.)</fld> <def>Relating to or
 arising from an internal process; same as <er>endogenous</er>.</def><br/
 <syn><b>Syn. --</b>.</syn><br/
-[<source>WordNet 1.5</source></p>
+[<source>WordNet 1.5</source>]</p>
 
 <p><sn>2.</sn> <fld>(Geol.)</fld> <def>Relating to the interior of the
 earth; of or pertaining to a metamorphic process occurring within a
