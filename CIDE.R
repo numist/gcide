@@ -12019,7 +12019,7 @@ the hyphen.</def><br/
 
 <p><ent>rearm</ent><br/
 <ent>re-arm</ent><br/
-<mhw><hw>re-arm</hw>, <hw>re-arm</hw></mhw> <pos>v. t.</pos> <def>To arm
+<mhw><hw>re-arm</hw>, <hw>rearm</hw></mhw> <pos>v. t.</pos> <def>To arm
 (a person, group, or country) again; <as>as, After the war, the defeated
 country was not <ex>rearmed</ex> by the victors</as>. Usually used
 without the hyphen.</def><br/
@@ -12028,7 +12028,7 @@ without the hyphen.</def><br/
 
 <p><ent>rearm</ent><br/
 <ent>re-arm</ent><br/
-<mhw><hw>re-arm</hw>, <hw>re-arm</hw></mhw> <pos>v. i.</pos> <def>To
+<mhw><hw>re-arm</hw>, <hw>rearm</hw></mhw> <pos>v. i.</pos> <def>To
 become armed again; <as>as, after the war, the defeated country rapidly
 <ex>rearmed</ex></as>. Usually used without the hyphen.</def><br/
 [<source>WordNet 1.5</source>]</p>
@@ -45676,8 +45676,9 @@ Antiq.)</fld> <def>A rhapsodist.</def> <mark>[R.]</mark>
 rhapsodist.</def> <mark>[Obs.]</mark><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>Rhapsodic</ent><br/
-<mhw>{ <hw>Rhap*sod"ic</hw> <pr>(?)</pr>, <hw>Rhap*sod"ic</hw>
+<p><ent>Rhapsodical</ent><br/
+<ent>Rhapsodic</ent><br/
+<mhw>{ <hw>Rhap*sod"ic</hw> <pr>(?)</pr>, <hw>Rhap*sod"ic*al</hw>
 <pr>(?)</pr> }</mhw>, <pos>a.</pos> <ety>[Gr. <grk>"rapsw,diko`s</grk>:
 cf. F. <ets>rhapsodique</ets>.]</ety> <def>Of or pertaining to rhapsody;
 consisting of rhapsody; hence, confused; unconnected.</def> --

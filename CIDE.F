@@ -26077,10 +26077,9 @@ flannel</cref>, under <er>Cotton</er>.</cd></cs><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>flannelbush</ent><br/
-<mhw><hw>flannelbush</hw>, <hw>flannelbush</hw></mhw> <pos>n.</pos>
-<fld>(Bot.)</fld> <def>any of several handsome evergreen shrubs of
-California and Northern Mexico having downy lobed leaves and showy
-yellow flowers.</def><br/
+<hw>flannelbush</hw> <pos>n.</pos> <fld>(Bot.)</fld>
+<def>any of several handsome evergreen shrubs of California and Northern
+Mexico having downy lobed leaves and showy yellow flowers.</def><br/
 <syn><b>Syn. --</b> California beauty.</syn><br/
 [<source>WordNet 1.5</source>]</p>
 
@@ -41462,8 +41461,9 @@ hearth fire.</def><br/
 <ets>foresterie</ets>.]</ety> <def>The art of forming or of cultivating
 forests; the management of growing timber.</def></p>
 
-<p><ent>Foreswart</ent><br/
-<mhw>{ <hw>Fore"swart`</hw> <pr>(?)</pr>, <hw>Fore"swart`</hw>
+<p><ent>Foreswat</ent><br/
+<ent>Foreswart</ent><br/
+<mhw>{ <hw>Fore"swart`</hw> <pr>(?)</pr>, <hw>Fore"swat`</hw>
 <pr>(?)</pr>, }</mhw> <pos>a.</pos> <mark>[Obs.]</mark> <def>See
 <er>Forswat</er>.</def><br/
 [<source>1913 Webster</source>]</p>

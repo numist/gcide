@@ -38911,13 +38911,15 @@ Servia, a kingdom of Southern Europe.</def> -- <def2><pos>n.</pos>
 Serbia --><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>Service</ent><br/
+<p><ent>Service tree</ent><br/
+<ent>Service</ent><br/
 <mhw>{ <hw>Serv"ice</hw> <pr>(?)</pr>, <pos>n.</pos>, <it>or</it>
-<hw>Serv"ice</hw> <pr>(?)</pr> }</mhw>. <ety>[Properly, the tree which
-bears <ets>serve</ets>, OE. <ets>serves</ets>, pl., service berries, AS.
-<ets>syrfe</ets> service tree; akin to L. <ets>sorbus</ets>.]</ety>
-<fld>(Bot.)</fld> <def>A name given to several trees and shrubs of the
-genus <gen>Pyrus</gen>, as <spn>Pyrus domestica</spn> and <spn>Pyrus
+<hw>Serv"ice tree'</hw> <pr>(tr<emac/')</pr> }</mhw>.
+<ety>[Properly, the tree which bears <ets>serves</ets>, OE.
+<ets>serves</ets>, pl., service berries, AS. <ets>syrfe</ets> service
+tree; akin to L. <ets>sorbus</ets>.]</ety> <fld>(Bot.)</fld>
+<def>A name given to several trees and shrubs of the genus
+<gen>Pyrus</gen>, as <spn>Pyrus domestica</spn> and <spn>Pyrus
 torminalis</spn> of Europe, the various species of mountain ash or rowan
 tree, and the American shad bush (see <cref>Shad bush</cref>, under
 <er>Shad</er>). They have clusters of small, edible, applelike
@@ -42417,8 +42419,9 @@ manner.</def><br/
 sghabby.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>Shabble</ent><br/
-<mhw>{ <hw>Shab"ble</hw> <pr>(?)</pr>, <hw>Shab"ble</hw> }</mhw>,
+<p><ent>Shabl</ent><br/
+<ent>Shabble</ent><br/
+<mhw><hw>Shab"ble</hw> <pr>(?)</pr>, <hw>Sha"bl</hw></mhw>,
 <pos>n.</pos><ety>[Cf. D. <ets>sabel</ets>, and G.
 <ets>s<aum/bel</ets>.]</ety> <def>A kind of crooked sword or
 hanger.</def> <mark>[Scot.]</mark><br/

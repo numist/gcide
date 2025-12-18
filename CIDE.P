@@ -12602,8 +12602,9 @@ lowest tenant of the fee, or he who is immediate tenant to one who holds
 over of another.</note> <rj><au>Wharton.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>Paravant</ent><br/
-<mhw>{ <hw>Par"a*vant`</hw> <pr>(?)</pr>, <hw>Par"a*vant`</hw>
+<p><ent>Paravaunt</ent><br/
+<ent>Paravant</ent><br/
+<mhw>{ <hw>Par"a*vant`</hw> <pr>(?)</pr>, <hw>Par"a*vaunt`</hw>
 <pr>(?)</pr>, }</mhw> <pos>adv.</pos> <ety>[OF. <ets>par avant</ets>.
 See <er>Par</er>, and 1st <er>Avaunt</er>.]</ety><br/
 [<source>1913 Webster</source>]</p>
@@ -23604,9 +23605,9 @@ peafowl.</def><br/
 
 <p><ent>Pea jacket</ent><br/
 <ent>Pea-jacket</ent><br/
-<mhw><hw>Pea"-jack`et</hw>, <hw>Pea" jack`et</hw> <hw>Pea"
-jack`et</hw></mhw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Prob. fr. D.
-<ets>pij</ets>, <ets>pije</ets>, a coat of a coarse woolen stuff.]</ety>
+<mhw><hw>Pea"-jack`et</hw>, <hw>Pea" jack`et</hw></mhw> <pr>(?)</pr>,
+<pos>n.</pos> <ety>[Prob. fr. D. <ets>pij</ets>, <ets>pije</ets>,
+a coat of a coarse woolen stuff.]</ety>
 <def>A thick loose double-breasted woolen jacket, or coat, commonly worn
 by sailors in cold weather.</def><br/
 <syn><b>Syn. --</b> pea coat, peacoat, pea jacket.</syn><br/
@@ -104588,9 +104589,10 @@ also called phantom limbs --><br/
 form from which the true embryo is produced by budding.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>Pseudepigraphic</ent><br/
+<p><ent>Pseudepigraphical</ent><br/
+<ent>Pseudepigraphic</ent><br/
 <mhw>{ <hw>Pseu*dep`i*graph"ic</hw> <pr>(?)</pr>,
-<hw>Pseu*dep`i*graph"ic</hw> <pr>(?)</pr>, }</mhw> <pos>a.</pos> <def>Of
+<hw>Pseu*dep`i*graph"ic*al</hw> <pr>(?)</pr>, }</mhw> <pos>a.</pos> <def>Of
 or pertaining to pseudepigraphy.</def><br/
 [<source>1913 Webster</source>]</p>
 
@@ -108917,7 +108919,8 @@ represented as fat, short, and humpbacked.</def>
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Punctated</ent><br/
-<mhw>{ <hw>Punc"ta*ted</hw> <pr>(?)</pr>, <hw>Punc"ta*ted</hw>
+<ent>Punctate</ent><br/
+<mhw>{ <hw>Punc"ta*te</hw> <pr>(?)</pr>, <hw>Punc"ta*ted</hw>
 <pr>(?)</pr>, }</mhw> <pos>a.</pos> <ety>[From L. <ets>punctum</ets>
 point. See <er>Point</er> .]</ety> <sn>1.</sn> <def>Pointed; ending in a
 point or points.</def><br/

@@ -383,9 +383,10 @@ order <ord>Labiat<ae/</ord>.</def><br/
 <def>Same as <er>Labiate</er>, <pos>a.</pos> <sd>(a)</sd>.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>Labiatifloral</ent><br/
+<p><ent>Labiatiflorous</ent><br/
+<ent>Labiatifloral</ent><br/
 <mhw>{ <hw>La`bi*a`ti*flo"ral</hw> <pr>(?)</pr>,
-<hw>La`bi*a`ti*flo"ral</hw> <pr>(?)</pr>, }</mhw> <pos>a.</pos>
+<hw>La`bi*a`ti*flo"rous</hw> <pr>(-r<ucr/s)</pr>, }</mhw> <pos>a.</pos>
 <ety>[<ets>Labiate</ets> + L. <ets>flos</ets>, <ets>floris</ets>,
 flower.]</ety> <fld>(Bot.)</fld> <def>Having labiate flowers, as the
 snapdragon.</def><br/

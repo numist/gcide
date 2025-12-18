@@ -22121,10 +22121,11 @@ powder</b></col>, <cd>an explosive containing nitroglycerin; -- used for
 blasting.</cd></cs><br/
 [<source>1913 Webster</source>]</p>
 
-<p><ent>Hercules-club</ent><br/
+<p><ent>Hercules' club</ent><br/
+<ent>Hercules-club</ent><br/
 <ent>Hercules'-club</ent><br/
-<mhw><hw>Hercules'-club</hw>, <hw>Hercules'-club</hw>,
-<hw>Hercules-club</hw></mhw> <pos>prop. n.</pos> <sn>1.</sn>
+<mhw><hw>Hercules'-club</hw>, <hw>Hercules-club</hw>,
+<hw>Hercules club</hw></mhw> <pos>prop. n.</pos> <sn>1.</sn>
 <fld>(Bot.)</fld> <def>A densely spiny ornamental tree (<spn>Zanthoxylum
 clava-herculis</spn>) of the rue family, growing in southeast U. S. and
 West Indies.</def> <wns>[wns=1]</wns> <note>It belongs to the same genus
@@ -22137,7 +22138,7 @@ clava-herculis</spn>.</syn><br/
 <p><sn>2.</sn> <def>A small, prickly, deciduous clump-forming tree or
 shrub (<spn>Aralia spinosa</spn>) of eastern U.S.; also called
 <altname>Angelica tree</altname> and <altname>prickly
-ash</altname>.</def> <wns>[wns=2]</wns><br/
+ash</altname>. See under <er>Angelica</er>.</def> <wns>[wns=2]</wns><br/
 <syn><b>Syn. --</b> American angelica tree, devil's walking stick,
 <spn>Aralia spinosa</spn>.</syn><br/
 [<source>1913 Webster</source> + <source>WordNet 1.5</source>]</p>

@@ -19541,8 +19541,8 @@ crushing the skull.</def><br/
 [<source>Webster 1913 Suppl.</source>]</p>
 
 <p><ent>Cassette</ent><br/
-<mhw><hw>Cas`sette"</hw> <hw>Cas`sette"</hw></mhw> <pr>(?)</pr>,
-<pos>n.</pos> <ety>[F., prop., a casket, dim. of <ets>casse</ets> a
+<hw>Cas`sette"</hw> <pr>(?)</pr>, <pos>n.</pos>
+<ety>[F., prop., a casket, dim. of <ets>casse</ets> a
 case. See 1st <er>Case</er>.]</ety> <sn>1.</sn> <def>Same as
 <er>Seggar</er>.</def><br/
 [<source>Webster 1913 Suppl.</source>]</p>

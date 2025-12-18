@@ -2783,10 +2783,10 @@ Dinmont</altname>.</def><br/
 
 <p><-- Illustr. of dandie dinmont --></p>
 
-<p><ent>Dandie  Dinmont</ent><br/
+<p><ent>Dandie</ent><br/
 <ent>Dandie Dinmont</ent><br/
 <mhw>{ <hw>Dan"die Din"mont</hw> <pr>(d<acr/n"d<icr/
-d<icr/n"m<ocr/nt)</pr>, <it>or</it> <hw>Dan"die Din"mont</hw> }</mhw>,
+d<icr/n"m<ocr/nt)</pr>, <it>or</it> <hw>Dan"die</hw> }</mhw>,
 <pos>n.</pos> <sn>1.</sn> <def>In Scott's <ldquo/Guy Mannering<rdquo/, a
 Border farmer of eccentric but fine character, who owns two terriers
 claimed to be the progenitors of the Dandie Dinmont terriers.</def><br/
