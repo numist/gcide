@@ -304,9 +304,9 @@ oct dec hex entity
                                                         (has a macron
                                                         above with a
                                                         short vertical
-                                                        bar on top the
-                                                        center of the
-                                                        macron) 
+                                                        bar on top of
+                                                        the center of
+                                                        the macron)
                                                         Used in
                                                         pronunciations. 
 341 225  e1  <esl/                                      e "semilong"
