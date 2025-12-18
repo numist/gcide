@@ -19436,7 +19436,6 @@ other forms of <isa>microwave oscillator</isa>.</def>
 [<source>PJC</source>]</p>
 
 <p><ent>MASH</ent><br/
-<ent>MASH</ent><br/
 <mhw><hw>MASH</hw>, <hw>M*A*S*H</hw></mhw> <pr>(?)</pr>, <pos>n.</pos>
 <fld>(Mil.)</fld> <def>An abbreviation for <altname>Mobile Army Surgical
 Hospital</altname>, consisting of the equipment and personnel required

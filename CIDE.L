@@ -384,7 +384,6 @@ order <ord>Labiat<ae/</ord>.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Labiatifloral</ent><br/
-<ent>Labiatifloral</ent><br/
 <mhw>{ <hw>La`bi*a`ti*flo"ral</hw> <pr>(?)</pr>,
 <hw>La`bi*a`ti*flo"ral</hw> <pr>(?)</pr>, }</mhw> <pos>a.</pos>
 <ety>[<ets>Labiate</ets> + L. <ets>flos</ets>, <ets>floris</ets>,

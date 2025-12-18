@@ -2410,7 +2410,6 @@ work-shy.</syn><br/
 [<source>1913 Webster</source> + <source>WordNet 1.5</source>]</p>
 
 <p><ent>faineant</ent><br/
-<ent>faineant</ent><br/
 <mhw><hw>fai`ne`ant"</hw>, \'d8<hw>fai`n<eacute/`ant"</hw></mhw>
 <pr>(f<asl/`n<asl/`<aum/N")</pr>, <pos>n.</pos> <def>A do-nothing; an
 idle fellow; a sluggard.</def> <rj><au>Sir W. Scott.</au></rj><br/
@@ -26078,7 +26077,6 @@ flannel</cref>, under <er>Cotton</er>.</cd></cs><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>flannelbush</ent><br/
-<ent>flannelbush</ent><br/
 <mhw><hw>flannelbush</hw>, <hw>flannelbush</hw></mhw> <pos>n.</pos>
 <fld>(Bot.)</fld> <def>any of several handsome evergreen shrubs of
 California and Northern Mexico having downy lobed leaves and showy
@@ -35293,7 +35291,6 @@ Scott</qau></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>foetus</ent><br/
-<ent>foetus</ent><br/
 <mhw><hw>foetus</hw>, <hw>F<oe/"tus</hw></mhw> <pr>(?)</pr>,
 <pos>n.</pos> <def>Same as <er>Fetus</er>.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -41466,7 +41463,6 @@ hearth fire.</def><br/
 forests; the management of growing timber.</def></p>
 
 <p><ent>Foreswart</ent><br/
-<ent>Foreswart</ent><br/
 <mhw>{ <hw>Fore"swart`</hw> <pr>(?)</pr>, <hw>Fore"swart`</hw>
 <pr>(?)</pr>, }</mhw> <pos>a.</pos> <mark>[Obs.]</mark> <def>See
 <er>Forswat</er>.</def><br/

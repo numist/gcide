@@ -1635,7 +1635,6 @@ formerly called <altname>flying lemurs</altname>. See
 <er>Colugo</er>.</def></p>
 
 <p><ent>galere</ent><br/
-<ent>galere</ent><br/
 <mhw><hw>galere</hw>, <hw>gal<egrave/re</hw></mhw>
 <pr>(g<adot/*l<etil/r)</pr> <pos>n.</pos> <ety>[F. gallery.]</ety>
 <def>A group of people with some common characteristic, especially a

@@ -1184,7 +1184,6 @@ vitiated, especially the blood.</def> <rj><au>Wiseman.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Cacodoxy</ent><br/
-<ent>Cacodoxy</ent><br/
 <hw>Cac"o*dox`y</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
 <?/<?/<?/<?/<?/<?/<?/<?/<?/ perverted opinion; <grk>kako`s</grk> bad +
 <?/<?/<?/<?/<?/ opinion.]</ety> <def>Erroneous doctrine; heresy;
@@ -19542,7 +19541,6 @@ crushing the skull.</def><br/
 [<source>Webster 1913 Suppl.</source>]</p>
 
 <p><ent>Cassette</ent><br/
-<ent>Cassette</ent><br/
 <mhw><hw>Cas`sette"</hw> <hw>Cas`sette"</hw></mhw> <pr>(?)</pr>,
 <pos>n.</pos> <ety>[F., prop., a casket, dim. of <ets>casse</ets> a
 case. See 1st <er>Case</er>.]</ety> <sn>1.</sn> <def>Same as
@@ -30278,7 +30276,6 @@ row of movable curved spines at each side of the mouth.</def><br/
 [<source>WordNet 1.5</source>]</p>
 
 <p><ent>Chaetognatha</ent><br/
-<ent>Chaetognatha</ent><br/
 <mhw><hw>Chae*tog"na*tha</hw>, \'d8<hw>Ch<ae/*tog"na*tha</hw></mhw>
 <pr>(?)</pr>, <pos>n. pl.</pos> <ety>[NL., from Gr. <?/ hair + <?/
 jaw.]</ety> <fld>(Zool)</fld> <def>a phylum consisting of the
@@ -61243,7 +61240,6 @@ buttocks with a strap, a flat piece of wood, or the like.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Cobaea</ent><br/
-<ent>Cobaea</ent><br/
 <mhw><hw>Co*bae"a</hw>, <hw>Co*b<ae/"a</hw></mhw>
 <pr>(k<osl/*b<emac/"<adot/)</pr>, <pos>prop. n.</pos> <ety>[Named after
 <person>D. <etsep>Cobo</etsep></person>, a Spanish botanist.]</ety>
@@ -96079,7 +96075,6 @@ sordidulus</spn> and <spn>Contopus virens</spn>.</def><br/
 [<source>WordNet 1.5</source>]</p>
 
 <p><ent>Contorniate</ent><br/
-<ent>Contorniate</ent><br/
 <mhw>{ <hw>Con*tor"ni*ate</hw> <pr>(?)</pr>,
 \'d8<hw>Con*tor"ni*a`te</hw> <pr>(?)</pr> }</mhw>, <pos>n.</pos>,
 <ety>[It. <ets>contorniato</ets>, p. pr. of <ets>contorniare</ets> to

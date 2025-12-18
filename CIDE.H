@@ -22123,7 +22123,6 @@ blasting.</cd></cs><br/
 
 <p><ent>Hercules-club</ent><br/
 <ent>Hercules'-club</ent><br/
-<ent>Hercules'-club</ent><br/
 <mhw><hw>Hercules'-club</hw>, <hw>Hercules'-club</hw>,
 <hw>Hercules-club</hw></mhw> <pos>prop. n.</pos> <sn>1.</sn>
 <fld>(Bot.)</fld> <def>A densely spiny ornamental tree (<spn>Zanthoxylum

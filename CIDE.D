@@ -56,7 +56,6 @@ body of the book, and the third is a <qex>dab</qex> at an index.</q>
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Dab</ent><br/
-<ent>Dab</ent><br/
 <hw>Dab</hw>, <pos>n.</pos> <ety>[Perh. so named from its quickness in
 diving beneath the sand. Cf. <er>Dabchick</er>.]</ety>
 <fld>(Zool.)</fld> <def>A name given to several species of flounders,
@@ -12071,7 +12070,6 @@ radioactive materials</as>.</def><br/
 [<source>WordNet 1.5</source> <source>+PJC</source>]</p>
 
 <p><ent>decor</ent><br/
-<ent>decor</ent><br/
 <mhw><hw>decor</hw>, <hw>d<eacute/cor</hw></mhw> <pos>n.</pos> <ety>[Fr.
 <ets>d<eacute/cor</ets>, fr. <ets>d<eacute/corer</ets> to decorate, fr.
 L <ets>decorare</ets>. See <er>decorate</er>.]</ety> <sn>1.</sn>

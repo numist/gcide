@@ -567,7 +567,6 @@ naiad.]</ety> <fld>(Zool.)</fld> <def>See <er>Naiad</er>.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>naive</ent><br/
-<ent>naive</ent><br/
 <mhw><hw>na*ive"</hw>, <hw>na*<ium/ve"</hw></mhw>
 <pr>(n<aum/*<emac/v")</pr>, <pos>a.</pos> <ety>[F. <ets>na<ium/f</ets>,
 fem. <ets>na<ium/ve</ets>, fr. L. <ets>nativus</ets> innate, natural,

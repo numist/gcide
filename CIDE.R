@@ -3175,7 +3175,6 @@ gentry subscribed allegiance to Edward I. of England, <sc>A. D.</sc>
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Ragnarok</ent><br/
-<ent>Ragnarok</ent><br/
 <mhw>{ <hw>Rag"na*rok"</hw> <pr>(r<adot/"n<adot/*r<ocr/k")</pr>,
 \'d8<hw>Rag"na*r<oum/k"</hw> <pr>(r<adot/"n<adot/*r<ucir/k")</pr>
 }</mhw>, <pos>n.</pos> <ety>[Icel., fr. <ets>regin</ets>,
@@ -12455,7 +12454,7 @@ thing.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>re-assess</ent><br/
-<ent>re-assess</ent><br/
+<ent>reassess</ent><br/
 <mhw><hw>re`as*sess"</hw>, <hw>re`-as*sess"</hw></mhw> <pos>v. t.</pos>
 <def>To revise or renew one's assessment of; <as>as, we need to
 <ex>reassess</ex> our position to include the new information</as>.
@@ -20706,7 +20705,7 @@ more.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>re-emphasise</ent><br/
-<ent>re-emphasise</ent><br/
+<ent>reemphasise</ent><br/
 <mhw><hw>reemphasise</hw>, <hw>re-emphasise</hw></mhw> <pos>v. t.</pos>
 <def>Same as <er>reemphasize</er>.</def> <mark>[mostly Brit.]</mark>
 <br/
@@ -31320,7 +31319,6 @@ turn.]</ety> <def>To reverse.</def> <mark>[Obs.]</mark><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Renverse</ent><br/
-<ent>Renverse</ent><br/
 <mhw>{ <hw>Ren*verse"</hw> <pr>(r?n*v?rs")</pr>, <it>or</it>
 \'d8<hw>Ren`ver`s<eacute/"</hw> <pr>(r?n`v?r`s?")</pr> }</mhw>,
 <pos>a.</pos> <ety>[F. <ets>renvers<eacute/</ets>, <ets>p. p.</ets>
@@ -45679,7 +45677,6 @@ rhapsodist.</def> <mark>[Obs.]</mark><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Rhapsodic</ent><br/
-<ent>Rhapsodic</ent><br/
 <mhw>{ <hw>Rhap*sod"ic</hw> <pr>(?)</pr>, <hw>Rhap*sod"ic</hw>
 <pr>(?)</pr> }</mhw>, <pos>a.</pos> <ety>[Gr. <grk>"rapsw,diko`s</grk>:
 cf. F. <ets>rhapsodique</ets>.]</ety> <def>Of or pertaining to rhapsody;

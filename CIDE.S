@@ -38912,7 +38912,6 @@ Serbia --><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Service</ent><br/
-<ent>Service</ent><br/
 <mhw>{ <hw>Serv"ice</hw> <pr>(?)</pr>, <pos>n.</pos>, <it>or</it>
 <hw>Serv"ice</hw> <pr>(?)</pr> }</mhw>. <ety>[Properly, the tree which
 bears <ets>serve</ets>, OE. <ets>serves</ets>, pl., service berries, AS.
@@ -42419,7 +42418,6 @@ sghabby.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shabble</ent><br/
-<ent>Shabble</ent><br/
 <mhw>{ <hw>Shab"ble</hw> <pr>(?)</pr>, <hw>Shab"ble</hw> }</mhw>,
 <pos>n.</pos><ety>[Cf. D. <ets>sabel</ets>, and G.
 <ets>s<aum/bel</ets>.]</ety> <def>A kind of crooked sword or
@@ -107382,7 +107380,6 @@ especially one reserved when others are cut.</def> <mark>[Obs.]</mark>
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Staenderat</ent><br/
-<ent>Staenderat</ent><br/
 <ent>Standerath</ent><br/
 <mhw>{ \'d8<hw>St<aum/n"de*rath`</hw>, <or/ <hw>St<aum/n"de*rat`</hw>
 <pr>(sht<ecr/n"d<etil/*r<aum/t`)</pr>, }</mhw> <pos>n.</pos>

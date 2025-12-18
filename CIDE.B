@@ -59461,7 +59461,6 @@ more elevated that a driver but less than a spoon.</def><br/
 [<source>WordNet 1.5</source>]</p>
 
 <p><ent>Brassiere</ent><br/
-<ent>Brassiere</ent><br/
 <mhw><hw>Bras`siere"</hw> <hw>Bras`si<egrave/re"</hw></mhw>
 <pr>(br<adot/*z<emac/r")</pr>, <pos>n.</pos> <ety>[F.]</ety> <def>A form
 of woman's undergarment, often stiffened with wire or whalebones, or the
