@@ -1119,7 +1119,7 @@ one's wits</b></col></mcol>, <cd>to exert one's thinking processes to
 the utmost for the purpose of accomplishing something; <as>as, I
 <ex>racked my brains out</ex> trying to find a way to solve the
 problem</as>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><syn><b>Syn.</b> -- To torture; torment; rend; tear.</syn><br/
 [<source>1913 Webster</source>]</p>
@@ -2060,7 +2060,7 @@ frequencies between those of infrared radiation and X-rays; hence,
 pertaining to, or employed in, broadcast radio or television,
 microwaves, radiotelephones, etc.; <as>as, <ex>radio</ex>
 waves</as>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>of or pertaining to broadcast radio; <as>as, a
 <ex>radio</ex> program</as>.</def><br/
@@ -2146,7 +2146,7 @@ the film, in a manner so as to record the spatial distribution of the
 radioactive substance, the resulting image is called an
 <stype>autoradiograph</stype> or
 <stype><er>autoradiogram</er></stype>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>radiograph</ent><br/
 <hw>ra"di*o*graph</hw> <pr>(r<amac/"d<icr/*<osl/*gr<acr/f)</pr>, <pos>v.
@@ -2327,7 +2327,7 @@ waves.</def> -- <wordforms><wf>Ra`di*o*te*leph"o*ny</wf> <pr>(#)</pr>,
 <def>Treatment of disease by means of x-rays or radioactivity.
 Radiotherapy of cancer is based on the fact that cancer cells are more
 sensitive to radiation than most other cells in the body.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>radiothorium</ent><br/
 <hw>ra`di*o*tho"ri*um</hw>
@@ -2415,7 +2415,7 @@ the decay of thorium, were at one time used to make a luminous paint for
 watch dials, until the danger of the radioactivity became fully
 appreciated, and use of such material in watches was discontinued. See
 also <er>mesothorium</er>.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Radius</ent><br/
 <hw>Ra"di*us</hw> <pr>(r<amac/"d<icr/*<ucr/s)</pr>, <pos>n.</pos>;
@@ -3208,7 +3208,7 @@ streets.</def><br/
 regular accompaniment in two-four time and a melody characterized by
 syncopation, first recognized in many negro melodies; also a style of
 American music in this rhythm.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Ragguled</ent><br/
 <ent>Raguled</ent><br/
@@ -3477,7 +3477,7 @@ in the interior of structures or on porches has a horizontal rail near
 waist height, and multiple vertical supports. Its function is usually to
 provide a safety barrier at the edge of a verticle drop to prevent
 falls.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Rails in general; also, material for making
 rails.</def><br/
@@ -5888,7 +5888,7 @@ beyond its limits, watch the deer, present trespasses to the next court
 held for the forest, etc.</def> <mark>[Eng.]</mark>
 <note><ex>Rangers</ex> in U.S. national parks and national monuments
 perform a similar function.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Rangership</ent><br/
 <hw>Ran"ger*ship</hw>, <pos>n.</pos> <def>The office of the keeper of a
@@ -6794,7 +6794,7 @@ called <altname>whitewater</altname>; -- usually used in the plural;
 <as>as, the Lachine <ex>rapids</ex> in the St. Lawrence</as>. For
 boaters on the river, it is a place that can be hazardous, with danger
 of capsizing or crashing into large rocks.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Row, brothers, row, the stream runs fast,<br/
 The <qex>rapids</qex> are near, and the daylight's past.</q>
@@ -8044,7 +8044,7 @@ included in <spn>Rattus rattus</spn>). These were introduced into
 America from the Old World. The white rat used most commonly in
 laboratories is primarily a strain derived from <spn>Rattus
 rattus</spn>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A round and tapering mass of hair, or similar
 material, used by women to support the puffs and rolls of their natural
@@ -8252,7 +8252,7 @@ more prob. fr. Sw. <ets>rata</ets> to find fault, to blame, to despise,
 to hold cheap; cf. Icel. <ets>hrat</ets> refuse, <ets>hrati</ets>
 rubbish.]</ety> <def>To chide with vehemence; to scold; to censure
 violently; to berate.</def> <rj><au>Spenser.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Go, <qex>rate</qex> thy minions, proud, insulting boy!</q>
 <rj><qau>Shak.</qau></rj><br/
@@ -9196,7 +9196,7 @@ rattlesnake</stype> (also called <altname>diamondback rattler</altname>,
 and <altname>diamondback</altname>) of the South and East (<spn>Crotalus
 adamanteus</spn>) and West (<spn>Crotalus atrox</spn>), are the best
 known. See <xex>Illust.</xex> of <er>Fang</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Ground rattlesnake</b></col> <fld>(Zool.)</fld>, <cd>a
 small rattlesnake (<spn>Caudisona miliaria</spn> or <spn>Sistrurus
@@ -9983,7 +9983,7 @@ discoverer, <person>W. C. <etsep>R<oum/ntgen</etsep></person>.</cd> --
 <col><b>X ray</b></col>, <cd>the R<oum/ntgen ray; -- so called by its
 discoverer because of its enigmatical character, <it>x</it> being an
 algebraic symbol for an unknown quantity.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ray</ent><br/
 <hw>Ray</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -12548,7 +12548,7 @@ uncertain.]</ety> <def>Rusty and rancid; -- applied to salt meat.</def>
 t.</pos> <def>To attach again.</def> <note>The object reattached may
 have been an integral part which had never been "attached" (trans),
 e.g., to reattach a severed finger.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Reattachment</ent><br/
 <hw>Re`at*tach"ment</hw> <pr>(r<emac/`<acr/t*t<acr/ch"m<eit/nt)</pr>,
@@ -14198,7 +14198,7 @@ seclusion.</def><br/
 <p><sn>6.</sn> <def>Secret or abstruse part; <as>as, the difficulties
 and <ex>recesses</ex> of science; the deepest <ex>recesses</ex> of the
 mind</as>.</def> <rj><au>I. Watts.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <fld>(Bot. & Zool.)</fld> <def>A sinus.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -15004,7 +15004,7 @@ figuratively.</cd> <sd>(b)</sd> <cd>to include as a factor in one's
 plans or calculations; to anticipate.</cd> <sd>(c)</sd> <cd>to deal
 with; to handle; <as>as, I have to <ex>reckon with</ex> raising three
 children as well as doing my job</as>.</cd> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>After a long time the lord of those servants cometh, and
 <qex>reckoneth with</qex> them.</q> <rj><qau>Matt. xxv.
@@ -15074,7 +15074,7 @@ distance from the place indicated by the reckoning; -- said of a
 ship.</cd> -- <col><b>day of reckoning</b></col> <cd>the day or time
 when one must pay one's debts, fulfill one's obligations, or be punished
 for one's transgressions.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Reclaim</ent><br/
 <hw>Re*claim"</hw> <pr>(r<emac/*kl<amac/m")</pr>, <pos>v. t.</pos>
@@ -18446,7 +18446,7 @@ due to the initiative of Clara Barton. The <a
 href="http://www.redcross.org">American Red Cross</a> maintains a web
 page on the internet, where additional information can be
 found.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Redde</ent><br/
 <hw>Red"de</hw> <pr>(-de)</pr>, <def><pos>obs. imp.</pos> of
@@ -19183,7 +19183,7 @@ or saints' days, in the old calendars with red letters.</cd></cs><br/
 houses of prostitution are located; -- so called in allusion to the red
 light kept in front of many such resorts at night.</def> <mark>[Colloq.
 or Cant]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Red light</ent><br/
 <hw>Red light</hw>. <sn>1.</sn> <def>an electrically operated set of
@@ -19602,7 +19602,7 @@ certain kinds of iron.</def> -- <wordforms><wf>Red"-short`ness</wf>,
 common appellation for a North American Indian; -- so called from the
 color of the skin. It is now considered pejorative by some persons of
 North American Indian heritage.</def> <rj><au>Cooper.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Football)</fld> <def>A member of the
 <memberof><org>Washington Redskins</org></memberof>, a football
@@ -19624,7 +19624,7 @@ allied genera, native of India.</def> <sd>(b)</sd> <def>An American
 fly-catching warbler (<spn>Setophaga ruticilla</spn>). The male is
 black, with large patches of orange-red on the sides, wings, and tail.
 The female is olive, with yellow patches.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Redstreak</ent><br/
 <hw>Red"streak`</hw> <pr>(-str?k`)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -19792,7 +19792,7 @@ are <ex>reduced</ex> from their ores</as>.</def> <fld>(Chem.)</fld>
 other reducing agent; <as>as, ferric iron is <ex>reduced</ex> to ferrous
 iron; aldehydes can be <ex>reduced</ex> to alcohols by lithium
 hydride;</as> -- opposed to <ant>oxidize</ant>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>8.</sn> <fld>(Med.)</fld> <def>To restore to its proper place or
 condition, as a displaced organ or part; <as>as, to <ex>reduce</ex> a
@@ -20804,7 +20804,7 @@ system of iron or steel supports, such as bars, rods, or a heavy mesh,
 to provide increased tensile strength and shear resistance. Same as
 <er>Ferro-concrete</er>.</def><br/
 <syn><b>Syn. --</b> reinforced concrete.</syn>
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Reenforcement</ent><br/
 <hw>Re`en*force"ment</hw> <pr>(r?`?n*f?rs"m<it>e</it>nt)</pr>,
@@ -25292,7 +25292,7 @@ German empire (and of the Weimar Republic), which was composed of
 members elected for a term of three years by the direct vote of the
 people. This term is no longer (in 1997) applied to the German
 parliament. See also <er>Bundesrath</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <mark>[Note: from the 1913 definition]</mark> <def>The
 national representative body of Hungary, consisting of a House of
@@ -25300,7 +25300,7 @@ Magnates (including archdukes, peers, high officials of the Roman
 Catholic, Greek, and Protestant Churches, and certain other dignitaries)
 and a House of Representatives (in 1912 consisting of 453 members). See
 <er>Legislative</er>, <er>Diet</er>.</def> <mark>[archaic]</mark> <br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Reif</ent><br/
 <hw>Reif</hw> <pr>(r<emac/f)</pr>, <pos>n.</pos> <ety>[AS.
@@ -25596,7 +25596,7 @@ stop, by drawing the reins.</cd> <specif>Hence,</specif> <sd>(a)</sd>
 rein in</ex> is used commonly of superiors in a chain of command,
 ordering a subordinate to moderate or cease some activity deemed
 excessive.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Rein</ent><br/
 <hw>Rein</hw>, <pos>v. i.</pos> <def>To be guided by reins.</def>
@@ -25695,7 +25695,7 @@ system of iron or steel supports, such as bars, rods, or a heavy mesh,
 to provide increased tensile strength and shear resistance. Same as
 <er>Ferro-concrete</er>.</def> <altsp>[Also spelled <asp>reenforced
 concrete</asp>.]</altsp><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Reinforcement</ent><br/
 <hw>Re`in*force"ment</hw> <pr>(-m<it>e</it>nt)</pr>, <pos>n.</pos>
@@ -30626,7 +30626,7 @@ promise</as>.</def><br/
 <p><sn>3.</sn> <fld>(Card Playing)</fld> <def>To revoke; to play a card
 that cannot legally be played according to the rules.</def>
 <mark>[R.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Renerve</ent><br/
 <hw>Re*nerve"</hw> <pr>(r?-n?rv")</pr>, <pos>v. t.</pos> <def>To nerve
@@ -30815,7 +30815,7 @@ young ruminant.</def><br/
 lining, used for coagulating milk. The active principle in this
 coagulating action is the enzyme <er>rennin</er>.</def> <altsp>[Written
 also <asp>runnet</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Cheese rennet</b></col>. <fld>(Bot.)</fld> <cd>See under
 <er>Cheese</er>.</cd> -- <col><b>Rennet ferment</b></col> <fld>(Physiol.
@@ -30825,7 +30825,7 @@ power of curdling milk. The enzyme presumably acts by changing the
 casein of milk from a soluble to an insoluble form.</cd> --
 <col><b>Rennet stomach</b></col> <fld>(Anat.)</fld>, <cd>the fourth
 stomach, or abomasum, of ruminants.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Renneted</ent><br/
 <hw>Ren"net*ed</hw>, <pos>a.</pos> <def>Provided or treated with
@@ -31622,7 +31622,7 @@ compensation for a wrong, injury, etc.; also, the thing done or given;
 amends; satisfaction; indemnity; --used, e.g. in the phrase <col><b>make
 reparation</b></col>, <col><b>pay reparations</b></col>, <it>or</it>
 <col><b>make reparations</b></col>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>I am sensible of the scandal I have given by my loose writings,
 and make what <qex>reparation</qex> I am able.</q>
@@ -36302,7 +36302,7 @@ time, the word <ex>reserve</ex> applies both to the action of the person
 making the request, and to the action of the agent who takes the
 approproriate action (such as a notation in a book of reservations) to
 be certain that the accommodation is available at that time.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Hast thou seen the treasures of the hail, which I have
 <qex>reserved</qex> against the time of trouble?</q> <rj><qau>Job
@@ -36371,7 +36371,7 @@ exigency.</def> <sd>(b)</sd> <def>troops trained but released from
 active service, retained as a formal part of the military force, and
 liable to be recalled to active service in cases of national need (see
 <er>Army organization</er>, above).</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <fld>(Banking)</fld> <def>Funds kept on hand to meet
 liabilities.</def><br/
@@ -36918,7 +36918,7 @@ after the removal of a portion of its constituents; hence, an atom or
 group regarded as a portion of a molecule; a <altname>moiety</altname>
 or <altname>group</altname>; -- used as nearly equivalent to
 <altname>radical</altname>, but in a more general sense.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The term <xex>radical</xex> is sometimes restricted to
 groups containing carbon, the term <xex>residue</xex> and
@@ -37891,7 +37891,7 @@ certain relations of the capacity, inductance, resistance, and frequency
 of an alternating circuit; the tuning of a radio transmitter or receiver
 to send or detect waves of specific frequencies depends on this
 phenomenon.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Pulmonary resonance</b></col> <fld>(Med.)</fld>, <cd>the
 sound heard on percussing over the lungs.</cd> -- <col><b>Vocal
@@ -40439,7 +40439,7 @@ anything; <as>as, a <ex>retailer</ex> of merchandise; a
 <ex>retailer</ex> of gossip</as>; -- used also of businesses, including
 large corporations; <as>as, <org>Sears, Roebuck</org> is one the the
 country's largest <ex>retailers</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Retailment</ent><br/
 <hw>Re*tail"ment</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The act of
@@ -41230,7 +41230,7 @@ a resin without being such.</def><br/
 hydrocarbon oil <chform>C32H16</chform>, obtained by the distillation of
 resin, -- used as a solvent, as an antiseptic, and in printer's
 ink.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>One of the compounds which function as vitamin A.
 Called also <altname>vitamin A</altname>, <altname>vitamin A1</altname>
@@ -47929,7 +47929,7 @@ from the seeds of the castor-oil plant (<spn>Ricinus communalis</spn>).
 Called also <altname>ricidine</altname>. Ingestion may cause vomiting
 and various other toxic reactions, including liver and kidney damage,
 convulsions, hypotension, and death.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ricinoleate</ent><br/
 <hw>Ric`in*o"le*ate</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Chem.)</fld>
@@ -47944,7 +47944,7 @@ acid, obtained from castor oil as an oily substance,
 <chform>C18H34O3</chform> with a harsh taste. Formerly written
 <altname>ricinolic</altname> and formerly referred to as
 <altname>palmic</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>ricinoleic acid</ent><br/
 <hw>ric`in*o"le*ic ac"id</hw> <pr>(?)</pr>, <pos>n.</pos>
@@ -47954,7 +47954,7 @@ obtained from the castor-oil plant (<spn>Ricinus communis</spn>, or
 <fam>Euphorbiaceae</fam>; chemicaly it is d-12-hydroxyoleic acid
 (<chform>CH3(CH2)5.CH(OH).CH2.CH=CH.(CH2)7COOH</chform>). Formerly
 called <altname>palmic acid</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ricinolein</ent><br/
 <hw>Ric`in*o"le*in</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -51576,7 +51576,7 @@ cove.</as></def> <rj><au>Keats.</au></rj><br/
 <er>Rap</er>.]</ety> <fld>(Masonry)</fld> <def>A foundation or
 sustaining wall of stones thrown together without order, as in deep
 water or on a soft bottom, or in a river channel.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Riprap</ent><br/
 <hw>Rip"rap`</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -54490,7 +54490,7 @@ commission</as>.</def> <rj><au>Woolsey.</au></rj><br/
 <ets>Roger</ets>.]</ety> <def>A black flag with white skull and
 crossbones, formerly used by pirates; -- called also <altname>Jolly
 Roger</altname> and <altname>pirate flag</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Rogue</ent><br/
 <hw>Rogue</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F. <ets>rogue</ets>
@@ -55086,7 +55086,7 @@ roller</stype> of Africa is <spn>Corcia caudata</spn>
 <fam>Corciidae</fam> having malachite green, blue, purple-lilac, brown
 and sea-green feathers from head to tail; it is a popular sight with
 tourists in Africa.</note> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note>Zimbabwe Menu<br/
 The Lilac-breasted Roller (also lilacbreasted roller, <spn>Coracias
@@ -55144,7 +55144,7 @@ suspended from a monorail rather than resting on a track, and such cars
 may be made to swing outward at an angle near to the horizontal. It is a
 popular amusement at many amusement parks, but is sufficiently
 frightening to some people that they refuse to ride in one.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Roller skate</ent><br/
 <hw>Roll"er skate</hw>. <sn>1.</sn> <def>a shoe with a set of wheels
@@ -55300,7 +55300,7 @@ association, including both Japanese and Europeans, having for its
 object the changing of the Japanese method of writing by substituting
 Roman letters for Japanese characters. Laso known as <altname>Hyojun
 Romajikai</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Roman</ent><br/
 <hw>Ro"man</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L. <ets>Romanus</ets>,
@@ -56013,7 +56013,7 @@ polarized, or deflected by a magnetic field. They are used in examining
 opaque objects, especially in medicine for visualizing organs and other
 objects inside the human body, as for locating fractures or bullets, and
 examining internal organs for abnormalities.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Rood</ent><br/
 <hw>Rood</hw> <pr>(r<oomac/d)</pr>, <pos>n.</pos> <ety>[AS.
@@ -58392,7 +58392,7 @@ fixed, cut apart, and washed at a very rapid rate.</def><br/
 <hw>Ro"tor</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Elec.)</fld> <def>The
 rotating part of a generator or motor. Contrasted with
 <contr>stator</contr>, the stationary part.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Rotta</ent><br/
 <hw>Rot"ta</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Mus.)</fld> <def>See
@@ -59363,7 +59363,7 @@ firearms by a body of troops in which each soldier fires once.</def>
 <sd>(c)</sd> <def>One piece of ammunition for a firearm, used by
 discharging one piece at a time; <as>as, each soldier carried a hundred
 <ex>rounds</ex> of ammunition</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>15.</sn> <fld>(Mus.)</fld> <def>A short vocal piece, resembling a
 catch in which three or four voices follow each other round in a species
@@ -59376,7 +59376,7 @@ concluded, the yeast escaping through the bunghole.</def><br/
 
 <p><sn>17.</sn> <def>A vessel filled, as for drinking; <as>as, to drink
 a <ex>round</ex> od ale together</as>.</def> <mark>[R.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>18.</sn> <def>An assembly; a group; a circle; <as>as, a
 <ex>round</ex> of politicians</as>.</def> <rj><au>Addison.</au></rj><br/
@@ -59578,7 +59578,7 @@ speech</as>.</def><br/
 horizontal wheel or frame, commonly with wooden horses, etc., on which
 children ride; a merry-go-round; a carousel.</def>
 <mark>[British]</mark> <rj><au>Smart.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A dance performed in a circle.</def>
 <rj><au>Goldsmith.</au></rj><br/
@@ -60658,7 +60658,7 @@ sometimes of a pair of pins between which the oar rests on the edge of
 the gunwale, sometimes of a single pin passing through the oar, or of a
 metal fork or stirrup pivoted in the gunwale and suporting the oar; same
 as <er>oarlock</er>.</def> <mark>[Chiefly Brit.]</mark> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>One of the rings of masonry included in an arch
 having more than one ring.</def><br/
@@ -61142,7 +61142,7 @@ play a <ex>rubber</ex> of whist</as>.</def> <au>Beaconsfield.</au>
 
 <p><sn>3.</sn> <def>India rubber; caoutchouc; gum elastic; -- also
 called <altname>natural rubber</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>Any substance, whether natural or synthetic,
 resembling India rubber with respect to its elasticity[1].</def><br/
@@ -61308,7 +61308,7 @@ infective virus is called <causedby>Rubella virus</causedby>, or
 <gen>Rubivirus</gen>. If contracted by a woman during the first several
 months of pregnancy, <ex>rubella</ex> may cause serious abnormalities in
 the fetus.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>rubella virus</ent><br/
 <hw>ru*bel"la vi"rus</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The virus
@@ -64546,7 +64546,7 @@ also, the point thus scored; in cricket, a passing from one wicket to
 the other, by which one point is scored; <as>as, a player made three
 <ex>runs</ex>; the side went out with two hundred <ex>runs</ex>; the
 Yankees scored three <ex>runs</ex> in the seventh inning</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The <ldquo/<qex>runs</qex><rdquo/ are made from wicket to wicket,
 the batsmen interchanging ends at each <qex>run</qex>.</q> <rj><qau>R.
@@ -64587,7 +64587,7 @@ run</b></col>, <it>or</it> <col><b>The run of the mill</b></col>
 etc.</mcol>, <cd>ordinary persons; the generality or average of people
 or things; also, that which ordinarily occurs; ordinary current, course,
 or kind.</cd><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>I saw nothing else that is superior to <qex>the common run</qex>
 of parks.</q> <rj><qau>Walpole.</qau></rj><br/
@@ -65541,7 +65541,7 @@ as the official church of Russia, with special priveleges, by an act of
 the Russian Duma in 1997. The Metropolitan of Moscow, as Patriarch of
 the church, is regarded as the first among equals in order of deference
 among bishops of the church.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Russianize</ent><br/
 <hw>Rus"sian*ize</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To make

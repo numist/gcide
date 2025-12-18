@@ -2293,7 +2293,7 @@ streets</as>.</def><br/
 slow pace; <as>as, to <ex>walk</ex> one's horses; to <ex>walk</ex> the
 dog</as>.</def> <ldquo/ I will rather trust . . . a thief to
 <xex>walk</xex> my ambling gelding.<rdquo/ <rj><au>Shak.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <ety>[AS. <ets>wealcan</ets> to roll. See <er>Walk</er>
 to move on foot.]</ety> <def>To subject, as cloth or yarn, to the
@@ -2534,7 +2534,7 @@ prize.</def><br/
 <p><sn>2.</sn> <specif>Hence:</specif> <mark>(colloquially)</mark>
 <def>A one-sided contest; an uncontested, or an easy, victory.</def><br/
 <syn><b>Syn. --</b> walk; cake-walk.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Walkyr</ent><br/
 <hw>Wal"kyr</hw>, <pos>n.</pos> <fld>(Scand. Myth.)</fld> <def>See
@@ -3040,7 +3040,7 @@ United States, hence the name is often used for the money market and the
 financial interests of the country; -- in American financial
 publications, also referred to as <altname>the
 street</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Wallwort</ent><br/
 <hw>Wall"wort`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Bot.)</fld>
@@ -6495,7 +6495,7 @@ water color.</def><br/
 <p><sd>(j)</sd> <def>A thin coat of metal applied in a liquid form on
 any object, for beauty or preservation; -- called also
 <altname>washing</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <fld>(Naut.)</fld> <sd>(a)</sd> <def>The blade of an oar,
 or the thin part which enters the water.</def> <sd>(b)</sd> <def>The
@@ -7140,7 +7140,7 @@ desolate.</syn><br/
 <def>To be diminished; to lose bulk, substance, strength, value, or the
 like, gradually; to be consumed; to dwindle; to grow less; -- commonly
 used with <ptcl>away</ptcl>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The time <qex>wasteth</qex> night and day.</q>
 <rj><qau>Chaucer.</qau></rj><br/
@@ -8018,7 +8018,7 @@ covered with, waterproof fabric and filled with water, thus providing
 uniform support to the body lying on it; -- also a bed constructed so as
 to contain such a mattress. It is used in hospitals for bedridden
 patients, as well as in some private homes.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Water beech</ent><br/
 <hw>Wa"ter beech`</hw> <pr>(?)</pr>. <fld>(Bot.)</fld> <def>The American
@@ -9421,7 +9421,7 @@ lakes with respect to the flow of water by natural channels into them;
 the natural boundary of a basin; -- called also
 <altname>divide</altname> and <altname>water
 parting</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>a point in time marking an important transition
 between two situations, or phases of an activity; a turning
@@ -9674,7 +9674,7 @@ water upon burning buildings.</def><br/
 <p><sn>2.</sn> <def>A tower or standpipe used as a water storage
 reservoir, to deliver water at a required head of pressure, as to a
 fountain.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Water tree</ent><br/
 <hw>Wa"ter tree`</hw> <pr>(?)</pr>. <fld>(Bot.)</fld> <def>A climbing
@@ -9948,7 +9948,7 @@ hurdles, which the early settlers made of the long, pliable branches or
 of the split stems of the slender species. The bark of such trees is
 also called <ex>wattle</ex>. See also <cref>Savanna wattle</cref>, under
 <er>Savanna</er>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Wattle turkey</b></col>. <fld>(Zool.)</fld> <cd>Same as
 <er>Brush turkey</er>.</cd></cs><br/
@@ -13275,7 +13275,7 @@ of a wedge; cuneiform.</def><br/
 <col><b>Wedge-shaped characters</b></col></mcol>. <cd>See
 <cref>Arrow-headed characters</cref>, under <er>Arrowheaded</er>, and
 cf. <er>cuneiform</er>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>wedge gage</ent><br/
 <ent>wedge gauge</ent><br/
@@ -13668,7 +13668,7 @@ one for a <ex>week-end</ex></as>; also, a house party during a week-end.
 Contrasted to <contr>work days</contr>.</def> <note>Where work days
 continue throught Saturday morning, the <ex>weekend</ex> starts on
 Saturday at noon.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Weekly</ent><br/
 <hw>Week"ly</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn> <def>Of or
@@ -15911,7 +15911,7 @@ who wenches; a lewd man.</def><br/
 <hw>Wench"less</hw>, <pos>a.</pos> <def>Being without a wench.</def>
 <rj><au>Shak.</au></rj> <ldquo/Mr. Clinton, <ex>wenchless</ex> of late,
 has sublimated with public apologies.<rdquo/<br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Wend</ent><br/
 <hw>Wend</hw> <pr>(w<ecr/nd)</pr>, <mark>obs.</mark> <def><pos>p.
@@ -17024,7 +17024,7 @@ or quick, smart stroke.</def><br/
 large of the kind; something astonishing; -- applied especially to a
 bold lie. Now (1998) usually spelled <asp>whopper</asp>.</def>
 <mark>[Colloq.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Whopping</ent><br/
 <ent>Whapping</ent><br/
@@ -21183,7 +21183,7 @@ sounds produced in certain parts of it are concentrated by reflection
 from the walls to another part, so that whispers or feeble sounds are
 audible at a much greater distance than under ordinary circumstances.
 The dome of the U. S. capitol building is one example.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Whisperingly</ent><br/
 <hw>Whis"per*ing*ly</hw>, <pos>adv.</pos> <def>In a whisper, or low
@@ -22248,7 +22248,7 @@ one fourth (Mich., Neb., Ore., Va.); one having less than one half
 1970's, the term has little legal significance -- for some purposes, as
 in filling out questionnaires, a person's race is whatever the person
 claims it to be.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>White noise</ent><br/
 <hw>White noise</hw> <pr>(?)</pr>, <pos>n.</pos> <def>a mixture or
@@ -27682,7 +27682,7 @@ But fancy turns its point to him.</q> <rj><qau>Moore.</qau></rj><br/
 <p><sn>5.</sn> <def>To cut off the wings of or to wound in the wing; to
 disable a wing of; <as>as, to <ex>wing</ex> a bird</as>; also,
 <mark>[fig.]</mark> to wound the arm of a person.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>To wing a flight</b></col>, <cd>to exert the power of
 flying; to fly.</cd></cs><br/
@@ -28538,7 +28538,7 @@ to operate the puppets in a puppet show;</def> <specif>hence</specif>
 influences controlling the action of a person or organization; <as>as,
 to pull the <ex>wires</ex> for office</as>; -- in this sense, synonymous
 with <altname>strings</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>One who picks women's pockets.</def> <mark>[Thieves'
 Slang]</mark><br/
@@ -28702,7 +28702,7 @@ transmisssion, in which the messages, data, etc., are transmitted
 through space by electric waves; <as>as, a <ex>wireless</ex>
 message</as>; a <ex>wireless</ex> network; a <ex>wireless</ex>
 keyboard.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><cs>-- <mcol><col><b>Wireless telegraphy</b></col> <it>or</it>
 <col><b>Wireless telegraph</b></col></mcol> <fld>(Elec.)</fld>, <cd>any
@@ -28816,7 +28816,7 @@ one that wires anything.</def><br/
 <p><sn>2.</sn> <def>The wires or conductors employed in any system in
 which electric voltages or current are transmitted between
 components.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Wiry</ent><br/
 <hw>Wir"y</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[Written also
@@ -31569,7 +31569,7 @@ masses, rarely in tabular crystals; tabular spar.</def><br/
 plano-convex lenses. It is designed to correct spherical aberration and
 chromatic dispersion.</def> <note>Under "wollastonite" the eponymous
 inventor is described as a chemist.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Wolle</ent><br/
 <hw>Wolle</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Wool.</def>
@@ -31586,7 +31586,7 @@ formerly <spn>Gulo luscus</spn>), of the weasel family
 <fam>Mustelidae</fam>, about the size of a large badger; called also
 <altname>glutton</altname> and <altname>carcajou</altname>. It is a
 native of the northern parts of America, Europe, and Asia.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A nickname for an inhabitant of Michigan.</def>
 <mark>[U. S.]</mark><br/
@@ -31790,7 +31790,7 @@ Temperance Union</altname> and by its acronym <altname>WCTU</altname> or
 <altname>W.C.T.U.</altname>. It was one of the political forces leading
 to passage of the constitutional amendment, later repealed, which
 prohibited the sale of alcoholic beverages.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Womb</ent><br/
 <hw>Womb</hw> <pr>(w<oomac/m)</pr>, <pos>n.</pos> <ety>[OE.
@@ -38408,7 +38408,7 @@ habit of turning the neck around in different directions. Called also
 <altname>cuckoo's mate</altname>, <altname>snakebird</altname>,
 <altname>summer bird</altname>, <altname>tonguebird</altname>, and
 <altname>writheneck</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Wrynecked</ent><br/
 <hw>Wry"necked`</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Having a distorted

@@ -798,7 +798,7 @@ classified as <spn>Omphalotus olearius</spn>. It is poisonous and is
 sometimes found on hardwood tree stumps.</def> <wns>[wns=1]</wns><br/
 <syn><b>Syn. --</b> jack-a-lantern, <spn>Clitocybe
 illudens</spn>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a pale light sometimes seen at night over marshy
 ground; an <er>ignis fatuus</er>; a will-o'-the-wisp</def>.
@@ -814,7 +814,7 @@ holes cut in the rind and so shaped that when it is illuminated by a
 candle inside, the features of a human face, cat's face, etc. appear in
 a glowing yellow color. It is used mostly as a decoration at
 Halloween.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Jackpot</ent><br/
 <hw>Jackpot</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>Same as
@@ -909,7 +909,7 @@ instrument, without touching or disturbing the rest of the pile. See
 sticks of different colors, each color having different values for
 scoring; the sticks are dislodged from the pile with the hand or with
 one of the sticks.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>jackstraws</ent><br/
 <hw>jack"straws`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The game played
@@ -1574,7 +1574,7 @@ large, dark, somewhat angular rings, each generally inclosing one or two
 dark spots. It is chiefly arboreal in its habits. It is also called the
 <altname>panther</altname> and the <altname>American
 tiger</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Jaguarondi</ent><br/
 \'d8<hw>Ja`gua*ron"di</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Native
@@ -2006,7 +2006,7 @@ prop., the rose-apple tree or its fruit, fr. Skr. <ets>jambu</ets>,
 <ets>jamb<umac/</ets>.]</ety> <def>The Java plum; also, a drug obtained
 from its bark and seeds, formerly used as a remedy for
 diabetes.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Jamboree</ent><br/
 <hw>Jam`bo*ree"</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Etym. uncertain.
@@ -2102,7 +2102,7 @@ preserves.</def><br/
 <as>as, the auditorium was <ex>jammed</ex> to the
 rafters</as>.</def><br/
 <syn><b>Syn. --</b> full, jam-packed, packed.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>jampack</ent><br/
 <hw>jampack</hw> <pos>v. t.</pos> <sn>1.</sn> <def>to stuff; to fill
@@ -3352,7 +3352,7 @@ improvisation, prominent solo segments, and great freedom in harmonic
 idiom played frequently in a polyphonic style, on various instruments
 including horn, saxophone, piano and percussion, but rarely stringed
 instruments.</def> <wns>[wns=1]</wns><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>empty or insincere or exaggerated talk; <as>as,
 don't give me any of that <ex>jazz</ex></as>.</def>
@@ -3809,7 +3809,7 @@ used metaphorically; <as>as, when he pulled a gun on me, my knees turned
 to <ex>Jell-O</ex>.</as>.</def> <mark>[Trademark]</mark> <note>Jell-O
 was originally a trademark and is still protected by trademark law, but
 is often used as one word, uncapitalized in informal writing.</note><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>jelly</ent><br/
 <hw>jel"ly</hw> <pr>(?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
@@ -3940,7 +3940,7 @@ wren.</def><br/
 
 <p><cs><col><b>Jenny ass</b></col> <fld>(Zool.)</fld>, <cd>a female ass;
 also, a female of certain other animals.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Jenny</ent><br/
 <hw>Jen"ny</hw>, <pos>n.</pos> <ety>[A corruption of <ets>gin</ets> an
@@ -4967,7 +4967,7 @@ Jew</b></col>, <cd>any of several house plants of the genera
 <gen>Zebrina</gen> and <gen>Tradescantia</gen> having white-striped
 leaves, especially the creeping plants <spn>Zebrina pendula</spn> and
 <spn>Tradescantia fluminensis</spn>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Jew</ent><br/
 <hw>Jew</hw> <pr>(j<umac/ <it>or</it> j<oomac/)</pr>, <pos>a.</pos>
@@ -5101,7 +5101,7 @@ America; it has been widely introduced elsewhere.</def><br/
 <hw>Jew"ess</hw>, <pos>n.</pos>, <mord><pos>fem.</pos> of
 <er>Jew</er></mord>. <def>A female Jew; a Hebrew woman; a female
 adherent of Judaism.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Jewfish</ent><br/
 <hw>Jew"fish`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
@@ -5507,7 +5507,7 @@ small red mites (esp. <spn>Tetranychus irritans</spn> and
 beneath the skin of man and various animals, causing great annoyance.
 Also called <altname>chigger</altname>.</def> <mark>[Southern U.
 S.]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Jigger</ent><br/
 <hw>Jig"ger</hw>, <pos>n.</pos> <ety>[See <er>Jig</er>, <pos>n. &
@@ -5854,7 +5854,7 @@ living <xex>jingo</xex>.<rdquo/ <rj><au>Goldsmith.</au></rj><br/
 <p><sn>2.</sn> <def>A statesman who pursues, or who favors, aggressive,
 domineering policy in foreign affairs; a bellicose superpatriot or
 chauvinist.</def> <mark>[Cant, Eng.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <note>
 <p><hand/ This sense arose from a doggerel song which was popular
@@ -5994,7 +5994,7 @@ that was popular in the 1940s, having few standardized steps and
 personalized with various twirls, twists, and acrobatic moves; it was
 performed often to the accompaniment of swing or boogie-woogie
 tunes.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>jitterbug</ent><br/
 <hw>jitterbug</hw> <pos>v. i.</pos> <def>to do the jitterbug.</def><br/
@@ -6012,7 +6012,7 @@ tunes.</def><br/
 upset or frightened; -- of a person.</def><br/
 <syn><b>Syn. --</b> edgy, fidgety, high-strung, in suspense(predicate),
 jumpy, nervous, nervy, overstrung, restive, uneasy, uptight.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>jiujitsu</ent><br/
 <hw>jiujitsu</hw> <pos>n.</pos> <ety>[Jap., <tran>soft
@@ -6106,7 +6106,7 @@ occasional work, of various kinds, or for various people.</cd> --
 <col><b>to do a job on</b></col>, <cd>to harm badly or destroy.</cd>
 <mark>[slang]</mark> -- <col><b>on the job</b></col>, <cd>alert;
 performing a responsibility well.</cd> <mark>[slang]</mark></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Job</ent><br/
 <hw>Job</hw> <pr>(j<ocr/b)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. &
@@ -6606,7 +6606,7 @@ hence, a routine habit or method, persistently adhered to.</cd>
 <hw>Jog"ger</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One who jogs; <as>as,
 the paths in Central Park on a summer Saturday are filled with
 <ex>joggers</ex></as>.</def> <rj><au>Dryden.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Jogging</ent><br/
 <hw>Jog"ging</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The act of giving a
@@ -7006,7 +7006,7 @@ resort, as for smoking opium; -- also used for a commercial
 establishment, implying a less than impeccable reputation, but often in
 jest; <as>as, talking about a high-class <ex>joint</ex> is an
 oxymoron</as>.</def> <mark>[Slang]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>11.</sn> <def>a marijuana cigarette.</def>
 <mark>[Slang]</mark><br/
@@ -7388,7 +7388,7 @@ ice cream on the table?</as>.</def><br/
 <hw>joking</hw> <pos>adj.</pos> <def>intended as a joke; -- of
 communications.</def><br/
 <syn><b>Syn. --</b> jesting, jocose, jocular, jocund.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>no joking matter</b></col> <cd>a serious
 matter.</cd></cs><br/
@@ -7880,7 +7880,7 @@ times the absolute joule. The absolute <ex>joule</ex> is approximately
 equal to 0.737562 foot pounds, 0.239006 gram-calories (small calories),
 and 3.72506 x 10<exp>-7</exp> horsepower-hours, and 0.000948451
 B.t.u.</def> <au>HCP61</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Joule's equivalent</b></col>. <cd>See under
 <er>Equivalent</er>, <pos>n.</pos></cd></cs><br/
@@ -8002,7 +8002,7 @@ newspapers, magazines, broadcasting media such as radio or television,
 or other news media such as distribution over the internet; <as>as,
 political <ex>journalism</ex>; broadcast <ex>journalism</ex>; print
 <ex>journalism</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q><qex>Journalism</qex> is now truly an estate of the realm.</q>
 <rj><qau>Ed. Rev.</qau></rj><br/
@@ -8025,7 +8025,7 @@ or diary; a diarist.</def> <mark>[Obs.]</mark>
 public news media, such as newspapers, magazines, radio, television, or
 internet; also, an editorial or other professional writer for a
 periodical.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Journalistic</ent><br/
 <hw>Jour"nal*is"tic</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Pertaining to
@@ -8078,7 +8078,7 @@ time.</def><br/
 <p><sn>3.</sn> <specif>Hence:</specif> <mark>[figurative]</mark>, <def>A
 passage through life, or a passage through any significant experience,
 or from one state to another.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q><qex>We</qex> must all have the same <qex>journey's</qex> end.</q>
 <rj><qau>Bp. Stillingfleet.</qau></rj></p>
@@ -8145,7 +8145,7 @@ apprenticeship and is a competent worker in a handicraft or trade, but
 has not received recognition as a master; -- distinguished from
 <contr>apprentice</contr> and from <contr>master
 workman</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>I have thought some of nature's <qex>journeymen</qex> had made
 men, and not made them well.</q> <rj><qau>Shak.</qau></rj><br/
@@ -8175,7 +8175,7 @@ of <ets>jungere</ets> to join. See <er>Join</er>, and cf.
 <er>Jostle</er>.]</ety> <sn>1.</sn> <def>To engage in mock combat on
 horseback, as two knights in the lists; to tilt.</def> <altsp>[Written
 also <asp>just</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>For the whole army to <qex>joust</qex> and tourney.</q>
 <rj><qau>Holland.</qau></rj><br/
@@ -9048,7 +9048,7 @@ meet new cases, to provide new or better remedies, etc., and often used
 opprobriously of acts of judicial interpretation considered as doing
 this. <ex>Judge-made</ex> law is contrasted with <contr>statutory
 law</contr> and <contr>civil law</contr>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><q>The law of the 13th century was <qex>judge-made</qex> law in a
 fuller and more literal sense than the law of any succeeding century has
@@ -9379,7 +9379,7 @@ being judicious; sagacity; sound judgment.</def><br/
 <hw>judo</hw> <pos>n.</pos> <def>a sport adapted from jujitsu,
 originally a method of self-defense without weapons, and similar to
 wrestling; it was developed in Japan.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Jug</ent><br/
 <hw>Jug</hw> <pr>(j<ucr/g)</pr>, <pos>n.</pos> <ety>[Prob. fr.
@@ -9500,7 +9500,7 @@ unclean, and any spilling of blood in the presence of the idol is a
 pollution. As a result of this erroneous belief, however, the word
 <er>juggernaut</er> is now used principally in the figurative sense
 2.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Any large, unstoppable force, power, or popular
 movement which defeats or destroys any person who gets in its way or
@@ -9523,7 +9523,7 @@ amusement and sport by tricks of skill; to conjure; especially, to
 maintain several objects in the air at one time by tossing them up with
 one hand, catching them with the other hand, and passing them from the
 catching to the tossing hand.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>To practice artifice or imposture.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -9589,7 +9589,7 @@ and cf. <er>Jongleur</er>, <er>Joculator</er>.]</ety><br/
 tricks by sleight of hand; one skilled in legerdemain; a conjurer.</def>
 <mark>[Archaic]</mark> <note>This sense is now expressed by
 <altname>magician</altname> or <altname>conjurer</altname>.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>As nimble <qex>jugglers</qex> that deceive the eye.</q>
 <rj><qau>Shak.</qau></rj><br/
@@ -10233,7 +10233,7 @@ bail</b></col>, <cd>to abscond while at liberty under bail bonds.</cd>
 begin to run (in a footrace) before the starting gun has fired; hence,
 <mark>(fig.)</mark> to begin any activity before the designated starting
 time.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Jump</ent><br/
 <hw>Jump</hw>, <pos>n.</pos> <sn>1.</sn> <def>The act of jumping; a
@@ -10722,7 +10722,7 @@ young. See <er>Juvenile</er>.]</ety><br/
 
 <p><sn>1.</sn> <def>Less advanced in age than another; younger.
 Abbreviated <abbr>Jr.</abbr></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ <xex>Junior</xex> is applied to distinguish the younger
 of two persons bearing the same name in the same family, and is opposed
@@ -10754,7 +10754,7 @@ life.</def><br/
 term; -- used of the third or next to final year in a U. S. high school
 or college. See <er>junior</er>{2}, <pos>n.</pos>.</def><br/
 <syn><b>Syn. --</b> third-year.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Junior</ent><br/
 <hw>Jun"ior</hw>, <pos>n.</pos> <sn>1.</sn> <def>A younger
@@ -11081,7 +11081,7 @@ the remainder of the planets combined. It has an average solar day equal
 to 9.842 earth hours. The rapid revolution causes a noticeable
 flattening at the poles; the diameter at the equator is 71,370 km, and
 at the poles 66,644 km.</def> <au>HCP61</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Jupiter's beard</b></col>. <fld>(Bot.)</fld> <sd>(a)</sd>
 <cd>A South European herb, with cymes of small red blossoms
@@ -11154,7 +11154,7 @@ mountains. It was noted for the predominance of dinosaurs on land, and
 the development of the first birds and mammals.</def> --
 <def2><pos>n.</pos> <def>The Jurassic period or formation; -- called
 also the <altname>Jura</altname>.</def></def2><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Jurat</ent><br/
 <hw>Ju"rat</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Prov. F.
@@ -11407,7 +11407,7 @@ legally adduced. In criminal trials the number of such persons is
 usually twelve, but in civil cases and in grand juries it may different.
 See <cref>Grand jury</cref> under <er>Grand</er>, and
 <er>Inquest</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The <qex>jury</qex>, passing on the prisoner's life.</q>
 <rj><qau>Shak.</qau></rj><br/
@@ -11448,7 +11448,7 @@ are available; makeshift; <as>as, the survivors used
 <ex>jury-rigged</ex> fishing gear</as>. See <er>Jury</er>,
 <pos>a.</pos></def><br/
 <syn><b>Syn. --</b> improvised, makeshift.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Jussi</ent><br/
 <hw>Jus"si</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A delicate fiber,

@@ -120,7 +120,7 @@ jabber.</def> <rj><au>Shak.</au></rj><br/
 <p><sn>2.</sn> <def>To utter inarticulate sounds with rapidity; -- used
 of fowls as well as people; <as>as, <ex>gabbling</ex>
 geese</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Gabble</ent><br/
 <hw>Gab"ble</hw>, <pos>n.</pos> <sn>1.</sn> <def>Loud or rapid talk
@@ -526,7 +526,7 @@ metallic element of the Lanthanide series, with a characteristic
 spectrum, found associated with yttrium and other rare earth elements.
 Symbol, <it>Gd</it>; it has an atomic number of 64, an atomic weight of
 157.25 (C=12.011), and a valence of +3.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Gadsman</ent><br/
 <hw>Gads"man</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One who uses a gad or
@@ -1640,7 +1640,7 @@ formerly called <altname>flying lemurs</altname>. See
 <def>A group of people with some common characteristic, especially a
 coterie of undesirable people.</def><br/
 <syn><b>Syn. --</b> rogue's gallery.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Galericulate</ent><br/
 <hw>Gal`er*ic"u*late</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -2801,7 +2801,7 @@ weather, especially a waterproof rubber overshoe extending over the
 ankle, worn over one's regular shoes; now usually written
 <asp>galosh</asp>. It is used mostly in the plural; <as>as, it's
 raining, so put your <ex>galoshes</ex> on</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>A gaiter, or legging, covering the upper part of the
 shoe and part of the leg.</def><br/
@@ -3691,7 +3691,7 @@ Gamma-ray detectors orbited above the atmosphere have found bursts of
 gamma radiation, in some cases associated with visually observed
 supernova explosions, but in most cases from unidentified
 sources.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Gammer</ent><br/
 <hw>Gam"mer</hw> <pr>(g<acr/m"m<etil/r)</pr>, <pos>n.</pos>
@@ -3740,7 +3740,7 @@ of backgammon, before an antagonist has been able to get his
 board; <as>as, to <ex>gammon</ex> a person</as>. In certain variants of
 the game one who <ex>gammons</ex> an opponent scores twice the normal
 value of the game.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>To impose on; to hoax; to cajole.</def>
 <mark>[Colloq.]</mark> <rj><au>Hood.</au></rj><br/
@@ -3907,7 +3907,7 @@ and there to hang until they die.</q> <rj><qau>Sandys.</qau></rj><br/
 <hw>Gandhi</hw> <pos>adj.</pos> <def><person>Mohandas Gandhi</person>, a
 Hindu nationalist and religious leader, who preached non-violent
 resistance to oppression.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Gandhian</ent><br/
 <hw>Gandhian</hw> <pos>adj.</pos> <def>of or pertaining to
@@ -4600,7 +4600,7 @@ America.</cd></cs><br/
 <it>or</it> (<it>Brit.</it>) g<adot/r"<asl/j)</pr>, <pos>n.</pos>
 <ety>[F.]</ety> <sn>1.</sn> <def>an enclosed structure for housing or
 parking motor vehicles, especially automobiles.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(A<eum/ronautics)</fld> <def>A shed for housing an
 airship or flying machine; a hangar.</def><br/
@@ -4645,7 +4645,7 @@ called the <altname>M-1</altname>, used by soldiers of the U. S. army in
 World War II and Korea. It was the standard weapon issued to
 infantrymen.</def><br/
 <syn><b>Syn. --</b> Garand rifle, M-1, M-1 rifle.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Garancin</ent><br/
 <hw>Gar"an*cin</hw> <pr>(?; 104)</pr>, <pos>n.</pos> <ety>[F.
@@ -4798,7 +4798,7 @@ Archipelago; -- so called in honor of Dr.
 <p><sn>2.</sn> <def>A serving boy or man; a waiter; -- used in direct
 address; <as>as, <ex>garcon</ex>, please bring a glass of water</as> --
 in Eng. chiefly applied to French waiters.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Gard</ent><br/
 <hw>Gard</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[See <er>Garde</er>,
@@ -6090,7 +6090,7 @@ additives to improve its performance in internal combustion engines.
 and in giving illuminating power to water gas. See
 <er>Carburetor</er>.</def><br/
 <syn><b>Syn. --</b> petrol[Brit].</syn>
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Gasolene engine</ent><br/
 <ent>Gasoline engine</ent><br/
@@ -6767,7 +6767,7 @@ Scot.]</mark><br/
 <fld>(Cookery)</fld> <def>Any of various rich and elaborate cakes,
 particularly a light sponge cake having a rich filling or rich icing,
 such as <stype>gateau foret noire</stype> (Black Forest Cake).</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>gatecrash</ent><br/
 <hw>gate"crash`</hw> <pos>v. t.</pos> <def>To enter uninvited into a
@@ -8628,7 +8628,7 @@ derived from, earthy or vegetable mold.</def><br/
 <pr>(g<amac/"sh<adot/z)</pr></plu>. <ety>[Jap., art person.]</ety>
 <def>A Japanese singing and dancing girl, trained to provide
 entertainment and company for a man or group of men.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Geissler tube</ent><br/
 <hw>Geis"sler tube`</hw> <pr>(?)</pr>. <fld>(Elec.)</fld> <def>A glass
@@ -12494,7 +12494,7 @@ and trees, and often stands erect on its hind legs, leaning against the
 bush, to browse on the higher branches; in this habit it is distinctive
 and easy to recognize.</def><br/
 <syn><b>Syn. --</b> <spn>Litocranius walleri</spn>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Gerfalcon</ent><br/
 <hw>Ger"fal`con</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
@@ -12736,7 +12736,7 @@ resembles tin, and is in general identical with the predicted
 <altname>ekasilicon</altname>. Symbol Ge. Atomic number 32. Atomic
 weight 72.59. It has excellent semiconductor properties, and is used in
 transistors and diodes.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Germanization</ent><br/
 <hw>Ger`man*i*za"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The act of
@@ -12789,7 +12789,7 @@ applied to any agent which has a killing action upon living
 microorganisms, particularly bacteria or viruses, which are the cause of
 many infectious diseases.</def><br/
 <syn><b>Syn. --</b> antiseptic.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>germicide</ent><br/
 <hw>ger"mi*cide</hw> <pr>(j<etil/r"m<icr/*s<imac/d)</pr>, <pos>n.</pos>
@@ -12905,7 +12905,7 @@ contagious and infectious diseases, suppurative lesions, etc., to the
 agency of germs, i.e. pathogenic microorganisms. The science of
 bacteriology was developed after this theory had been
 established.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Germule</ent><br/
 <hw>Germ"ule</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Dim. fr.
@@ -13594,7 +13594,7 @@ longer thought possible; <as>as, many thousands died at
 <ex>Gettysburg</ex></as>. See also <er>Gettysburg
 Address</er>.</def><br/
 <syn><b>Syn. --</b> battle of Gettysburg.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Gettysburg Address</ent><br/
 <hw>Gettysburg Address</hw> <pos>prop. n.</pos> <def>The popular name of
@@ -14355,7 +14355,7 @@ from the fungus <spn>Gibberella fujikuroi</spn>; more than 60 related
 gibberelins are known. The most important is <stype>gibberellin
 A<sub>3</sub></stype>, also called <stype>gibberellic acid</stype>. They
 are used in agriculture for promoting plant growth.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>gibberish</ent><br/
 <hw>gib"ber*ish</hw> <pr>(j<icr/b"b<etil/r*<icr/sh <it>or</it>
@@ -15104,7 +15104,7 @@ Penzance<rdquo/ (1879), <ldquo/Patience<rdquo/ (1881),
 limited<rdquo/ (1893). The light operas proved very popular and continue
 to be performed over one hundred years later. He also published other
 works.</def><br/
-[<source>Century Dict. 1906</source> <source>+PJC</source>]</p>
+[<source>Century Dict. 1906</source> + <source>PJC</source>]</p>
 
 <p><ent>Gilbert and Sullivan</ent><br/
 <hw>Gilbert and Sullivan</hw> <def><person>William Schwenk
@@ -15538,7 +15538,7 @@ great value.</def><br/
 <def>Ornamental objects of no great value.</def><br/
 <syn><b>Syn. --</b> falderal, folderol, frills, nonsense, trumpery,
 trinkets, gewgaws, knickknacks, tchotchkes.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>gimel</ent><br/
 <hw>gimel</hw> <pos>n.</pos> <def>the 3rd letter of the Hebrew
@@ -15916,7 +15916,7 @@ commercial establishment where alcoholic drinks are served over a
 counter; a barroom; -- a disparaging term suggesting a cheap or
 disreputable bar.</def><br/
 <syn><b>Syn. --</b> barroom, bar-room, bar, saloon, taproom.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Ginnee</ent><br/
 <hw>Gin"nee</hw> <pr>(?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
@@ -16023,7 +16023,7 @@ than its hind legs. There are three types, having different patterns of
 spots on the pelt and different territories: the <stype>Reticulated
 Giraffe</stype>, the <stype>Masai Giraffe</stype>, and the <stype>Uganda
 Giraffe</stype>. Intermediate crosses are also observed.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Giraffidae</ent><br/
 <hw>Giraffidae</hw> <pos>prop. n.</pos> <def>The natural family of
@@ -16488,7 +16488,7 @@ fastened upon the back of a horse.</def><br/
 waist or belly, or a box ; the circumference of anything; <as>as, in
 order to be acceptable for mailing, the total of height and
 <ex>girth</ex> of a package must not exceed 63 inches</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>He's a lusty, jolly fellow, that lives well, at least three yards
 in the <qex>girth</qex>.</q> <rj><qau>Addison.</qau></rj><br/
@@ -18245,7 +18245,7 @@ it with a glass burnisher.</def><br/
 vases, or other decorative or practical items from molten glass,
 especially one whose occupation is to make objects by blowing and
 shaping hot glass in its viscous semiliquid state.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>glass blowing</ent><br/
 <ent>glassblowing</ent><br/
@@ -19787,7 +19787,7 @@ discomfort; -- usually in a bad sense.</def><br/
 of a semiliquid or viscous substance; <as>as, a <ex>glob</ex> of glue
 fell on my shoe</as>.</def><br/
 <syn><b>Syn. --</b> ball, clod, lump, clump, chunk.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>global</ent><br/
 <hw>glob"al</hw> <pos>adj.</pos> <sn>1.</sn> <def>involving the entire
@@ -21681,7 +21681,7 @@ intermediate between glutaric and aconitic acids.</def><br/
 especially the great muscle of the buttock (the <stype>gluteus
 maximus</stype>); also, the corresponding muscle in many lower
 animals.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ In man, the <xex>gluteus</xex> is composed of three
 distinct parts, which extend and abduct the thigh, and help support the
@@ -21842,7 +21842,7 @@ gulo</spn> formerly <spn>Gulo luscus</spn>), of the weasel family
 <altname>carcajou</altname>. It was formerly believed to be inordinately
 voracious, whence the name. It is a native of the northern parts of
 America, Europe, and Asia.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Glutton bird</b></col> <fld>(Zool.)</fld>, <cd>the giant
 fulmar (<spn>Ossifraga gigantea</spn>); -- called also <altname>Mother
@@ -23405,7 +23405,7 @@ hockey, it is a net at each end of the soccer field into which the
 soccer ball or hocjey puck must be propelled; in basketball, it is the
 basket{7} suspended from the backboard, through which the basketball
 must pass.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <fld>(Sport)</fld> <def>The act or instance of propelling
 the ball or puck into or through the goal{3}, thus scoring points;
@@ -24291,7 +24291,7 @@ action, rather than take instructions; an enterprising person; a person
 with a strong drive to accomplish useful goals; especially, one whose
 career progresses rapidly.</def> <wns>[wns=1]</wns><br/
 <syn><b>Syn. --</b> whizz-kid, whiz-kid, ball of fire.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Goggle</ent><br/
 <hw>Gog"gle</hw> <pr>(?)</pr>, <pos>v. i.</pos> <vmorph>[<pos>imp. & p.
@@ -25390,7 +25390,7 @@ yellowish green layer in certain lichens.</def><br/
 fr. Heb. <ets>gann<amac/bh</ets> thief.]</ety> <def>A pickpocket or
 thief.</def> <altsp>[Also spelled <asp>ganef</asp>, <asp>gonif</asp>,
 and <asp>gonoph</asp>.]</altsp> <mark>[Eng. Slang]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Gonimia</ent><br/
 \'d8<hw>Go*nim"i*a</hw> <pr>(?)</pr>, <pos>n. pl.</pos> <ety>[NL., fr.
@@ -25489,7 +25489,7 @@ Gr. <?/ semen, the genitals + NL. & E. <ets>coccus</ets>.]</ety>
 genus <gen>Neisseria</gen> (formerly <gen>Micrococcus</gen>), found in
 the secretion in gonorrhea, and constituting the cause of this
 disease.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Gonoph</ent><br/
 <hw>Gon"oph</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[From Yiddish, prob.
@@ -25524,7 +25524,7 @@ the urethra and vagina, and characterized by a mucopurulent discharge,
 pain in urination, and chordee; clap. It is caused by infection with the
 bacterium <spn>Neiseria gonorrheae</spn>, and is commonly transmitted by
 sexual intercourse.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Gonorrhoeal</ent><br/
 <ent>Gonorrheal</ent><br/
@@ -25899,7 +25899,7 @@ companionship; companionableness.</def><br/
 <hw>good-hearted</hw> <pos>adj.</pos> <def>benevolent.</def>
 <ant>malevolent</ant><br/
 <syn><b>Syn. --</b> kind, kindly, openhearted.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Good-humored</ent><br/
 <hw>Good`-hu"mored</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Having a
@@ -26200,21 +26200,21 @@ even if treated badly or ineptly; foolproof; -- of devices, plans,
 recipes, etc.; <as>as, nothing running under Windows is completely
 <ex>goofproof</ex>.</as></def><br/
 <syn><b>Syn. --</b> foolproof.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>goofproof</ent><br/
 <hw>goof"proof`</hw> <pos>v. t.</pos> <def>To design (a device or plan
 of action) so that it will function properly even if treated badly or
 executed ineptly; foolproof.</def><br/
 <syn><b>Syn. --</b> foolproof.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>goofy</ent><br/
 <hw>goofy</hw> <pos>adj.</pos> <def>foolish and silly, or appearing
 silly; <as>as, he wore a <ex>goofy</ex> hat</as>.</def><br/
 <syn><b>Syn. --</b> cockamamie, cockamamy, fool(prenominal), sappy,
 silly, wacky, zany, unreasonable.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>google</ent><br/
 <hw>goo"gle</hw> <pos>n.</pos> <fld>(Computers)</fld> <def>To search for
@@ -27963,7 +27963,7 @@ acid in the blood, and leads to deposition of crystals of sodium urate
 in cartilage within joints and in connective tissue. It can be
 alleviated by a diet low in purines, and is treated by drugs which block
 formation of uric acid.</def> <rj><au>Dunglison.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>A disease of cornstalks. See <cref>Corn fly</cref>,
 under <er>Corn</er>.</def><br/
@@ -30067,7 +30067,7 @@ educational laws. In different communities, the <ex>grammar school</ex>
 together with a kindergarten. Schools between the primary school and
 high school are now commonly termed <contr>middle school</contr> or
 <contr>intermediate school</contr>.</cd><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Grammar</ent><br/
 <hw>Gram"mar</hw>, <pos>v. i.</pos> <def>To discourse according to the
@@ -30202,7 +30202,7 @@ word <er>phonograph</er> (or <er>hi-fi</er>), and technological changes
 have made the term sound antiquated, and it is usually used to refer to
 older non-electronic versions of the phonograph.</def>
 <mark>[obsolescent]</mark> <br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Grampus</ent><br/
 <hw>Gram"pus</hw> <pr>(?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
@@ -30256,7 +30256,7 @@ husked; a cornhouse.</def><br/
 region fertile in grain; in this sense, equivalent to
 <altname>breadbasket</altname>, used figuratively; <as>as, Ukraine, the
 <ex>granary</ex> of the Soviet Union</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The exhaustless <qex>granary</qex> of a world.</q>
 <rj><qau>Thomson.</qau></rj><br/
@@ -30911,7 +30911,7 @@ the National Institutes of Health to study cancer.</as></def>
 <note>Grants for research and other purposes are given usually by
 government agencies, charitable foundations, or industrial
 organizations.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <fld>(Law)</fld> <def>A transfer of property by deed or
 writing; especially, an appropriation or conveyance made by the
@@ -31149,7 +31149,7 @@ acid pulp.</def> <wns>[wns=1]</wns><br/
 <p><sn>2.</sn> <def>The large yellow fruit of the <spn>Citrus
 paradisi</spn>, having somewhat acid juicy pulp. It is a popular
 breakfast food.</def> <wns>[wns=2]</wns><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Grapeless</ent><br/
 <hw>Grape"less</hw>, <pos>a.</pos> <def>Wanting grapes or the flavor of
@@ -31201,7 +31201,7 @@ writing</sig>; also, <sig>a writer</sig> or <sig>an instrument that
 produces a written or visible record of a measurement</sig>, such as a
 spectro<ex>graph</ex>; <as>as, auto<ex>graph</ex>, crysto<ex>graph</ex>,
 tele<ex>graph</ex>, photo<ex>graph</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Graph</ent><br/
 <hw>Graph</hw> <pr>(gr<adot/f)</pr>, <pos>n.</pos> <ety>[See
@@ -31220,7 +31220,7 @@ thickness, continuity, etc. A diagram in which relationships between
 variables are represented by other visual means is sometimes called a
 <ex>graph,</ex> as in a <stype>bar graph</stype>, but may also be called
 a <contr>chart</contr>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>grapheme</ent><br/
 <hw>graph"eme</hw> <pos>n.</pos> <fld>(Linguistics)</fld> <def>a written
@@ -31396,7 +31396,7 @@ judging of a person's character, disposition, and aptitude from his
 handwriting; called <altname>graphoanalysis</altname> by its
 practitioners. Though its practitioners consider it a science, it is
 widely considered a pseudoscience, as is astrology.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Math.)</fld> <def>The system or notation used in
 dealing with graphs.</def><br/
@@ -32029,7 +32029,7 @@ atlanis</spn>) are closely related species, but their ravages are less
 important. They are closely related to the migratory locusts of the Old
 World. See <er>Locust</er>.</def> <-- atlanis in original. Atlantis?
 --><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The meadow or green grasshoppers belong to the
 <fam>Locustid<ae/</fam>. They have long antenn<ae/, large ovipositors,
@@ -33011,7 +33011,7 @@ gravitate; tending to a center.</def> <rj><au>Coleridge.</au></rj><br/
 gauge boson that mediates the (extremely weak) gravitational
 interactions between particles; the quantum of the gravitational field,
 having zero rest mass and a spin of 2.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Gravity</ent><br/
 <hw>Grav"i*ty</hw> <pr>(?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
@@ -33446,7 +33446,7 @@ lubricator.</def><br/
 reduce friction; <as>as, a <ex>greased</ex> pig is too
 <hascons>slippery</hascons> to hold</as>.</def><br/
 <syn><b>Syn. --</b> lubricated.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Greaser</ent><br/
 <hw>Greas"er</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>One who,
@@ -33457,7 +33457,7 @@ working parts of machinery, engines, carriages, etc.</def><br/
 <p><sn>2.</sn> <def>A nickname sometimes applied in contempt to a
 Mexican or other Latin-American of the lowest type; -- derogatory and
 offensive.</def> <mark>[Low, U. S.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>grease-gun</ent><br/
 <ent>grease gun</ent><br/
@@ -33466,14 +33466,14 @@ device held in the hand, having a supply of grease and attached to a
 reservoir of pressurized air, used to force grease between adjacent
 moving parts of a machine, especially in the bearings of motor
 vehicles.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>greasepaint</ent><br/
 <hw>greasepaint</hw> <pos>n.</pos> <sn>1.</sn> <def>a greasy substance
 containing pigments, used as makeup by actors, clowns, and other
 entertainers; <as>as, the smell of the <ex>greasepaint,</ex> the roar of
 the crowd</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Theatrical makeup, generally.</def><br/
 [<source>PJC</source>]</p>
@@ -35150,7 +35150,7 @@ hoar, hoary.</syn><br/
 <er>gray-headed</er>.</def><br/
 <syn><b>Syn. --</b> gray, grey, gray-haired, grey-haired, gray-headed,
 hoar, hoary.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Greyhound</ent><br/
 <hw>Grey"hound`</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[OE.
@@ -35188,7 +35188,7 @@ between while and black.</def><br/
 anchovy pear tree <spn>Grias cauliflora</spn>, whose fruit is somewhat
 like the mango.</def><br/
 <syn><b>Syn. --</b> genus <gen>Grias</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Gribble</ent><br/
 <hw>Grib"ble</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Cf. Prov. E. grib to
@@ -35978,7 +35978,7 @@ Hughes.</au></rj><br/
 
 <p><sn>3.</sn> <def>A student that studies hard; a dig; a wonk.</def>
 <mark>[College Slang]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Grinded</ent><br/
 <hw>Grind"ed</hw>, <mark>obs.</mark> <pos>p. p.</pos> <mord>of
@@ -36075,7 +36075,7 @@ one; to cause one to work hard and steadily.</cd> <sd>(b)</sd> <cd>to
 set oneself to a long and arduous task.</cd> -- <col><b>To keep one's
 nose to the grindstone</b></col> <cd>to continue at a long and arduous
 task; to apply oneself steadily to one's duties.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>They might be ashamed, for lack of courage, to suffer the
 Laced<ae/monians to <qex>hold their noses to the grindstone</qex>.</q>
@@ -36162,7 +36162,7 @@ clutching a traction cable.</def><br/
 
 <p><sn>6.</sn> <def>A gripsack; a hand bag; a satchel or suitcase.</def>
 <mark>[Colloq.]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <fld>(Med.)</fld> <def>The influenza; grippe.</def><br/
 [<source>Webster 1913 Suppl.</source>]</p>
@@ -37114,7 +37114,7 @@ expressing strong approval, usually of enjoyable experiences.</def>
 <syn><b>Syn. --</b> bang-up, bully, cool, corking, cracking, dandy,
 far-out, great, keen, neat, nifty, not bad(predicate), out-of-sight,
 outtasight, peachy, psychedelic, slap-up, swell, smashing.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Very chic; <as>as, <ex>groovy</ex>
 clothes</as>.</def> <mark>[British informal]</mark>
@@ -37206,7 +37206,7 @@ and <er>Evening</er>.</note> <altsp>[Written also
 <def>A small silver coin and money of account of Germany, worth about
 two cents. It was discontinued in the new monetary system of the empire
 and not subsequently used.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Grosgrain</ent><br/
 <hw>Gros"grain`</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[F. Cf.
@@ -38033,7 +38033,7 @@ the essential or fundamental part; first principle; <as>as, development
 of a convenient DNA sequencing technique layed the <ex>groundwork</ex>
 for many of the subsequent advances in molecular genetics</as>.</def>
 <rj><au>Dryden.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Group</ent><br/
 <hw>Group</hw> <pr>(gr<oomac/p)</pr>, <pos>n.</pos> <ety>[F
@@ -38085,7 +38085,7 @@ or more columns placed upon the same pedestal.</cd></cs><br/
 <hw>grouped</hw> <pos>adj.</pos> <def>arranged into groups, each having
 some feature in common.</def><br/
 <syn><b>Syn. --</b> sorted.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Grouper</ent><br/
 <hw>Group"er</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Corrupted fr. Pg.
@@ -38395,7 +38395,7 @@ normally healthy and not fully matured.</def><br/
 
 <p><sn>4.</sn> <def><pos>p. pr.</pos> of <er>grow</er> (definition 3);
 <as>as, <ex>growing</ex> plants</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Growl</ent><br/
 <hw>Growl</hw> <pr>(groul)</pr>, <pos>v. i.</pos> <vmorph>[<pos>imp. &
@@ -39890,7 +39890,7 @@ monkeys, of the genera <gen>Cercopithecus</gen> and
 <gen>Erythrocebus</gen> (formerly classified as <gen>Cercocebus</gen>),
 such as as the green monkey (<spn>Cercopithecus callitrichus</spn>) and
 grivet (<spn>Cercopithecus griseo-viridis</spn>).</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Gueparde</ent><br/
 \'d8<hw>Gue`parde"</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Cf. F.
@@ -40824,7 +40824,7 @@ seven inches in length and usually of a white color, with spots of
 orange and black. Called also <altname>cavy</altname>. It is the
 domesticated form of the wild cavy, often kept as a pet and used
 commonly as an experimental animal in laboratory research.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <specif>Hence,</specif> <mark>[figuratively]</mark>:
 <def>Any animal or person used in an experiment; -- also applied to
@@ -40835,7 +40835,7 @@ harm.</def><br/
 
 <p><sn>3.</sn> <def>A contemptuous sobriquet.</def> <mark>[Obs.]</mark>
 <au>Smollett</au><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Guinea-pig director</ent><br/
 <hw>Guin"ea-pig` di*rec"tor</hw>. <def>A director (usually one holding a
@@ -41567,7 +41567,7 @@ preparing colors.</def> <au>Sir W. Scott.</au></p>
 <hw>gumptious</hw> <pos>adj.</pos> <sn>1.</sn>
 <def>enterprising.</def><br/
 <syn><b>Syn. --</b> energetic, industrious, up-and-coming.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>gumshield</ent><br/
 <hw>gumshield</hw> <pos>n.</pos> <fld>(Sport)</fld> <def>A piece of
@@ -41710,7 +41710,7 @@ gun</stype>, named for their inventors, and the French
 <stype>mitrailleuse</stype>, are <ex>machine guns</ex>.</cd> --
 <col><b>To blow great guns</b></col> <fld>(Naut.)</fld>, <cd>to blow a
 gale. See <er>Gun</er>, <pos>n.</pos>, 3.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Gun</ent><br/
 <hw>Gun</hw> <pr>(?)</pr>, <pos>v. i.</pos> <def>To practice fowling or
@@ -41819,7 +41819,7 @@ boys were lashed for punishment.</cd> <mark>[Sailor's slang]</mark>
 <rj><au>W. C. Russell.</au></rj> -- <col><b>tail gunner</b></col>
 <fld>(Mil.)</fld> <cd>A member of the crew of a bomber airplane who
 operates the defensive gun at the rear of the airplane.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Gunnery</ent><br/
 <hw>Gun"ner*y</hw> <pr>(?)</pr>, <pos>n.</pos> <def>That branch of
@@ -41858,7 +41858,7 @@ coarse commodities. In the southern U. S. similar sacks are called
 <altname>crocus sack</altname>, <altname>croker sack</altname>,
 <altname>towsack</altname>, and <altname>grass
 sack</altname>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Gunocracy</ent><br/
 <hw>Gu*noc"ra*cy</hw> <pr>(?)</pr>, <pos>n.</pos> <def>See

@@ -265,7 +265,7 @@ constitution; <as>as, a full <ex>habit</ex> of body</as>.</def><br/
 of life of a living organism.</def> <specif>Specifically,</specif> the
 tendency of a plant or animal to grow in a certain way; <as>as, the
 deciduous <ex>habit</ex> of certain trees.</as><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>Fixed or established custom; ordinary course of
 conduct; practice; usage; hence, prominently, the involuntary tendency
@@ -718,7 +718,7 @@ from hunting and carriage horses.</def><br/
 <p><sn>2.</sn> <def>A coach or carriage let for hire; a hackney coach;
 formerly, a coach with two seats inside facing each other; now, usually
 a taxicab.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>On horse, on foot, in <qex>hacks</qex> and gilded chariots.</q>
 <rj><qau>Pope.</qau></rj><br/
@@ -1118,7 +1118,7 @@ It is the duty of Moslems to make a journey to Mecca at least once ina
 lifetime, or if that is not possible, three journeys to one of the
 alternate sacred sites.</def> <altsp>[Also spelled <asp>haj</asp> and
 <asp>hajj</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hadji</ent><br/
 <hw>Hadj"i</hw> <pr>(-<icr/)</pr>, <pos>n.</pos> <ety>[Ar.
@@ -2602,7 +2602,7 @@ long and slender.</def><br/
 <p><sn>2.</sn> <def>long and slender with a very fine internal
 diameter.</def><br/
 <syn><b>Syn. --</b> capillary.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>hairline</ent><br/
 <hw>hairline</hw> <pos>n.</pos> <sn>1.</sn> <def>a very thin
@@ -2712,7 +2712,7 @@ Hispaniola.</def><br/
 <p><ent>Haitian</ent><br/
 <hw>Hai"ti*an</hw> <pr>(h<amac/"t<icr/*<ait/n)</pr>, <pos>a. & n.</pos>
 <def>Same as <er>Haytian</er>; -- now the preferred spelling.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>hajj</ent><br/
 <ent>haj</ent><br/
@@ -3070,7 +3070,7 @@ plays the position of halfback{2} on a football team.</def><br/
 <p><sn>2.</sn> <def>The position of either of two players on a football
 team who typically begins each play behind the line and on either side
 of the quarterback.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>half-baked</ent><br/
 <hw>half-baked</hw> <pos>a.</pos> <sn>1.</sn> <def>Insufficiently or
@@ -3271,7 +3271,7 @@ Jonson.</au></rj><br/
 full effort; lukewarm; unenthusiastic; <as>as, a <ex>half-hearted</ex>
 attempt</as>; -- of actions.</def> <wns>[wns=1]</wns> <rj><au>H.
 James.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>half-holiday</ent><br/
 <hw>half-holiday</hw> <pos>n.</pos> <def>a day on which half of the day
@@ -3381,7 +3381,7 @@ unknown in the United States, <altname>platform</altname> or
 <hw>half"pence</hw> <pr>(h<amac/"p<ecr/ns)</pr>, <pos>n.</pos> <def>an
 English coin worth half a penny; -- no longer minted.</def><br/
 <syn><b>Syn. --</b> halfpenny, ha'penny.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>half-penny</ent><br/
 <ent>halfpenny</ent><br/
@@ -3468,7 +3468,7 @@ buildings.</def><br/
 <hw>half"time`</hw> <pos>n.</pos> <def>an intermission between the first
 and second half of a game, especially a football game. Also used
 attributively, as the <ex>halftime</ex> entertainment</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Half-tone</ent><br/
 <ent>Half tone</ent><br/
@@ -3548,11 +3548,11 @@ midway.</syn><br/
 [<source>1913 Webster</source>]</p>
 
 <p><sn>2.</sn> <def>partial.</def> <wns>[wns=2]</wns><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>including only half or a portion; incomplete;
 <as>as, <ex>halfway</ex> measures</as>.</def> <wns>[wns=3]</wns><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Halfway covenant</b></col>, <cd>a practice among the
 Congregational churches of New England, between 1657 and 1662, of
@@ -3826,7 +3826,7 @@ attesting their purity.</def><br/
 <def>A distinguishing characteristic or characteristics; <as>as, a word
 or phrase lacks the <ex>hall-mark</ex> of the best
 writers</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Halloa</ent><br/
 <hw>Hal*loa"</hw> <pr>(h<acr/l*l<omac/")</pr>. <def>See
@@ -4004,7 +4004,7 @@ hallucination{2}.</def><br/
 <hw>hallucinating</hw> <pos>adj.</pos> <def>Experiencing
 hallucinations.</def><br/
 <syn><b>Syn. --</b> delirious.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Hallucination</ent><br/
 <hw>Hal*lu`ci*na"tion</hw> <pr>(-n<amac/"sh<ucr/n)</pr>, <pos>n.</pos>
@@ -4044,7 +4044,7 @@ hallucinations; one who errs on account of his hallucinations.</def>
 <pos>a.</pos> <def>Partaking of, having the character of, or tending to
 produce, hallucinations; <as>as, <ex>hallucinatory</ex>
 visions</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>hallucinogen</ent><br/
 <hw>hal*lu"ci*no*gen</hw> <pos>n.</pos> <def>A substance capable of
@@ -4141,7 +4141,7 @@ of the archaebacteria group, expecially of the genera
 <gen>Halobacterium</gen> and <gen>Halococcus</gen>, which live in saline
 environments such as the Dead Sea or salt flats.</def><br/
 <syn><b>Syn. --</b> halobacteria, halobacter.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Halocarpus</ent><br/
 <hw>Halocarpus</hw> <pos>n.</pos> <def>A genus of dioecious trees or
@@ -5054,7 +5054,7 @@ curb.</def><br/
 rodent (<spn>Cricetus frumentarius</spn>). It is remarkable for having a
 pouch on each side of the jaw, under the skin, and for its migrations.
 Hamsters are commonly kept as a pets.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hamstring</ent><br/
 <hw>Ham"string`</hw> <pr>(h<acr/m"str<icr/ng`)</pr>, <pos>n.</pos>
@@ -5645,7 +5645,7 @@ handkerchief.</def><br/
 black-and-white image) using an instrument held in the hand; <as>as,
 Some old photographs are <ex>handcolored</ex></as>.</def><br/
 <syn><b>Syn. --</b> color by hand.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Handcraft</ent><br/
 <hw>Hand"craft`</hw> <pr>(-kr<adot/ft`)</pr>, <pos>n.</pos> <def>Same as
@@ -5758,7 +5758,7 @@ cohabitation, before the formal celebration of marriage; in some parts
 of Scotland it was in effect to marry provisionally, permitting
 cohabitation for a year, after which the marriage could be formalized or
 dissolved.</def> <mark>[Obs.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ Handfasting was a simple contract of agreement under
 which cohabitation was permitted for a year, at the end of which time
@@ -6057,7 +6057,7 @@ shaft to the front wheel of a bicycle or motorcycle, positioned nearly
 horizontally in front of the rider's seat, designed to be gripped by the
 rider while riding, and used to steer the vehicle. Usually used in the
 plural; <as>as, don't let go of the <ex>handlbars</ex></as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>handled</ent><br/
 <hw>handled</hw> <pos>adj.</pos> <def>fitted with or having having a
@@ -6088,7 +6088,7 @@ a boxer) or a team.</def> <note>The term is used sometimes sarcastically
 of political consultants: <ldquo/the president's
 handlers<rdquo/.</note><br/
 <syn><b>Syn. --</b> coach, manager.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Handless</ent><br/
 <hw>Hand"less</hw> <pr>(h<acr/nd"l<ecr/s)</pr>, <pos>a.</pos>
@@ -6128,7 +6128,7 @@ around the wrist, usually used in pairs; a handcuff.</def><br/
 <hw>hand-loomed</hw> <pos>adj.</pos> <def>Woven on a handloom; -- of
 fabrics, rugs, or carpets.</def><br/
 <syn><b>Syn. --</b> handwoven.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Handmade</ent><br/
 <hw>Hand"made`</hw> <pr>(h<acr/nd"m<amac/d`)</pr>, <pos>a.</pos>
@@ -6164,7 +6164,7 @@ one person after use by another; -- usually transferred between members
 of a family or close friends; <as>as, because she was the youngest of
 four girls, the clothes she wore were always
 <ex>hand-me-downs</ex></as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>handoff</ent><br/
 <hw>handoff</hw> <pos>n.</pos> <fld>(Football)</fld> <def>A football
@@ -6207,7 +6207,7 @@ from the military back to the civilian authorities</as>.</def><br/
 <hw>hand-picked</hw> <pos>adj.</pos> <def>carefully selected; <as>as, a
 <ex>hand-picked</ex> jury; the company's president groomed his
 <ex>hand-picked</ex> successor</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>handrail</ent><br/
 <hw>hand"rail`</hw> <pos>n.</pos> <def>a rail{1} at the side of
@@ -6320,7 +6320,7 @@ machine.</def><br/
 <hw>handstand</hw> <pos>n.</pos> <def>The gymnastic act of supporting
 oneself by one's hands alone in an upside down position; <as>as, to do
 <ex>handstands</ex> for exercise</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Handsome</ent><br/
 <hw>Hand"some</hw> <pr>(h<acr/n"s<ucr/m; 277)</pr>, <pos>a.</pos>
@@ -6444,7 +6444,7 @@ ground.</def><br/
 <hw>Hand"-tight`</hw> <pr>(-t<imac/t`)</pr>, <pos>a.</pos> <def>As tight
 as can be made by the hand; <as>as, to tighten the nut
 <ex>hand-tight</ex></as>.</def> <rj><au>Totten.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>hand-to-hand</ent><br/
 <hw>hand-to-hand</hw> <pos>adj.</pos> <def>close to one's adversary; --
@@ -6915,7 +6915,7 @@ hangbird.</def><br/
 <hw>hangover</hw> <pos>n.</pos> <sn>1.</sn> <def>An unpleasant feeling,
 such as a headache, occurring as an aftereffect from the use of drugs
 (especially alcohol).</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>an official who remains in office after his
 term.</def><br/
@@ -8033,7 +8033,7 @@ compact, horny texture; hornbeam.</def><br/
 <def>not given to sentimentality or gentleness; -- of people; <as>as, a
 <ex>hard-bitten</ex> character</as>.</def><br/
 <syn><b>Syn. --</b> pugnacious, tough.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>hardboard</ent><br/
 <hw>hard"board`</hw> <pos>n.</pos> <def>a cheap hard material made from
@@ -8206,7 +8206,7 @@ Hall.</au></rj><br/
 <def>Vigorously contested by both opponents; -- of contests; <as>as, a
 <ex>hard-fought</ex> battle; a <ex>hard-fought</ex> primary
 election</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hard grass</ent><br/
 <hw>Hard" grass`</hw> <pr>(gr<adot/s`)</pr>. <fld>(Bot.)</fld> <def>A
@@ -9265,7 +9265,7 @@ progression.</def><br/
 small, flat, wind instrument of music, in which the notes are produced
 by the vibration of free metallic reeds; it is now called the
 <altname>harmonica</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Harmonics</ent><br/
 <hw>Har*mon"ics</hw> <pr>(-<icr/ks)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -10419,7 +10419,7 @@ effect. The active psychoactive principle has been identified as
 <part>tetrahydrocannabinol</part>. See <er>Bhang</er>, and
 <er>Ganja</er>.</def><br/
 <syn><b>Syn. --</b> hash.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>hashmark</ent><br/
 <hw>hash"mark`</hw> <pos>n.</pos> <fld>(Mil.)</fld> <def>an insignia
@@ -11699,7 +11699,7 @@ breathe.]</ety> <fld>(Her.)</fld> <def>In pale, with the head in chief;
 huso</spn> syn. <spn>Huso huso</spn>) from the region of the Black Sea;
 also called <altname>Beluga</altname>. It is sometimes twelve feet long,
 and provides the highest quality <prod>caviar</prod>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hausse</ent><br/
 <hw>Hausse</hw> <pr>(h<add/s)</pr>, <pos>n.</pos> <ety>[F.]</ety>
@@ -13084,7 +13084,7 @@ helium. The force of its explosion may range from one to hundreds of
 megatons of TNT equivalent.</def><br/
 <syn><b>Syn. --</b> hydrogen bomb, fusion bomb, thermonuclear
 bomb.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>HDL</ent><br/
 <hw>HDL</hw> <pr>(<amac/ch`d<emac/*<ecr/l")</pr>, <pos>n.</pos>
@@ -13419,7 +13419,7 @@ cask</as>.</def><br/
 barrel, by fitting a head to.</cd> <sd>(b)</sd> <cd>To serve as the
 leader of; <as>as, to <ex>head up</ex> a team of
 investigators</as>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Head</ent><br/
 <hw>Head</hw>, <pos>v. i.</pos> <sn>1.</sn> <def>To originate; to
@@ -13674,7 +13674,7 @@ condemning.</q> <rj><qau>Spenser.</qau></rj><br/
 the front of a vehicle such as an automobile, truck, locomotive etc., to
 throw light on the road or track ahead of the vehicle at night, or in
 going through a dark tunnel; a <altname>headlamp</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Headline</ent><br/
 <hw>Head"line`</hw> <pr>(-l<imac/n`)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -13866,7 +13866,7 @@ officer works.</def><br/
 <hw>Head"room`</hw> <pr>(-r<oomac/m`)</pr>, <pos>n.</pos>
 <fld>(Arch.)</fld> <def>See <er>Headway</er>, 2.</def> <mark>[Mostly
 Brit.]</mark> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Headrope</ent><br/
 <hw>Head"rope`</hw> <pr>(-r<omac/p`)</pr>, <pos>n.</pos>
@@ -14498,7 +14498,7 @@ tone, of admiration, acquiescence, indignation, or derision.</q>
 of <ant>inaudible</ant>.</def> <see>Also See: loud,
 perceptible.</see><br/
 <syn><b>Syn. --</b> audible.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Heard</ent><br/
 <hw>Heard</hw> <pr>(h<etil/rd)</pr>, <def><pos>imp. & p. p.</pos> of
@@ -14566,7 +14566,7 @@ And in the <qex>hearing</qex> of the wave.</q>
 impairment making hearing difficult; having a defective but functioning
 sense of hearing.</def><br/
 <syn><b>Syn. --</b> hard-of-hearing.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Hearken</ent><br/
 <hw>Heark"en</hw> <pr>(h<aum/rk"'n)</pr>, <pos>v. i.</pos>
@@ -14690,7 +14690,7 @@ It honor may be shrouded in a <qex>hearse</qex>.</q>
 
 <p><sn>4.</sn> <def>A carriage or motor vehicle specially adapted or
 used for conveying the dead to the grave in a coffin.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hearse</ent><br/
 <hw>Hearse</hw>, <pos>v. t.</pos> <def>To inclose in a hearse; to
@@ -15086,7 +15086,7 @@ inmates and of hospitality to strangers; fireside.</def><br/
 on which the material to be heated lies, or the lowest part of a melting
 furnace, into which the melted material settles; <as>as, an
 open-<ex>hearth</ex> smelting furnace</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Hearth ends</b></col> <fld>(Metal.)</fld>, <cd>fragments
 of lead ore ejected from the furnace by the blast.</cd> --
@@ -15511,7 +15511,7 @@ in the <ex>heat</ex> of argument</as>.</def><br/
 
 <p><sn>10.</sn> <fld>(Zool.)</fld> <def>Sexual excitement in animals;
 readiness for sexual activity; estrus or rut.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>11.</sn> <def>Fermentation.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -15612,7 +15612,7 @@ perfervid, torrid.</syn><br/
 <p><sn>2.</sn> <def>supplied with a mechanism for heating; -- of
 structures or devices; <as>as, a <ex>heated</ex> fishing cabin</as>.
 Opposite of <ant>unheated</ant>.</def> <wns>[wns=2]</wns><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Heater</ent><br/
 <hw>Heat"er</hw> <pr>(h<emac/t"<etil/r)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -15891,7 +15891,7 @@ skin, and fever, leading to loss of consciousness.</def><br/
 <hw>heaume</hw> <pos>n.</pos> <sn>1.</sn> <def>a large medieval helmet
 supported on the shoulders; called also
 <altname>helm</altname>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Heave</ent><br/
 <hw>Heave</hw> <pr>(h<emac/v)</pr>, <pos>v. t.</pos>
@@ -16109,7 +16109,7 @@ interpretations as there are phases of religious belief.</note><br/
 the blessed, collectively; -- used variously in this sense, as in No.
 2.; <as>as, <ex>heaven</ex> helps those who help
 themselves</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Her prayers, whom <qex>Heaven</qex> delights to hear.</q>
 <rj><qau>Shak.</qau></rj><br/
@@ -17939,7 +17939,7 @@ heightens.</def><br/
 <p><ent>heights</ent><br/
 <hw>heights</hw> <pos>n.</pos> <def>a high place; the high part of a
 district; <as>as, he doesn't like <ex>heights</ex></as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Heimdal</ent><br/
 <hw>Heimdal</hw> <pos>n.</pos> <def>god of dawn and light; guardian of
@@ -18649,7 +18649,7 @@ low-temperature superconducting devices. Gaseous helium at normal
 temperatures is used for buoyancy in blimps, dirigibles, and
 high-altitude balloons, and also for amusement in party
 balloons.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><-- p. 683 --></p>
 
@@ -18985,7 +18985,7 @@ exclamation used as a greeting, to call attention, as an exclamation of
 surprise, or to encourage one. This variant of <er>Halloo</er> and
 <er>Holloo</er> has become the dominant form. In the United States, it
 is the most common greeting used in answering a telephone.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hellward</ent><br/
 <hw>Hell"ward</hw> <pr>(?)</pr>, <pos>adv.</pos> <def>Toward hell.</def>
@@ -19956,7 +19956,7 @@ the skin, which may clot and discolor the affected area.</def><br/
 <ety>[NL., fr. Gr. <grk>a"i^ma</grk>, <grk>a"i`matos</grk>, blood +
 <grk>filei^n</grk> to love.]</ety> <fld>(Med.)</fld> <def>Same as
 <er>hemophilia</er>; -- an obsolete term.</def> <mark>[Obs.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hematosin</ent><br/
 <hw>Hem`a*to"sin</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Physiol.
@@ -20598,7 +20598,7 @@ X-chromosome, and therefore usually occurs only in males; there are
 several specific forms. It may be treated by administering purified
 clotting factor. It was formerly termed
 <altname>Hematophilia</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>hemophiliac</ent><br/
 <hw>hem`o*phil"i*ac</hw>
@@ -20619,7 +20619,7 @@ hemophilic.</def><br/
 to, characteristic of, or afflicted with hemophilia;
 hemophiliac.</def><br/
 <syn><b>Syn. --</b> haemophilic, hemophiliac.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Microbiology)</fld> <def>Growing best in a medium
 containing blood, or in blood; -- of bacteria.</def><br/
@@ -20684,7 +20684,7 @@ yellowish-brown substance composed of protein and ferric oxide,
 resulting from the breakdown of hemoglobin; it has a higher iron content
 than ferritin, and its presence in body tissues or phagocytes can be a
 symptom of disturbed iron metabolism.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>hemosiderosis</ent><br/
 <hw>hemosiderosis</hw> <pos>n.</pos> <fld>(Med.)</fld> <def>The
@@ -20935,7 +20935,7 @@ forward; henceforward.</def><br/
 <p><ent>Henceforward</ent><br/
 <hw>Hence`for"ward</hw> <pr>(?)</pr>, <pos>adv.</pos> <def>From this
 time forward; from now into the indefinite future; henceforth.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Henchboy</ent><br/
 <hw>Hench"boy`</hw> <pr>(h<ecr/nch"boi`)</pr>, <pos>n.</pos> <def>A
@@ -21121,7 +21121,7 @@ said of a woman who thus treats her male companion, especially of wives
 who thus dominate their husbands. Commonly used in the past participle
 (often adjectively); <as>as, <ex>henpecked</ex> for years, he finally
 left her</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>hen-of-the-woods</ent><br/
 <hw>hen-of-the-woods</hw> <pos>n.</pos> <def>A large grayish-brown
@@ -23290,7 +23290,7 @@ one of the components of <partof>Brompton's mixture</partof>, used to
 control pain in terminallly ill patients.</def><br/
 <syn><b>Syn. --</b> diacetyl morphine, H, horse, junk, scag, shit,
 smack.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Heroine</ent><br/
 <hw>Her"o*ine</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.
@@ -23410,7 +23410,7 @@ infection; especially, an eruption of vesicles in small distinct
 clusters, accompanied with itching or tingling, including shingles,
 ringworm, and the like; -- so called from its tendency to creep or
 spread from one part of the skin to another.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Herpes simplex</ent><br/
 <hw>Her"pes simp`lex</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Med.)</fld>
@@ -24788,7 +24788,7 @@ lime.</def><br/
 <def>Serving to promote discovery or learning; -- used especially of
 thories or paradigms which stimulate new ideas for discovering facts in
 experimental sciences.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Serving to stimulate people to learn and discover on
 their own, especially by encouraging experimental and trial-and-error
@@ -24829,7 +24829,7 @@ trees yielding latex. It includes the <stype>rubber tree</stype>,
 <spn>Hevea brasiliensis</spn>, originally found in South America, but
 now used for production of rubber world-wide.</def><br/
 <syn><b>Syn. --</b> genus <gen>Hevea</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Heved</ent><br/
 <hw>Hev"ed</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The head.</def>
@@ -25813,7 +25813,7 @@ p. p.</pos> <conjf>Hided</conjf>; <pos>p. pr. & vb. n.</pos>
 <ldquo/it<rdquo/) covers his eyes for a short time while the other
 players hide, and then the one who is <ldquo/it<rdquo/ tries to find the
 others.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>hideaway</ent><br/
 <hw>hideaway</hw> <pos>n.</pos> <def>a hiding place; usually a remote
@@ -26279,7 +26279,7 @@ original sound with a high degree of fidelity. It superseded the older
 phonographs, and itself is being displaced in popularity by CD
 players.</def><br/
 <syn><b>Syn. --</b> hi-fi, high fidelity sound system.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Higgle</ent><br/
 <hw>Hig"gle</hw> <pr>(?)</pr>, <pos>v. i.</pos> <vmorph>[<pos>imp. & p.
@@ -26642,7 +26642,7 @@ than the upper; also called a <altname>tallboy</altname>. Compare
 <contr>lowboy</contr>.</def> <mark>[U. S.]</mark> <ldquo/Mahogany
 <xex>highboys</xex> glittering with brass handles.<rdquo/ <rj><au>K. L.
 Bates.</au></rj><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>High-bred</ent><br/
 <hw>High"-bred`</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Bred in high life;
@@ -26851,7 +26851,7 @@ the other's raised right hand. Also used as a verb.</def><br/
 <hw>High"fli`er</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>One
 who is extravagant in pretensions, opinions, or manners; one who is
 highfaluting.</def> <rj><au>Swift.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a person of great ability and ambition.</def>
 <wns>[wns=1]</wns><br/
@@ -26963,7 +26963,7 @@ of high or hilly country. Contrasted to <contr>lowland</contr>.</def>
 </stype>; <stype>alpine</stype>; <stype>mountain(prenominal) </stype>;
 <stype>mountainous </stype>]<br/
 <syn><b>Syn. --</b> upland.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Highlander</ent><br/
 <hw>High"land*er</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>a
@@ -27015,13 +27015,13 @@ degree; very much; <as>as, <ex>highly</ex> esteemed</as>.</def><br/
 <hw>highly-developed</hw> <pos>adj.</pos> <sn>1.</sn> <def>very complex
 or intricate; -- used especially of technology.</def><br/
 <syn><b>Syn. --</b> advanced.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>having most of its industrial production in the most
 modern state; -- used of countries and societies. Contrasted with
 <contr>undeveloped</contr> or <contr>developing</contr>.</def><br/
 <syn><b>Syn. --</b> industrialized, advanced, industrial.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>highly-sexed</ent><br/
 <hw>highly-sexed</hw> <pos>adj.</pos> <def>having unusually intense
@@ -28179,7 +28179,7 @@ available when the decision was made.</cd></cs><br/
 <p><ent>Hindu</ent><br/
 <hw>Hin"du</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Same as
 <er>Hindoo</er>. This is now the more commonly used spelling.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hinduism</ent><br/
 <hw>Hinduism</hw> <pos>n.</pos> <sn>1.</sn> <def>the dominant religion
@@ -28532,7 +28532,7 @@ hip.</def> <mark>[R.]</mark> <rj><au>Gower.</au></rj></p>
 prominent; seeming to have no hips; <as>as, slim and
 <ex>hipless</ex></as>; -- of people. Opposite of
 <ant>broad-hipped</ant></def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>hipline</ent><br/
 <hw>hipline</hw> <pos>n.</pos> <sn>1.</sn> <def>the line formed by
@@ -28613,7 +28613,7 @@ the numbers of people living a visibly hippie lifestyle had dramatically
 decreased, though some people continue to develop similar views and live
 with the same outlook.</def><br/
 <syn><b>Syn. --</b> hippy, flower child.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>hippo</ent><br/
 <hw>hip"po</hw> <pos>n.</pos> <def>Same as
@@ -29860,7 +29860,7 @@ or play, which achieved great popularity or acclaim; also used of books
 or objects of commerce which become big sellers; <as>as, the new
 notebook computer was a big <ex>hit</ex> with business
 travellers</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>What late he called a blessing, now was wit,<br/
 And God's good providence, a lucky <qex>hit</qex>.</q>
@@ -29936,7 +29936,7 @@ his way home; he <ex>hitched</ex> a ride home</as>.</def><br/
 fasten as by a hook or a knot; to make fast, unite, or yoke; <as>as, to
 <ex>hitch</ex> a horse, or a halter; <ex>hitch</ex> your wagon to a
 star</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>To move with hitches; <as>as, he <ex>hitched</ex>
 his chair nearer</as>.</def><br/
@@ -31034,7 +31034,7 @@ happening; verbal misrepresentation intended to take advantage of you in
 some way.</def><br/
 <syn><b>Syn. --</b> trickery, slickness, hanky panky, jiggery-pokery,
 skulduggery, skullduggery.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Hocus-pocus</ent><br/
 <hw>Ho"cus-po"cus</hw>, <pos>v. t.</pos> <def>To cheat.</def>
@@ -31048,7 +31048,7 @@ skulduggery, skullduggery.</syn><br/
 handle, having V-shaped trough, made of wood or metal, attached to a
 long handle and usually carried over the shoulder; it is a tool used by
 construction workers for carrying bricks or mortar.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A utensil for holding coal; a coal
 scuttle.</def><br/
@@ -32383,7 +32383,7 @@ hypocritically pious while condemning others as being less virtuous than
 oneself.</def><br/
 <syn><b>Syn. --</b> pietistic, pietistical, pharisaic, pharisaical,
 sanctimonious, self-righteous.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Holily</ent><br/
 <hw>Ho"li*ly</hw> <pr>(?)</pr>, <pos>adv.</pos> <ety>[From
@@ -32729,7 +32729,7 @@ brought from the Holy Land. See <er>Holy</er>.]</ety> <fld>(Bot.)</fld>
 bearing flowers of various colors; -- called also <altname>rose
 mallow</altname>.</def> <note>Rose mallow is listed as a variety of
 Hibiscus, not Hollyhock in several Web pages. Name change???</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Holm</ent><br/
 <hw>Holm</hw> <pr>(h<omac/m; 277)</pr>, <pos>n.</pos> <ety>[OE., prob.
@@ -32787,7 +32787,7 @@ named it after his native city Stockholm. The first preparation of pure
 Holmia, the yellow oxide, was not made until 1911.</def> <au>HCP61</au>
 -- <wordforms><wf>Hol"mic</wf> <pr>(#)</pr>,
 <pos>a.</pos></wordforms><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Holmos</ent><br/
 \'d8<hw>Hol"mos</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL., fr.
@@ -33158,7 +33158,7 @@ See <er>Hele</er> to cover, <er>Hell</er>, and cf. <er>Housing</er>,
 <er>Houss</er>.]</ety> <def>A leather case for a pistol, carried by a
 horseman at the bow of his saddle, or worn on the person suspended from
 a belt or shoulder strap.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Holstered</ent><br/
 <hw>Hol"stered</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Bearing
@@ -33453,7 +33453,7 @@ Germany, the place of first manufacture.]</ety> <def>A felt hat with a
 crown that is creased lengthwise, and a brim that is slightly curled
 upward at the edge.</def><br/
 <syn><b>Syn. --</b> fedora, felt hat, trilby.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Home</ent><br/
 <hw>Home</hw> <pr>(h<omac/m)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
@@ -34348,7 +34348,7 @@ largely displaced for practical purposes by radio and electronic
 communications, but they are still used in some special situations at
 the end of the 20th century. They were used in military operations as
 recently as in World War II.</cd></cs><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>hominid</ent><br/
 <ent>hominian</ent><br/
@@ -34365,7 +34365,7 @@ animal of the family <fam>Hominidae</fam>, including modern man as well
 as extinct species of the genera <gen>Homo</gen> and
 <gen>Australopithecus</gen>.</def><br/
 <syn><b>Syn. --</b> homonid.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Hominidae</ent><br/
 <hw>Hominidae</hw> <pos>prop. n.</pos> <def>The natural family of
@@ -36214,7 +36214,7 @@ society</as>.</def><br/
 <hw>honored</hw> <pos>adj.</pos> <sn>1.</sn> <def>of high repute; -- of
 people.</def><br/
 <syn><b>Syn. --</b> esteemed, prestigious, respected.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>greatly admired.</def><br/
 <syn><b>Syn. --</b> glorious, illustrious, magnificent.</syn><br/
@@ -36497,7 +36497,7 @@ S.]</mark><br/
 fantastic shape.</def> <mark>[Western U. S.]</mark> <ldquo/I watched for
 hours as the shadows moved through the <xex>hoodoos</xex> in Bryce
 Canyon park.<rdquo/<br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>hoodooism</ent><br/
 <hw>hoodooism</hw> <pos>n.</pos> <def>Voodoo, a form of religion
@@ -36655,7 +36655,7 @@ bones of cattle; -- called also <altname>hook bones</altname>.</def><br/
 <p><sn>8.</sn> <fld>(Geog.)</fld> <def>A spit or narrow cape of sand or
 gravel turned landward at the outer end; <as>as, Sandy <ex>Hook</ex> in
 New Jersey</as>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>9.</sn> <fld>(Sports)</fld> <def>The curving motion of a ball, as
 in bowling or baseball, curving away from the hand which threw the ball;
@@ -36747,7 +36747,7 @@ flexible stem, so arranged that the smoke is cooled by being made to
 pass through water. Also called <altname>narghile</altname> and
 <altname>water pipe</altname>. The <er>hubble-bubble</er> is a simple
 form of this device.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>hook-and-ladder company</ent><br/
 <hw>hook"-and-lad"der com"pa*ny</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A
@@ -36841,7 +36841,7 @@ hooky</xex>, to be truant, to run away; -- used mostly of youths absent
 from school without a valid reason and without the knowledge of their
 parents. Also (figuratively and jocosely), to be absent from duty for
 frivolous reasons.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><q>This talk about boys . . . playing ball, and
 <ldquo/<qex>hooky</qex>,<rdquo/ and marbles, was all moonshine.</q>
@@ -37168,7 +37168,7 @@ jump</b></col></mcol>, <sn>1.</sn> <cd>a game or athletic sport in which
 the participants cover as much ground as possible by a hop, stride, and
 jump in succession.</cd> <sn>2.</sn> <cd>a short distance.</cd></cs>
 <rj><au>Addison.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hop</ent><br/
 <hw>Hop</hw>, <pos>n.</pos> <ety>[OE. <ets>hoppe</ets>; akin to D.
@@ -37857,7 +37857,7 @@ organ and carried in the circulation to another organ on which it exerts
 a specific effect on cells at a distance from the producing cells;
 <as>thus, pituitary <ex>hormones</ex> produced in the brain may have
 effects on cells in distant parts of the body.</as>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Physiological Chem.)</fld> <def>a chemical
 substance, whether natural or synthetic, that functions like a hormone
@@ -38719,7 +38719,7 @@ Kingsley.</qau></rj><br/
 <p><ent>Hors de combat</ent><br/
 \'d8<hw>Hors` de com`bat"</hw> <pr>(?)</pr>. <ety>[F.]</ety> <def>Out of
 the combat; disabled from fighting; out of action.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hors d'oeuvre</ent><br/
 \'d8<hw>Hors` d'<oe/uvre"</hw> <pr>(?)</pr>; <plu>pl. <plw>Hors
@@ -39115,7 +39115,7 @@ of the mane or tail taken collectively;</def>
 <specif>Specifically:</specif> <def>a black shiny fabric made of such
 hairs, used commonly in the 1800's as a covering for stuffed furniture
 such as chairs and couches.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Horsehair worm</b></col> <fld>(Zool.)</fld>, <cd>the hair
 worm or gordius.</cd></cs><br/
@@ -39201,7 +39201,7 @@ term <ldquo/<ex>horseless</ex> carriage<rdquo/, to refer to automobiles.
 By the 1930's when automobiles had become more common than horses for
 transportation, the term had lost its currency.</def> <mark>[archaic,
 except in a historical context.]</mark> <br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Horse-litter</ent><br/
 <hw>Horse"-lit`ter</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A carriage hung
@@ -40249,7 +40249,7 @@ and guesses who strikes him or his hand placed behind him.</def><br/
 <hw>hot" cross bun`</hw> <pr>(-b<ucr/n`)</pr>, <pos>n.</pos> <def>A bun
 or cake marked with a cross of icing, and intended to be eaten on Good
 Friday; called also <altname>cross bun</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>hot dog</ent><br/
 <hw>hot" dog`</hw> <pr>(h<ocr/t" d<add/g`)</pr>, <pos>n.</pos>
@@ -40491,7 +40491,7 @@ difference?) --><br/
 <p><sn>2.</sn> <def>The language of the Hottentots, which is remarkable
 for its clicking sounds; the <altname>Khoisan</altname>
 language.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Hottentot cherry</b></col> <fld>(Bot.)</fld>, <cd>a South
 African plant of the genus <gen>Cassine</gen> (<spn>Cassine
@@ -40516,7 +40516,7 @@ employed to describe one of the varieties of stammering.</def>
 <hw>hot-wire</hw> <pos>v. t.</pos> <def>to start (a car) by using a wire
 instead of a key, as when stealing the car; the wire is connected to
 points in the ignition circuit that bypass the key.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Houdah</ent><br/
 <hw>Hou"dah</hw> <pr>(?)</pr>, <pos>n.</pos> <def>See
@@ -41040,7 +41040,7 @@ a house</cref>, under <er>Break</er>.</def><br/
 defecate outside or in a special place, such as a litter box; <as>as,
 <ex>housebroken</ex> pets; -- of pet animals</as>.</def><br/
 <syn><b>Syn. --</b> house-trained, housetrained.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Housebuilder</ent><br/
 <hw>House"build`er</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One whose
@@ -41093,7 +41093,7 @@ guests</as>.</def><br/
 <mhw><hw>houseguest</hw>, <hw>house guest</hw></mhw> <pos>n.</pos>
 <def>a guest entertained and staying overnight in one's house for one or
 more nights.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Household</ent><br/
 <hw>House"hold`</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>Those
@@ -41289,7 +41289,7 @@ furnishings or upkeep.</def><br/
 construction of a house by a group of neighbors, usually in a rural
 community, and sometimes accomplished in a single day; similar to a
 <contr>barn-raising</contr>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Houseroom</ent><br/
 <hw>House"room`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Room or place in a
@@ -42048,7 +42048,7 @@ good timber and a yellow dye and mucilaginous gum.</def><br/
 Mexican origin.]</ety> <def>A kind of low-heeled sandal with the upper
 consisting of interwoven leather strips; -- usually used in
 <pluf>pl.</pluf></def> <mark>[Southern U. S. & Mex.]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Huascaran</ent><br/
 <hw>Huascaran</hw> <pos>prop. n.</pos> <def>a mountain in Peru, 22,205
@@ -43951,7 +43951,7 @@ all parts of his life.</q> <rj><qau>Addison.</qau></rj><br/
 <p><sn>3.</sn> <def>One who displays humor in speaking or writing; one
 who has a facetious fancy or genius; a wag; a droll; especially, one who
 writes or tells jokes as a profession.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The reputation of wits and <qex>humorists</qex>.</q>
 <rj><qau>Addison.</qau></rj><br/
@@ -44221,7 +44221,7 @@ happen; -- said to be from the gambler's superstition that it brings
 luck to touch the hump of a hunchback.</def> <mark>[Colloq. or
 Slang]</mark> <ldquo/Get a <xex>hunch</xex>, bet a bunch.<rdquo/<br/
 <syn><b>Syn. --</b> presentiment, premonition.</syn>
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Hunch</ent><br/
 <hw>Hunch</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -44371,7 +44371,7 @@ millet</cref>, under <er>Millet</er>.</cd></cs><br/
 <p><ent>Hungary</ent><br/
 <hw>Hun"ga*ry</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A country in Central
 Europe, formerly a part of the Austro-Hungarian Empire.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Hungary water</b></col>, <cd>a distilled
 <ldquo/water,<rdquo/ made from dilute alcohol aromatized with rosemary
@@ -45606,7 +45606,7 @@ washing ore, or of uncovering mineral veins, by a heavy discharge of
 water from a reservoir; flushing; -- also called
 <altname>booming</altname> and <altname>hydraulic
 mining</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Husk</ent><br/
 <hw>Husk</hw> <pr>(h<ucr/sk)</pr>, <pos>n.</pos> <ety>[Prob. for
@@ -46222,7 +46222,7 @@ recognizably different genetic lines, as two distinct species, or two
 strains of the same species with known genetic differences; an animal or
 plant produced from the mixture of two genetic lines. See
 <er>Mongrel</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Philol.)</fld> <def>A word composed of elements
 which belong to different languages.</def><br/
@@ -46771,7 +46771,7 @@ a<eum/roplane with a boatlike or other understructure that enables it to
 travel on, or to rise from the surface of, a body of water by its own
 motive power; -- now usually referred to as a
 <altname>seaplane</altname>.</def> <mark>[obsolescent]</mark> <br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Hydrobarometer</ent><br/
 <hw>Hy`dro*ba*rom"e*ter</hw> <pr>(?)</pr>, <pos>n.</pos>
@@ -47308,7 +47308,7 @@ bond which is split is not part of a ring structure, this process causes
 formation of two compounds from one compound plus water, as in the
 <ex>hydrolysis</ex> of the ester bonds of fats during
 <stype>saponification</stype></as>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Hydrolytic</ent><br/
 <hw>Hy`dro*lyt"ic</hw> <pr>(?)</pr>, <pos>a.</pos>
@@ -47335,7 +47335,7 @@ by hydration into dextrin and sugar. Nearly all of the digestive enzymes
 are hydrolytic in their action. Since 1910 such an enzyme is usually
 referred to as a <altname><er>hydrolase</er></altname> or
 <altname><er>hydrolytic enzyme</er></altname>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hydromagnesite</ent><br/
 <hw>Hy`dro*mag"ne*site</hw>
@@ -47684,7 +47684,7 @@ when moving rapidly, so that the hull itself is lifted out of the water
 and the boat is supported by the hydrodynamic forces of the water on the
 hydroplanes{2}, thus permitting higher speeds; formerly called a
 <altname>gliding boat</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Hydroplane</ent><br/
 <hw>Hy"dro*plane</hw>, <pos>v. i.</pos> <sn>1.</sn> <def>Of a boat, to
@@ -48078,7 +48078,7 @@ hydroxyl group replacing one of the hydrogen atoms.</def><br/
 hydrolysis of gelatin or collagen. Chemically it is
 <chname>4-hydroxy-L-proline</chname>. It is classified as nonessential
 for growth in rats.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Hydrozoa</ent><br/
 \'d8<hw>Hy`dro*zo"a</hw> <pr>(?)</pr>, <pos>n. pl.</pos> <ety>[NL., fr.
@@ -48527,7 +48527,7 @@ wild ass of Persia.</def><br/
 skin, membrane.]</ety> <fld>(Anat.)</fld> <def>A fold of mucous membrane
 often found at the orifice of the vagina in virgins; the vaginal
 membrane. It is usually torn by sexual intercourse.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hymen</ent><br/
 <hw>Hy"men</hw>, <pos>n.</pos> <ety>[L., fr. Gr. <?/.]</ety> <sn>1.</sn>
@@ -49685,7 +49685,7 @@ the speed of sound are <contr>supersonic</contr>, but to be
 dimensions. It is a mathematical construct and is not intended to
 represent the structure of the common physical space in which matter
 exists.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>hypersphere</ent><br/
 <hw>hy"per*sphere</hw> <pr>(h<imac/"p<etil/r*sf<emac/r)</pr>,
@@ -49972,7 +49972,7 @@ sleep.</def><br/
 
 <p><sn>2.</sn> <def>The condition of being hypnotized or the process of
 hypnotizing a person; hypnotism{1}.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Hypnotic</ent><br/
 <hw>Hyp*not"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[Gr. <?/ inclined
@@ -50009,7 +50009,7 @@ steadily at a very bright object held before the eyes, or on an
 oscillating object, or by pressure upon certain points of the surface of
 the body, usually accompanied by the speaking of the hypnotist in quiet
 soothing tones. Called also <altname>hypnosis</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The science which deals with the induction and
 properties of the hypnotic state.</def><br/
@@ -50175,7 +50175,7 @@ various salts, called hypochlorites.</cd></cs><br/
 particularly a morbid worry about illnesses which a person imagines are
 affecting him, often focusing on specific symptoms; also called
 <altname>hypochondriasis</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Hypochondriac</ent><br/
 <hw>Hy`po*chon"dri*ac</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[Gr. <?/

@@ -456,7 +456,7 @@ proportion of one volume is about 20 millions. It was discovered by
 condensed to a liquid boiling at -107<deg/ C., and to a solid which
 melts at -111.9<deg/ C. Symbol <it>Xe</it> (formerly also <it>X</it>);
 atomic number 54; atomic weight 131.3.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Xenogamy</ent><br/
 <hw>Xe*nog"a*my</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -822,7 +822,7 @@ gases, but cannot be reflected, or polarized, or deflected by a magnetic
 field. They are used in examining objects opaque to visible light, as
 for imaging bones or other structures inside the human body, and for
 detecting flaws in metal objects, such as in welds.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>X-ray</ent><br/
 <ent>X ray</ent><br/
@@ -1230,7 +1230,7 @@ belts of straw, and struck with two small hammers; now any similar
 musical instrument composed of a series of bars of graduated length.
 Called in Germany <altname>strohfiedel</altname>, or <altname>straw
 fiddle</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>An instrument to determine the vibrative properties
 of different kinds of wood.</def> <rj><au>Knight.</au></rj><br/

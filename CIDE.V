@@ -155,7 +155,7 @@ leisure, and <qex>vacant</qex> from the affairs of the world.</q>
 or officer; unoccupied; <as>as, a <ex>vacant</ex> throne; a
 <ex>vacant</ex> house; a <ex>vacant</ex> apartment; a <ex>vacant</ex>
 parish</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Special dignities which <qex>vacant</qex> lie<br/
 For thy best use and wearing.</q> <rj><qau>Shak.</qau></rj><br/
@@ -273,7 +273,7 @@ spend one's <ex>vacation</ex> travelling; to paint the house while on
 travel, or recreation, but may be used for any purpose. In Britain this
 sense of <ex>vacation</ex> is usually referred to as
 <altname>holiday</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sd>(c)</sd> <def>The time when an office is vacant;</def>
 <specif>esp.</specif> <fld>(Eccl.)</fld>, <def>the time when a see, or
@@ -317,7 +317,7 @@ infectious disease. One who has been thus immunized by vaccination is
 said to be <col>vaccinated against</col> a particular disease. One may
 be thus immunized (vaccinated) also by oral ingestion or inhalation of a
 vaccine.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Vaccination</ent><br/
 <hw>Vac`ci*na"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>The
@@ -1892,7 +1892,7 @@ also ministered at the feasts of heroes in Valhalla. Now commonly
 written <altname>Valkyrie</altname>.</def> <altsp>[Written also
 <asp>Valkyr</asp>, <asp>Valkyrie</asp>, <asp>Walkyrie</asp> and
 <asp>Walkyr</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Valkyrian</ent><br/
 <hw>Val*kyr"i*an</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Of or pertaining
@@ -2555,7 +2555,7 @@ designed to protect the arm from the elbow to the wrist.</def><br/
 <ety>[Sp. <ets>vamos</ets> let us go.]</ety> <def>To depart quickly; to
 depart from.</def> <altsp>[Written also <asp>vamos</asp>, and
 <asp>vamose</asp>.]</altsp> <mark>[Slang, Eng. & U. S.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>vamose</ent><br/
 <hw>va*mose"</hw> <pr>(v<adot/*m<omac/s")</pr>, <pos>v. i. & t.</pos>
@@ -2563,7 +2563,7 @@ depart from.</def> <altsp>[Written also <asp>vamos</asp>, and
 older spelling and pronunciation variant.</def> <altsp>[Written also
 <asp>vamos</asp>, and <asp>vamoose</asp>.]</altsp> <mark>[Slang, Eng. &
 U. S.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Vamp</ent><br/
 <hw>Vamp</hw> <pr>(v<acr/mp)</pr>, <pos>v. i.</pos> <def>To advance; to
@@ -2828,7 +2828,7 @@ minerals, and reduced as an infusible, grayish-white metallic powder. It
 is intermediate between the metals and the non-metals, having both basic
 and acid properties. Symbol V (or Vd, rarely). Atomic weight 50.94
 (C12=12.000).</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Vanadium bronze</ent><br/
 <hw>Va*na"di*um bronze`</hw> <pr>(?)</pr>. <fld>(Chem.)</fld> <def>A
@@ -2843,7 +2843,7 @@ specifically, designating those compounds in which vanadium has a lower
 valence as contrasted with the <contr>vanadic</contr> compounds; <as>as,
 <ex>vanadous</ex> acid</as></def> <altsp>[Sometimes written also
 <asp>vanadious</asp>.]</altsp>.<br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Vanadyl</ent><br/
 <hw>Van"a*dyl</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[<ets>Vanad</ets>ium
@@ -3800,7 +3800,7 @@ liquid form of the substance. The pressure of a given saturated vapor is
 a function of the temperature only, and may be measured by introducing a
 small quantity of the substance into a barometer and noting the
 depression of the column of mercury.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Vapory</ent><br/
 <hw>Va"por*y</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn> <def>Full of
@@ -4364,7 +4364,7 @@ specialties. When performed live in a theater, it was often called a
 <altname>vaudeville show</altname>, but when television became a
 dominant form of entertainment live vaudeville performances almost
 completely ceased.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Variety store</ent><br/
 <hw>Variety store</hw>. <def>a retail store selling a wide variety of
@@ -6945,7 +6945,7 @@ three, or four wheels. See <er>Bicycle</er>, and
 <p><ent>Velocipedist</ent><br/
 <hw>Ve*loc"i*pe`dist</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One who rides
 on a velocipede; a cyclist.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Velocity</ent><br/
 <hw>Ve*loc"i*ty</hw> <pr>(?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
@@ -11485,7 +11485,7 @@ signals</hw> }</mhw> <pr>(?)</pr>. <ety>[After Lieut. <person>Samuel W.
 green fire are fired from a pistol, the arrangement in groups denoting
 numbers having a code significance. The pistol used to fire the signal
 flare is called a <col><b>Very pistol</b></col>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Vesbium</ent><br/
 <hw>Ves"bi*um</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL., from L.
@@ -13038,7 +13038,7 @@ vibrating devices, as one for slackening the warp as a shed opens.</def>
 to shake the pattern loose.</def> <sd>(f)</sd> <def>a small electrical
 device held in the hand, with a motor that causes the device and hand to
 vibrate, and is used for vibratory massage.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Vibratory</ent><br/
 <hw>Vi"bra*to*ry</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[Cf. F.
@@ -15733,7 +15733,7 @@ possible actions by the player, such as to <ldquo/double down<rdquo/
 (receive only one additional card, while doubling the initial bet), or
 to <ldquo/split<rdquo/ (if the first two cards have the same
 value).</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Vingtun</ent><br/
 <hw>Vingt`un"</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Contraction for
@@ -17312,7 +17312,7 @@ poisonous liquid, poison, stench; akin to Gr. <?/ poison, Skr.
 <sn>1.</sn> <fld>(Med.)</fld> <def>Contagious or poisonous matter, as of
 specific ulcers, the bite of snakes, etc.; -- applied to organic
 poisons.</def> <mark>[Archaic]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>the causative agent of a disease, .</def>
 <mark>[obsolescent]</mark><br/
@@ -17336,7 +17336,7 @@ animals, plants, or microorganisms; those infecting bacteria are also
 called <stype>bacteriophages</stype>. Certain bacteriophages may be
 non-destructive and benign in the host; -- see
 <er>bacteriophage</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>Fig.: Any morbid corrupting quality in intellectual
 or moral conditions; something that poisons the mind or the soul;
@@ -17598,7 +17598,7 @@ viscous fluid, being a resistance to the forces causing a fluid to flow,
 caused by interactions between the molecules of the fluid and between
 the fluid and the walls of the conduit through which it moves; also, a
 measure of such a property.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Viscount</ent><br/
 <hw>Vis"count`</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[OE.
@@ -18251,7 +18251,7 @@ make visual, or visible.</def> <altsp>[Written also
 
 <p><sn>2.</sn> <def>to see in the imagination; to form a mental image
 of.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>No one who has not seen them [glaciers] can possibly
 <qex>visualize</qex> them.</q> <rj><qau>Lubbock.</qau></rj><br/
@@ -18449,7 +18449,7 @@ eyes.</def><br/
 nutrition. The USP unit of activity is equal to 0.30 micrograms of
 retinol.</def><br/
 <syn><b>Syn. --</b> retinol.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>vitamin A2</ent><br/
 <hw>vitamin A2</hw> <pos>n.</pos> <def>dehydroretinol
@@ -18457,7 +18457,7 @@ retinol.</def><br/
 <altname>vitamin A</altname>. It has about 40% of the bioactivity of
 vitamin A1.</def><br/
 <syn><b>Syn. --</b> dehydroretinol.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>vitamin B</ent><br/
 <hw>vitamin B</hw> <pos>n.</pos> <def>a group of water-soluble vitamins
@@ -18563,7 +18563,7 @@ growth.</def><br/
 vitamins (vitamin K1 or vitamin K2) that help clot blood by
 participating in the formation of prothrombin.</def> <syn><b>Syn. --</b>
 naphthoquinone.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>vitamin K1</ent><br/
 <hw>vitamin K1</hw> <pos>n.</pos> <def>one of the two K vitamins,
@@ -18572,7 +18572,7 @@ the <it>trans</it> isomer. Chemically it is
 <chname>2-methyl-3-phytyl-1,4,-naphthoquinone</chname>.</def><br/
 <syn><b>Syn. --</b> phylloquinone, phytonadione, antihemorrhagic
 vitamin.</syn>.<br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>vitamins K2</ent><br/
 <ent>vitamin K2</ent><br/
@@ -18588,7 +18588,7 @@ number n in the formula), as for menadione, having no units at that
 position of the naphthaquinone ring, and also called vitamin K2(0) (and
 also called <er>vitamin K3</er>).</def> <au>[MI11]</au><br/
 <syn><b>Syn. --</b> menaquinones, antihemorrhagic vitamin.</syn>.<br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>vitamin K3</ent><br/
 <hw>vitamin K3</hw> <pos>n.</pos> <def>menadione,
@@ -22099,7 +22099,7 @@ mathematical models as the typical form and structure of the chemical
 atom, but is no longer considered a useful model, having been superseded
 by quantum mechanics.</cd> -- <col><b>Vortex wheel</b></col>, <cd>a kind
 of turbine.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Vortex filament</ent><br/
 <hw>Vor"tex fil"a*ment</hw>. <def>A vortex tube of infinitesimal cross
@@ -22136,7 +22136,7 @@ such atoms (<col><b>vortex atoms</b></col>) can be mathematically
 deduced. This theory is now (1998) obsolete, and has been superseded by
 quantum mechanics, which provides more accurate and detailed
 explanations of atomic behavior.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Vortex tube</ent><br/
 <hw>Vortex tube</hw>. <fld>(Physics)</fld> <def>An imaginary tube within

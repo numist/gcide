@@ -198,7 +198,7 @@ OF. nom. <ets>darz</ets>. See <er>Dart</er> a javelin.]</ety>
 leuciscus</spn>, formerly <spn>Squalius leuciscus</spn> or
 <spn>Leuciscus vulgaris</spn>); -- called also
 <altname>dare</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ In America the name is given to several related fishes
 of the genera <gen>Squalius</gen>, <gen>Minnilus</gen>, etc. The
@@ -216,7 +216,7 @@ black-nosed dace is <spn>Rhinichthys atronasus</spn> the horned dace is
 <p><ent>dacha</ent><br/
 <hw>dacha</hw> <pos>n.</pos> <ety>[Russian.]</ety> <def>a Russian
 country house, especially a cottage used in the summer.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dachshund</ent><br/
 \'d8<hw>Dachs"hund`</hw> <pr>(d<aum/ks"h<udd/nt`)</pr>, <pos>n.</pos>
@@ -245,7 +245,7 @@ honeycreepers.</def><br/
 <def>One of a class of robbers, in India and Burma (Myanmar), who act in
 gangs and are usually armed.</def> <altsp>[Also spelled
 <asp>dakoit</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>dacoity</ent><br/
 <hw>da*coit"y</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The practice of gang
@@ -386,7 +386,7 @@ Gr. <grk>da`ktylos</grk> finger + <ets>-itis</ets>.]</ety>
 communicating ideas by certain movements and positions of the fingers; a
 form of <isa>sign language</isa>, especially the manual alphabets used
 by the deaf and dumb.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ There are two different manual alphabets, the
 <xex>one-hand</xex> alphabet (which was perfected by Abb<eacute/ de
@@ -420,7 +420,7 @@ pectoral fins partially or entirely free, as in the gurnards.</def><br/
 <hw>Dactyloscopidae</hw> <pos>n.</pos> <def>a natural family of Atlantic
 fishes comprising the <er>sand stargazers</er>.</def><br/
 <syn><b>Syn. --</b> family <gen>Dactyloscopidae</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dactylotheca</ent><br/
 \'d8<hw>Dac`ty*lo*the"ca</hw>
@@ -717,7 +717,7 @@ candidissimum</spn>.</syn><br/
 agriculture and earth; it is a counterpart of Phoenician and Philistine
 Dagon.</def> <note>See references to Dagon in the Bible and in the opera
 <title>Samson et Dalila</title>.</note><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dagda</ent><br/
 <hw>Dagda</hw> <pos>n.</pos> <def>in Irish legend, chief god of the
@@ -957,7 +957,7 @@ the Republic of Ireland; -- also called the <altname>Dail
 Eirann</altname>. From its members is selected the <er>Taoiseach</er>,
 or prime minister.</def><br/
 <syn><b>Syn. --</b> Dail Eireann.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dailiness</ent><br/
 <hw>Dai"li*ness</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Daily
@@ -1183,7 +1183,7 @@ rum and lime or lemon juice, usually mixed with a fruit juice or fruit
 extract and often blended with crushed ice; <as>as, a strawberry
 <ex>daiquiri</ex></as>.</def><br/
 <syn><b>Syn. --</b> rum cocktail.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Daira</ent><br/
 \'d8<hw>Da"<ium/*ra</hw> <pr>(d<aum/"<esl/*r<aum/)</pr>, <pos>n.</pos>
@@ -3935,7 +3935,7 @@ grass.</def><br/
 person; an African-American; -- an older term now considered
 offensive.</def><br/
 <syn><b>Syn. --</b> darky, darkey.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Darkish</ent><br/
 <hw>Dark"ish</hw> <pr>(d<aum/r"k<icr/sh)</pr>, <pos>a.</pos>
@@ -4082,7 +4082,7 @@ To a broad gate, all built of beaten gold.</q>
 African-American; -- an older term now considered offensive.</def>
 <mark>[Slang]</mark><br/
 <syn><b>Syn. --</b> darkie, darkey.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>darling</ent><br/
 <hw>dar"ling</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[OE.
@@ -4303,7 +4303,7 @@ on the skin of lambs.</def><br/
 circular board of wood or cork used as the target in the game of darts.
 It may have any of several patterns on it, such as concentric circles,
 or a central circle with rays.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Darter</ent><br/
 <hw>Dart"er</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>One who
@@ -4780,7 +4780,7 @@ F. <ets>dasyure</ets>.]</ety> <sn>1.</sn> <fld>(Zool.)</fld> <def>A
 carnivorous catlike marsupial quadruped of Australia, belonging to the
 genus <gen>Dasyurus</gen>, called also <altname>native cat</altname>.
 There are several species.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Zool.)</fld> <def>any of several related animals,
 such as the Tasmanian devil; -- called also <altname>ursine
@@ -5004,7 +5004,7 @@ Shumaker</qau></p>
 <hw>dated</hw> <pos>adj.</pos> <sn>1.</sn> <def>marked by features of
 the immediate and usually discounted past.</def><br/
 <syn><b>Syn. --</b> outmoded; pass<eacute/.</syn>
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>bearing a date; <as>as, <ex>dated</ex> and stamped
 documents</as>.</def><br/
@@ -5025,7 +5025,7 @@ earth fixed by international or general agreement as a boundary on one
 side of which the same day shall have a different name and date in the
 calendar from its name and date on the other side. Also called
 <altname>International Date Line</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ Speaking generally, the date line coincides with the
 meridian 180<deg/ from Greenwich. It deflects between north latitudes
@@ -5718,7 +5718,7 @@ to burn. <root/69. Cf. <er>Dawn</er>.]</ety> <sn>1.</sn> <def>The time
 of light, or interval between one night and the next; the time between
 sunrise and sunset, or from dawn to darkness; hence, the light;
 sunshine; -- also called <altname>daytime</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The period of the earth's revolution on its axis. --
 ordinarily divided into twenty-four hours. It is measured by the
@@ -5950,7 +5950,7 @@ species have long narrow leaves and either yellow or tawny-orange
 flowers, which often bloom for only one day.</def> <sd>(b)</sd> <def>A
 genus of plants (<gen>Funkia</gen>) differing from the last in having
 ovate veiny leaves, and large white or blue flowers.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Daymaid</ent><br/
 <hw>Day"maid`</hw> <pr>(-m<amac/d`)</pr>, <pos>n.</pos> <def>A
@@ -6000,7 +6000,7 @@ on high hath visited us.</q> <rj><qau>Luke i. 78.</qau></rj><br/
 <sn>1.</sn> <def>The morning star; the star which ushers in the day; --
 usually the planet Venus, when seen before and just after
 sunrise.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>A dark place, until the day dawn, and the <qex>day-star</qex>
 arise in your hearts.</q> <rj><qau>2 Peter i. 19.</qau></rj><br/
@@ -6022,7 +6022,7 @@ Flames in the forehead of the morning sky.</q>
 time during which there is daylight, as distinguished from the night;
 same as <er>day</er>, 1; <as>as, during the
 <ex>daytime</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>day-to-day</ent><br/
 <hw>day-to-day</hw> <pos>adj.</pos> <def>occurring every day.</def> <br/
@@ -6074,7 +6074,7 @@ odd though a sufficient substitute for interest.</q>
 unable to think clearly; -- usually caused by a blow or other
 shock.</def><br/
 <syn><b>Syn. --</b> foggy, groggy, logy, stuporous.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>stunned from or as if from repeated blows.</def><br/
 <syn><b>Syn. --</b> punch-drunk, silly, slaphappy.</syn><br/
@@ -6193,7 +6193,7 @@ appears to have been coined as a euphemism to avoid the negative
 connotations of the word <ldquo/sell<rdquo/, particularly for works
 donated by benefactors. The practise is justified as a means of
 acquiring funds for purchase of more valuable artworks.</note><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Deacon</ent><br/
 <hw>Dea"con</hw> <pr>(d<emac/"k'n)</pr>, <pos>n.</pos> <ety>[OE.
@@ -6904,7 +6904,7 @@ amplifies sound and is worn to compensate for poor hearing.</def><br/
 <mhw><hw>deaf and dumb</hw>, <hw>deaf-and-dumb</hw></mhw>
 <pos>adj.</pos> <def>both deaf and unable to speak; without the sense of
 hearing or the faculty of speech. Same as <er>Deaf-mute</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Deafen</ent><br/
 <hw>Deaf"en</hw> <pr>(?)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p.
@@ -10337,7 +10337,7 @@ people by pestilence or war.</def> <rj><au>Milman.</au></rj><br/
 <def>A French coin, the tenth part of a franc, equal to about two cents
 (around 1900). In 2001 all previous French coins were superseded by the
 euro.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Decimetre</ent><br/
 <ent>Decimeter</ent><br/
@@ -10693,7 +10693,7 @@ decked out(predicate).</syn><br/
 <p><sn>2.</sn> <def>A vessel or vehicle which has a deck or decks; --
 used esp. in composition; <as>as, a single-<ex>decker</ex>; a
 three-<ex>decker</ex>; a double-<ex>decker</ex> bus.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>deckle</ent><br/
 <hw>dec"kle</hw> <pr>(d<ecr/k"k'l)</pr>, <pos>n.</pos> <ety>[Cf. G.
@@ -11724,7 +11724,7 @@ martyr, esp. of St. John the Baptist.</def><br/
 <er>D<eacute/collet<eacute/</er>.]</ety> <fld>(Costume)</fld>
 <sn>1.</sn> <def>The upper border or part of a low-cut (i.e.,
 d<eacute/collet<eacute/) dress.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The exposed upper parts of the breasts of a woman
 wearing a low-cut dress; <as>as, transfixed by her stunning
@@ -11952,14 +11952,14 @@ being decompounded.</def><br/
 experiencing <er>decompression</er>; the act or process of relieving or
 reducing pressure.</def><br/
 <syn><b>Syn. --</b> decompression.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>decompression</ent><br/
 <hw>decompression</hw> <pos>n.</pos> <sn>1.</sn> <def>the process of
 experiencing <er>decompression</er>; the act or process of relieving or
 reducing pressure.</def><br/
 <syn><b>Syn. --</b> decompressing.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>the reduction of atmospheric pressure experienced by
 divers rising from deep water to the surface, thus reducing the
@@ -12033,7 +12033,7 @@ interpretations may be based on the philosophical, political, or social
 implications of the words of a text, rather than solely on attempts to
 determine the author's intentions.</def> <au>RHUD</au> <au>MW10</au><br/
 <syn><b>Syn. --</b> deconstructionism.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>the process of criticising or interpreting a text by
 the method of <er>deconstruction{1}</er>.</def><br/
@@ -12067,7 +12067,7 @@ explosion of a transformer</as>.</def><br/
 <hw>decontamination</hw> <pos>n.</pos> <def>The removal of contaminants;
 <as>as, the <ex>decontamination</ex> of a room after a spill of
 radioactive materials</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>decor</ent><br/
 <mhw><hw>decor</hw>, <hw>d<eacute/cor</hw></mhw> <pos>n.</pos> <ety>[Fr.
@@ -12075,7 +12075,7 @@ radioactive materials</as>.</def><br/
 L <ets>decorare</ets>. See <er>decorate</er>.]</ety> <sn>1.</sn>
 <def>the layout, style, and furnishings of a livable interior.</def><br/
 <syn><b>Syn. --</b> interior decoration.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Decoration{2}.</def><br/
 [<source>PJC</source>]</p>
@@ -12174,7 +12174,7 @@ who fell in the Civil War in the United States; -- now called
 <altname>Memorial Day</altname>, and established as the last Monday in
 May, and designated as a day for commemorating those who died in all
 wars of the United States.</def> <mark>[U. S.]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Decorative</ent><br/
 <hw>Dec"o*ra*tive</hw> <pr>(d<ecr/k"<osl/*r<adot/*t<icr/v <it>or</it>
@@ -13522,7 +13522,7 @@ indented.</def> <rj><au>Burrill.</au></rj><br/
 moral or religious acts; <as>salvation is not by <ex>deeds</ex>, but by
 faith; to do good <ex>deeds</ex></as>.</def><br/
 <syn><b>Syn. --</b> works.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Deedy</ent><br/
 <hw>Deed"y</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Industrious;
@@ -13794,7 +13794,7 @@ water <ex>deepens</ex> at every cast of the lead; the plot
 <hw>deep-eyed</hw> <pos>adj.</pos> <def>having eyes set well behind the
 brow; characteristic of the bony face of a cadaver.</def><br/
 <syn><b>Syn. --</b> hollow-eyed, sunken-eyed.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>deep fat</ent><br/
 <hw>deep fat</hw> <pos>n.</pos> <def>Hot liquified fat used to deep-fry
@@ -13816,7 +13816,7 @@ fat.</def><br/
 <hw>deep-fried</hw> <pos>adj.</pos> <def>Fried in fat or oil deep enough
 to cover the object.</def><br/
 <syn><b>Syn. --</b> fried.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>deep-fry</ent><br/
 <hw>deep-fry</hw> <pos>v.</pos> <def>to cook by immersing in hot fat or
@@ -13913,7 +13913,7 @@ lead; <ex>deep-sea</ex> soundings, explorations, etc.</as></def><br/
 <p><sn>2.</sn> <def>at some distance from the shore; <as>as,
 <ex>deep-sea</ex> fishing</as>.</def><br/
 <syn><b>Syn. --</b> offshore.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>taking place in the deeper parts of the sea; <as>as,
 <ex>deep-sea</ex> exploration</as>.</def><br/
@@ -13923,7 +13923,7 @@ lead; <ex>deep-sea</ex> soundings, explorations, etc.</as></def><br/
 <hw>deep-seated</hw> <pos>adj.</pos> <def>same as
 <er>deep-rooted</er>.</def><br/
 <syn><b>Syn. --</b> deep-rooted, fundamental, ingrained.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>deep-set</ent><br/
 <hw>deep-set</hw> <pos>adj.</pos> <def>having a sunken area.</def><br/
@@ -14066,7 +14066,7 @@ also called <altname>fore-and-after</altname>, <altname>deerstalker
 hat</altname> and <altname>deerstalker cap</altname>; a hunter's cap;
 formerly also used for any stiff, round hat.</def>
 <mark>[Eng.]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Deerstalking</ent><br/
 <hw>Deer"stalk`ing</hw>, <pos>n.</pos> <def>The hunting of deer on foot,
@@ -15862,7 +15862,7 @@ producing rapid and powerful combustion.</def><br/
 blow.]</ety> <def>To reduce from an inflated condition; used literally
 and metaphorically; <as>as, to <ex>deflate</ex> a tire; to
 <ex>deflate</ex> expectations</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>deflated</ent><br/
 <hw>deflated</hw> <pos>adj.</pos> <sn>1.</sn> <def>brought low in
@@ -15920,7 +15920,7 @@ turn. See <er>Flexible</er>.]</ety> <def>To cause to turn aside; to
 bend; <as>as, rays of light are often <ex>deflected</ex>; to
 <ex>deflect</ex> a punch; to <ex>deflect</ex> criticism by acknowledging
 a mistake</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Sitting with their knees <qex>deflected</qex> under them.</q>
 <rj><qau>Lord (1630).</qau></rj><br/
@@ -16404,7 +16404,7 @@ charges.</def><br/
 e.</it> to deprive (a priest, minister, etc.) of official ecclesiastical
 authority; -- of church officials.</def><br/
 <syn><b>Syn. --</b> unfrock.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>defrost</ent><br/
 <hw>defrost</hw> <pos>v. t.</pos> <def>To remove the frost or ice from;
@@ -16520,7 +16520,7 @@ shapeless.</def> <mark>[Obs.]</mark> <rj><au>Shak.</au></rj><br/
 <p><sn>2.</sn> <def>To remove the fuse from; to deactivate (a bomb or
 other explosive device) or make it ineffective.</def><br/
 <syn><b>Syn. --</b> deactivate.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>To make less dangerous; <as>as, to <ex>defuse</ex> a
 tense confrontation between demonstrators and police</as>.</def><br/
@@ -17074,7 +17074,7 @@ college or university, in recognition of their attainments; also,
 institution attesting to the achievement of that rank; <as>as, the
 <ex>degree</ex> of bachelor of arts, master, doctor, etc.; to hang one's
 <ex>degrees</ex> on the office wall</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ In the United States diplomas are usually given as the
 evidence of a degree conferred. In the humanities the first degree is
@@ -17326,7 +17326,7 @@ human qualities, such as pity, tenderness, etc.; <as>as,
 from (air or another gas); to reduce the humidity of; <as>as, The air
 conditioner <ex>dehumidifies</ex> the air in the summer</as>.</def><br/
 <syn><b>Syn. --</b> make less humid.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dehusk</ent><br/
 <hw>De*husk"</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To remove the husk
@@ -19241,7 +19241,7 @@ diagrammatical</stype>; <stype>drawn</stype>;
 <p><sn>2.</sn> <def>described in words with sharpness and detail or with
 vivid imagery. Opposite of <ant>undelineated</ant>.</def><br/
 <syn><b>Syn. --</b> represented, delineate.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Delineation</ent><br/
 <hw>De*lin`e*a"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -20316,7 +20316,7 @@ removing magnetization.</def><br/
 
 <p><sn>2.</sn> <def>To free from mesmeric influence; to
 demesmerize.</def> <mark>[archaic]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p>-- <wordforms><wf>De*mag`net*i*za"tion</wf>, <pos>n.</pos> --
 <wf>De*mag"net*i`zer</wf> <pr>(#)</pr>, <pos>n.</pos></wordforms><br/
@@ -20537,7 +20537,7 @@ Greece.</def><br/
 demasculinizing; the removal of the testicles of a male
 animal.</def><br/
 <syn><b>Syn. --</b> emasculation, castration.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>demasculinize</ent><br/
 <hw>demasculinize</hw> <pos>v. t.</pos> <def>to remove the testicles of
@@ -21382,7 +21382,7 @@ twentieth century were <person>Woodrow Wilson</person>, <person>Franklin
 D. Roosevelt</person>, <person>Harry Truman</person>, <person>John F.
 Kennedy</person>, <person>Lyndon B. Johnson</person>, <person>Jimmy
 Carter</person>, and <person>Bill Clinton</person>.</note></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Democratical</ent><br/
 <hw>Dem`o*crat"ic*al</hw> <pr>(?)</pr>, <pos>a.</pos>
@@ -21422,7 +21422,7 @@ democratic.</def><br/
 electronic device which extracts the modulation from a radio carrier
 wave, and outputs the original information-bearing signal.</def><br/
 <syn><b>Syn. --</b> detector.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]<br/
+[<source>WordNet 1.5</source> + <source>PJC</source>]<br/
 [<source>1913 Webster</source>]</p>
 
 <p><-- p. 389 --></p>
@@ -21456,7 +21456,7 @@ demography; <as>as, <ex>demographic</ex> surveys</as>.</def><br/
 births, deaths, marriages, mortality, health, etc., in populations and
 subgroups of populations.</def> -- <wordforms><wf>Dem`o*graph"ic</wf>,
 <pos>a.</pos></wordforms><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Demoiselle</ent><br/
 \'d8<hw>De`moi`selle"</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F. See
@@ -21870,7 +21870,7 @@ called <qex>demonstration</qex>.</q> <rj><qau>Locke.</qau></rj><br/
 <p><sn>2.</sn> <def>An expression, as of the feelings, by outward signs;
 a manifestation; a show. See also sense 7 for a more specific related
 meaning.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Did your letters pierce the queen to any <qex>demonstration</qex>
 of grief?</q> <rj><qau>Shak.</qau></rj><br/
@@ -22027,13 +22027,13 @@ prosperous crime.</q> <rj><qau>Walsh.</qau></rj><br/
 enthusiastic; rendered pessimistic; <as>as, the <ex>demoralized</ex>
 Iraqi ground troops put up little resistance</as>.</def><br/
 <syn><b>Syn. --</b> discouraged, disheartened.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>demoralizing</ent><br/
 <hw>demoralizing</hw> <pos>adj.</pos> <sn>1.</sn> <def>discouraging.
 Opposite of <ant>encouraging</ant>.</def><br/
 <syn><b>Syn. --</b> demoralising, disheartening, dispiriting.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Demosthenes</ent><br/
 <hw>Demosthenes</hw> <pos>prop. n.</pos> <def>a famous Grecian orator,
@@ -22058,7 +22058,7 @@ rank, as in the military, one's employment, or in school; to assign to a
 lower position.</def><br/
 <syn><b>Syn. --</b> bump, relegate, kick downstairs, break one's
 rank.</syn><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source> <source>WordNet 1.5</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source> <source>WordNet 1.5</source>]</p>
 
 <p><ent>Demotic</ent><br/
 <hw>De*mot"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[Gr.
@@ -22370,7 +22370,7 @@ elements from; -- of writings, such as the Bible.</def><br/
 <p><ent>demythologized</ent><br/
 <hw>demythologized</hw> <pos>adj.</pos> <def>having mythical elements
 removed.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Den</ent><br/
 <hw>Den</hw> <pr>(d<ecr/n)</pr>, <pos>n.</pos> <ety>[AS.
@@ -22538,7 +22538,7 @@ denatured.</def><br/
 <hw>denaturized</hw> <pos>adj.</pos> <def>changed in nature or natural
 quality.</def><br/
 <syn><b>Syn. --</b> denatured.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Denay</ent><br/
 <hw>De*nay"</hw> <pr>(?)</pr>, <pos>v. t.</pos> <ety>[See
@@ -22581,7 +22581,7 @@ comprising the mambas.</def><br/
 structure a tree or shrub; having a branching shape.</def><br/
 <syn><b>Syn. --</b> arboreal, arboreous, arborescent, arboresque,
 arboriform, dendroid, dendroidal, treelike, tree-shaped.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Dendrite</ent><br/
 <hw>Den"drite</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -24303,7 +24303,7 @@ decedent.</syn><br/
 <hw>departed</hw> <pos>adj.</pos> <sn>1.</sn> <def>past; -- used of
 time; <as>as, <ex>departed</ex> summers</as>.</def><br/
 <syn><b>Syn. --</b> bygone, bypast, foregone, gone.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>dead; <as>as, our dear <ex>departed</ex>
 parents</as>.</def> <mark>[euphemistic]</mark><br/
@@ -24317,7 +24317,7 @@ point on a journey; <as>as, <ex>Departing</ex> flights were delayed by
 the snowstorm</as>. Opposite of <ant>arriving</ant>.</def>
 <mark>[prenominal]</mark><br/
 <syn><b>Syn. --</b> outbound, outward, outward-bound.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Departer</ent><br/
 <hw>De*part"er</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>One who
@@ -24375,7 +24375,7 @@ a department or division.</def> <rj><au>Burke.</au></rj><br/
 <p><ent>Department store</ent><br/
 <hw>De*part"ment store</hw>. <def>A store keeping a great variety of
 goods which are arranged in several departments.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Departure</ent><br/
 <hw>De*par"ture</hw> <pr>(?; 135)</pr>, <pos>n.</pos> <ety>[From
@@ -27539,7 +27539,7 @@ discourses on the skin and its diseases; one versed in
 dermatology</def>; <specif>especially,</specif> <def>a physician with
 specialized training in dermatology, licensed to practise as a
 specialist in treating diseases of the skin.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Dermatology</ent><br/
 <hw>Der`ma*tol"o*gy</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -27931,7 +27931,7 @@ hoisting heavy weights, such as stones in building.</def><br/
 <p><sn>2.</sn> <fld>(Mining)</fld> <def>The pyramidal structure or tower
 over a deep drill hole, such as that of an oil well (also called an
 <ecol><b>oil derrick</b></ecol> .</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Derrick crane</b></col>, <cd>a combination of the derrick
 and the crane, having facility for hoisting and also for swinging the
@@ -28644,7 +28644,7 @@ accommodation, which resulteo in widospread besegregotion of schools and
 places of business. Some segregation remains in privately operated
 organizations.</note><br/
 <syn><b>Syn. --</b> integration, integrating.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>desensitisation</ent><br/
 <hw>desensitisation</hw> <pos>n.</pos> <def>same as
@@ -28927,7 +28927,7 @@ So well <qex>deserved</qex> me.</q> <rj><qau>Massinger.</qau></rj><br/
 <hw>deserved</hw> <pos>adj.</pos> <def>properly earned; warranted;
 merited. Opposite of <ant>undeserved</ant>.</def><br/
 <syn><b>Syn. --</b> due.</syn>
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>deservedly</ent><br/
 <hw>de*serv"ed*ly</hw> <pr>(d<esl/*z<etil/rv"<ecr/d*l<ycr/)</pr>,
@@ -29046,7 +29046,7 @@ air-tight cover, and containing some desiccating agent, as sulphuric
 acid, phosphorus pentoxide, or calcium chloride, above which is
 supported on a perforated platform the material to be dried, or
 preserved from moisture.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>A machine or apparatus for drying fruit, milk, etc.,
 usually by the aid of heat; an evaporator.</def><br/
@@ -31299,7 +31299,7 @@ stimulus produced a <ex>desynchronizing</ex> of the brain
 waves</as>.</def><br/
 <syn><b>Syn. --</b> asynchronism, asynchrony, desynchronization,
 desynchronisation.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Desynonymization</ent><br/
 <hw>De`syn*on`y*mi*za"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The act
@@ -31668,7 +31668,7 @@ unlocks the wheelwork in striking.</def><br/
 <hw>detente</hw> <pr>(d<asl/*t<aum/nt")</pr>, <pos>n.</pos> <def>the
 easing of tensions or strained relations (especially between nations),
 as by agreement, negotiation, or tacit understandings.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Detention</ent><br/
 <hw>De*ten"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -33017,7 +33017,7 @@ divine being; an idol; a king.</def><br/
 <ets>d<emac/van<amac/gar<imac/</ets>; <ets>d<emac/va</ets> god +
 <ets>nagara</ets> city, <it>i. e.</it>, divine city.]</ety> <def>The
 script or characters in which Sanskrit and Hindi are written.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Devaporation</ent><br/
 <hw>De*vap`o*ra"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The change of
@@ -33052,7 +33052,7 @@ plunder; pillage.</syn><br/
 <er>desolated</er>.</def><br/
 <syn><b>Syn. --</b> blasted, desolate, desolated, ravaged, ruined,
 wasted.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>devastating</ent><br/
 <hw>devastating</hw> <pos>adj.</pos> <sn>1.</sn> <def>highly critical;
@@ -33250,7 +33250,7 @@ yellow of the <ex>developing</ex> day</as>.</def><br/
 photosensitive material with chemicals in order to make a latent image
 visible.</def><br/
 <syn><b>Syn. --</b> development.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Developer</ent><br/
 <hw>De*vel"op*er</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>One
@@ -33262,7 +33262,7 @@ in developing photographs.</def> <note>By the action of the developer,
 the latent image on a photographic plate or film, not perceptible to the
 eye after exposure in the camera, is developed and becomes
 visible.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Dyeing)</fld> <def>A reagent used to produce an
 ingrain color by its action upon some substance on the fiber.</def><br/
@@ -34576,7 +34576,7 @@ space between the walls exhausted so as to prevent conduction of heat,
 and sometimes having the glass silvered to prevent absorption of radiant
 heat; -- called also, according to the particular shape, <col><b>Dewar
 bulb</b></col>, <col><b>Dewar tube</b></col>, etc.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Dewberry</ent><br/
 <hw>Dew"ber`ry</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Bot.)</fld>
@@ -36078,7 +36078,7 @@ properties of diamagnetic bodies.</def><br/
 substances, the magnetic moments of which tend to oppose an externally
 applied magnetic field. Contrasted with <contr>paramagnetism</contr> and
 <contr>ferromagnetism</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Diamantiferous</ent><br/
 <hw>Di`a*man*tif"er*ous</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[F.
@@ -37017,7 +37017,7 @@ of the microscopic plants called <compof>diatoms</compof>; also called
 <altname>infusorial earth</altname>, <altname>kieselguhr</altname>, and
 <altname>diatomite</altname>. It is used in polishing powder, and in the
 manufacture of dynamite.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>diatomic</ent><br/
 <hw>di`a*tom"ic</hw> <pr>(d<imac/`<adot/*t<ocr/m"<icr/k)</pr>,
@@ -37208,7 +37208,7 @@ short (unstressed-unstressed) syllables.</def><br/
 <hw>dibranch</hw> <pos>n.</pos> <def>a cephalopod having two gills; a
 member of the <ord>Dibranchiata</ord>.</def><br/
 <syn><b>Syn. --</b> dibranchiate, dibranchiate mollusk.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dibranchia</ent><br/
 <hw>Dibranchia</hw> <pos>n.</pos> <sn>1.</sn> <def>comprising all living
@@ -37291,7 +37291,7 @@ groups or radicals; <as>as, oxalic acid is the simplest
 <ex>dicarbonic</ex> acid</as>. In the latter sense, synonymous with
 <altname>dicarboxylic</altname>; <as>as, succinic acid is a
 <altname>dicarboxylic</altname> acid</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>dicast</ent><br/
 <hw>di"cast</hw> <pr>(d<imac/"k<adot/st)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -39151,7 +39151,7 @@ formal or distinguishing part of the essence of a species, by which it
 is distinguished from other members of its genus; the characteristic
 attribute of a species; specific difference; <as>as, a proper definition
 must have both genus and <ex>differentia</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>the set of characteristics distinguishing an entity
 from related entities.</def><br/
@@ -39860,7 +39860,7 @@ by digging; <as>as, to <ex>dig in</ex> manure</as>.</cd> <sd>(b)</sd>
 <cd>To entrench oneself so as to give stronger resistance; -- used of
 warfare or negotiating situations.</cd> -- <col><b>to dig in one's
 heels</b></col> <cd>To offer stubborn resistance.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Dig</ent><br/
 <hw>Dig</hw>, <pos>v. i.</pos> <sn>1.</sn> <def>To work with a spade or
@@ -40390,7 +40390,7 @@ in the future probably more). A <er>word</er> is usually defined as the
 number of bits that are processed at one time by the central procesor
 unit.</note><br/
 <syn><b>Syn. --</b> .</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>digitalin</ent><br/
 <hw>dig"i*ta`lin</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Cf. F.
@@ -40414,7 +40414,7 @@ cardiotonic properties are referred to as the <isa><ecol><b>cardiac
 glycosides</b></ecol></isa>.</def> <au>MI11</au><br/
 <syn><b>Syn. --</b> digitalinum verum, Diginorgin, Schmiedeberg's
 digitalin, digitalis, digitalis glycoside.</syn>
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Digitalis</ent><br/
 <hw>Dig`i*ta"lis</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL.: cf. F.
@@ -40651,7 +40651,7 @@ illustrate; adorn; ennoble.</syn><br/
 <hw>dignifying</hw> <pos>adj.</pos> <def>serving to make
 dignified.</def><br/
 <syn><b>Syn. --</b> ennobling.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>dignitary</ent><br/
 <hw>dig"ni*ta*ry</hw> <pr>(?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
@@ -41907,7 +41907,7 @@ value of ten cents; the tenth of a dollar.</def><br/
 and trashy, which is sold for a dime, or ten cents; -- they were popular
 from ca. 1850 to ca. 1920. Sometimes the term is still applied to any
 novel of the type, though the price has greatly increased.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Dimension</ent><br/
 <hw>Di*men"sion</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -42471,7 +42471,7 @@ sight; lacking perception.</def> --
 <hw>dim-witted</hw> <pos>adj.</pos> <def>mentally retarded; relatively
 slow in mental function.</def><br/
 <syn><b>Syn. --</b> half-witted, simple, simple-minded.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dimyaria</ent><br/
 <ent>Dimya</ent><br/
@@ -42941,7 +42941,7 @@ in others it is included in the plant phylum
 of which extends from its center.</def><br/
 <syn><b>Syn. --</b> order <ord>Dinoflagellata</ord>, Cilioflagellata,
 order <ord>Cilioflagellata</ord>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>dinoflagellate</ent><br/
 <hw>dinoflagellate</hw> <pos>n.</pos> <def>a member of the
@@ -43350,7 +43350,7 @@ straightening out of something; corrective.</def><br/
 after <person><etsep>Dioscorides</etsep></person> the Greek
 physician.]</ety> <fld>(Bot.)</fld> <def>A genus of plants, the roots of
 which are eaten as <prod>yams</prod>. See <er>Yam</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Dioscoreaceae</ent><br/
 <hw>Dioscoreaceae</hw> <pos>n.</pos> <sn>1.</sn> <def>a natural family
@@ -43956,7 +43956,7 @@ Brown.</au></rj><br/
 <hw>diplotene</hw> <pos>n.</pos> <fld>(Cell biol.)</fld> <def>the fourth
 stage of the prophase of meiosis, when the paired chromosomes being to
 separate. This stage follows the <contr>pachytene</contr>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dipneumona</ent><br/
 \'d8<hw>Dip*neu"mo*na</hw> <pr>(?)</pr>, <pos>n. pl.</pos> <ety>[NL.,
@@ -43984,7 +43984,7 @@ Australian rodent of the genus <gen>Notomys</gen> is also referred to as
 a <er>kangaroo rat</er>, as is the potoroo. See <er>kangaroo
 rat</er></note><br/
 <syn><b>Syn. --</b> genus <gen>Dipodomys</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dipogon</ent><br/
 <hw>Dipogon</hw> <pos>n.</pos> <def>a genus of plants consisting of one
@@ -44491,7 +44491,7 @@ goal-<ex>directed</ex></as>.</def><br/
 <as>as, I throw away all mail <ex>directed</ex> to `resident'</as>.
 Opposite of <ant>unaddressed</ant>.</def><br/
 <syn><b>Syn. --</b> addressed.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Directer</ent><br/
 <hw>Di*rect"er</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One who directs; a
@@ -45072,7 +45072,7 @@ dirty.</def> <rj><au>Swift.</au></rj><br/
 price; <as>as, the store went out of business and sold their remaining
 stock for <ex>dirt-cheap</ex> prices</as>.</def><br/
 <syn><b>Syn. --</b> bargain-priced, cut-rate, cut-price.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dirtily</ent><br/
 <hw>Dirt"i*ly</hw> <pr>(?)</pr>, <pos>adv.</pos> <def>In a dirty manner;
@@ -45290,11 +45290,11 @@ incapacitate.</syn><br/
 <hw>disabled</hw> <pos>adj.</pos> <sn>1.</sn> <def>injured so as to be
 unable to function; <as>as, <ex>disabled</ex> veterans</as>.</def><br/
 <syn><b>Syn. --</b> hors de combat, out of action.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>unable to function at normal capacity.</def><br/
 <syn><b>Syn. --</b> handicapped, incapacitated.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Disablement</ent><br/
 <hw>Dis*a"ble*ment</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Deprivation of
@@ -46277,7 +46277,7 @@ within the organism, into simpler ones suitable only for excretion, with
 evolution of energy, -- a normal nutritional process the reverse of
 assimilation; downward metabolism; -- now more commonly called
 <altname>catabolism</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The breaking down of already existing chemical compounds into
 simpler ones, sometimes called <qex>disassimilation</qex>.</q>
@@ -48389,12 +48389,12 @@ composed of disconnected parts or sounds.</def> [Narrower terms:
 on-line), offline, off line(predicate)</stype>;
 <stype>unplugged</stype>]<br/
 <syn><b>Syn. --</b> not ready, off.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>noncontinuous; not continuing in time or space.
 Opposite of <ant>continuous</ant>.</def><br/
 <syn><b>Syn. --</b> disrupted, discontinuous.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>unconnected, detached. Opposite of
 <ant>connected</ant>.</def><br/
@@ -51965,7 +51965,7 @@ terrify.</syn><br/
 <hw>disheartening</hw> <pos>adj.</pos> <def>Causing loss of hope or
 enthusiasm.</def><br/
 <syn><b>Syn. --</b> demoralizing, demoralising, dispiriting.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>disheartenment</ent><br/
 <hw>dis*heart"en*ment</hw> <pr>(d<icr/s*h<aum/rt"'n*m<eit/nt)</pr>,
@@ -52408,7 +52408,7 @@ from a better to a worse state; <as>as, <ex>disimprovement</ex> of the
 earth;</as> specific features which are worse than former features;
 <as><ex>disimprovements</ex> in the new Windows operating
 system</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Disincarcerate</ent><br/
 <hw>Dis`in*car"cer*ate</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To
@@ -52498,7 +52498,7 @@ disinfects, especially an agent for killing or removing the
 microorganisms which cause infection. Commonly used disinfectants are
 <examp>chlorine</examp>, <examp>sodium hypochlorite solution</examp>,
 <examp>hydrogen peroxide</examp>, and <examp>alcohol</examp>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>disinfection</ent><br/
 <hw>dis`in*fec"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The act of
@@ -53057,7 +53057,7 @@ Reading of the data occurs in the reverse process, by detection of the
 patterns of magnetization of the disk. Such disks are used to store data
 or programs for a microcomputer.</def><br/
 <syn><b>Syn. --</b> floppy, floppy disk.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>diskindness</ent><br/
 <hw>dis*kind"ness</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Unkindness;
@@ -53075,7 +53075,7 @@ faint star in a telescope.</def><br/
 circular and having a height considerably smaller than the
 diameter.</def><br/
 <syn><b>Syn. --</b> discoid, discoidal.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dislade</ent><br/
 <hw>Dis*lade"</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To unlade.</def>
@@ -54197,13 +54197,13 @@ anesthetic left her completely <ex>disoriented</ex></illu><br/
 <p><sn>2.</sn> <def>socially disoriented; withdrawn from social
 interactions.</def><br/
 <syn><b>Syn. --</b> alienated, anomic.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>disorienting</ent><br/
 <hw>disorienting</hw> <pos>adj.</pos> <sn>1.</sn> <def>causing
 disorientation: causing confusion of directions.</def> <see>Also See:
 <er>unoriented</er>.</see> Antonym: <ant>orienting</ant><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Disown</ent><br/
 <hw>Dis*own"</hw> <pr>(?)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p.
@@ -54231,7 +54231,7 @@ disallow.</syn><br/
 <hw>disowned</hw> <pos>adj.</pos> <def>having social connections
 repudiated.</def><br/
 <syn><b>Syn. --</b> repudiated.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>disowning</ent><br/
 <hw>disowning</hw> <pos>n.</pos> <def>the refusal to acknowledge
@@ -58276,7 +58276,7 @@ Ward.</qau></rj><br/
 <hw>dissociated</hw> <pos>adj.</pos> <sn>1.</sn> <def>not connected or
 associated.</def><br/
 <syn><b>Syn. --</b> unconnected.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Chem.)</fld> <def>diffusing independently in a
 fluid; -- said of ions or molecules which may form relatively stable
@@ -60490,7 +60490,7 @@ distress; causing, indicating, or attended with, distress; <as>as, a
 <hw>distressfulness</hw> <pos>n.</pos> <def>the quality of causing
 mental anguish.</def><br/
 <syn><b>Syn. --</b> seriousness.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><-- p. 436 --></p>
 
@@ -60571,7 +60571,7 @@ basis of a plan or purpose)</stype>; <stype>encyclical</stype>;
 <stype>rationed</stype>; <stype>scattered, widespread</stype>;
 <stype>sparse, thin</stype>; <stype>unfocused, unfocussed</stype>]
 <see>Also See: <er>distributive</er>.</see><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>spread among a variety of securities; -- of
 investments.</def><br/
@@ -62588,7 +62588,7 @@ the tributaries of two streams; also called <altname>watershed</altname>
 and <altname>water parting</altname>. A divide on either side of which
 the waters drain into two different oceans is called a
 <stype>continental divide</stype>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Divided</ent><br/
 <hw>Di*vid"ed</hw>, <pos>a.</pos> <sn>1.</sn> <def>Parted; disunited;
@@ -64751,7 +64751,7 @@ its jurisdiction control of the Army, Navy, Air Force, and
 Marines.</def> <mark>[acronym]</mark><br/
 <syn><b>Syn. --</b> Department of Defense, Defense Department,
 Defense.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dod</ent><br/
 <ent>Dodd</ent><br/
@@ -65151,7 +65151,7 @@ dog</stype>, <stype>foxhound</stype>, <stype>greyhound</stype>,
 <stype>Chihuahua</stype>, etc. There are also many mixed breeds, and
 partially domesticated varieties, as well as wild dogs, like the dingo
 and dhole. (See these names in the Vocabulary.)</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A mean, worthless fellow; a wretch.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -66077,7 +66077,7 @@ as alms.</cd> <mark>[Obs.]</mark> -- <col><b>Dole meadow</b></col>,
 from a governmental agency, such as a welfare agency; <as>as, after his
 unemployment benefits ran out, his family was <ex>on the dole</ex> for a
 year</as>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Dole</ent><br/
 <hw>Dole</hw> <pr>(d<omac/l)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. &
@@ -66257,14 +66257,14 @@ dollar.</note><br/
 United States silver dollar, though differing slightly in different
 countries, formerly current in Mexico, Canada, parts of South America,
 also in Spain, and several other European countries.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>The value of a dollar; the unit of currency,
 differing in value in different countries, commonly employed in the
 United States and a number of other countries, including Australia,
 Canada, Hong Kong, parts of the Carribbean, Liberia, and several
 others.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Chop dollar</b></col>. <cd>See under 9th
 <er>Chop</er>.</cd> -- <col><b>Dollar fish</b></col> <fld>(Zool.)</fld>,
@@ -66312,12 +66312,12 @@ Selene setapinnis.</syn><br/
 <hw>dollhouse</hw> <pos>n.</pos> <sn>1.</sn> <def>a house so small that
 it is likened to a child's dollhouse. Sometimes used in reference to a
 small house with especially elaborate exterior decoration.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a small model of a house used as a toy by children,
 usually including miniature furniture and other objects that can be
 arranged inside it as the would be in a real house.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dollman</ent><br/
 <hw>Doll"man</hw> <pr>(?)</pr>, <pos>n.</pos> <def>See
@@ -66382,7 +66382,7 @@ composed of well-seasoned rice (with nuts or currants of minced lamb)
 simmered or braised in stock, stuffed into tomatoes or green peppers, or
 wrapped in grape leaves; -- popular in the near east.</def><br/
 <syn><b>Syn. --</b> stuffed grape leaves.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dolman</ent><br/
 <hw>Dol"man</hw> <pr>(d<ocr/l"m<ait/n)</pr>, <pos>n.</pos>;
@@ -66531,7 +66531,7 @@ equisetis</spn>. Called also <altname>dolphinfish</altname> and
 (especially in Hawaii) <altname>mahimahi</altname>. See also
 <er>dolphinfish</er> and <er>Coryph<ae/noid</er>.</def><br/
 <syn><b>Syn. --</b> dolphinfish, mahimahi.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <ety>[Gr. <grk>delfi`s</grk>]</ety> <fld>(Gr.
 Antiq.)</fld> <def>A mass of iron or lead hung from the yardarm, in
@@ -66573,7 +66573,7 @@ hippurus</spn>) of warm waters. They are highly esteemed as food fish,
 especially in Hawaii, where they are usually referred to as
 <altname>mahimahi</altname>. See also <er>dolphin{2}</er>.</def><br/
 <syn><b>Syn. --</b> dolphin, mahimahi.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>dolt</ent><br/
 <hw>dolt</hw> <pr>(d<omac/lt; 110)</pr>, <pos>n.</pos> <ety>[OE.
@@ -66945,7 +66945,7 @@ plant.</as></def><br/
 <hw>domesticated</hw> <pos>adj.</pos> <sn>1.</sn> <def>tame, tamed; --
 of animals. Opposite of <ant>wild</ant>.</def><br/
 <syn><b>Syn. --</b> domestic.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>accustomed to home life; <as>as, some men think it
 unmanly to be <ex>domesticated;</ex> others find gratification in
@@ -68388,7 +68388,7 @@ in judging of their chances of winning future races; similar information
 concerning other sports; by extension, any information not generally
 known, especially when coming from an inside source; <as>as, the inside
 <ex>dope</ex></as>.</def> <mark>[Sporting Slang]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>5.</sn> <def>an ignorant or stupid person.</def>
 <mark>[Colloq.]</mark><br/
@@ -68430,7 +68430,7 @@ performances, etc., of race horses; a racing form.</def>
 <p><sn>2.</sn> <ety>[affected by <er>dope{2}</er>.]</ety> <def>dulled or
 stupefied by alcohol or narcotics; sluggish or dull as though under the
 influence of a narcotic.</def> <mark>[Slang]</mark><br/
-[<source>Webster 1913 Suppl.</source> + <source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>revealing stupidity; <as>as, a <ex>dopey</ex>
 answer</as>.</def> <wns>[wns=2]</wns><br/
@@ -69020,7 +69020,7 @@ to an animal, expressed as a quantity per body weight; <as>as, use a
 object; <as>as, a maximum <ex>dosage</ex> of 1 mrad per day is
 allowed</as>.</def> <wns>[wns=1]</wns><br/
 <syn><b>Syn. --</b> dose.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dose</ent><br/
 <hw>Dose</hw> <pr>(d<omac/s)</pr>, <pos>n.</pos> <ety>[F.
@@ -69204,7 +69204,7 @@ lines.</def><br/
 <ent>Dostoevskian</ent><br/
 <mhw><hw>Dostoevskian</hw> <hw>Dostoyevskian</hw></mhw> <pos>prop.
 adj.</pos> <def>of or pertaining to Fyodor Dostoevski.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dot</ent><br/
 <hw>Dot</hw> <pr>(d<ocr/t)</pr>, <pos>n.</pos> <ety>[F., fr. L.
@@ -69810,7 +69810,7 @@ another player in his absence; a substitute; -- used especially of a
 person who resembles an actor and takes the actor's place in scenes
 requiring special skills; <as>as, a stunt
 <ex>double</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <def>Double beer; strong beer.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -69936,7 +69936,7 @@ the influence of another; <as>as, they accused each other of
 <ex>double-dealing</ex> behavior</as>.</def><br/
 <syn><b>Syn. --</b> ambidextrous, deceitful, duplicitous,
 two-faced.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Double-decker</ent><br/
 <hw>Dou"ble-deck"er</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -70849,7 +70849,7 @@ genus <gen>Aotus</gen> (formerly <spn>Nyctipithecus trivirgatus</spn>),
 with large owl-like eyes; hence, the common name <altname>owl
 monkey</altname>.</def> <altsp>[Written also <asp>Durukuli</asp> and
 <asp>dourikuli</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source> ]</p>
+[<source>1913 Webster</source> + <source>PJC</source> ]</p>
 
 <p><ent>Douse</ent><br/
 <hw>Douse</hw> <pr>(dous)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p.
@@ -71556,7 +71556,7 @@ mouth</b></col>, <col><b>Down at the mouth</b></col></mcol>
 <p><ent>down-and-out</ent><br/
 <hw>down-and-out</hw> <pos>adj.</pos> <sn>1.</sn> <def>impoverished; --
 usually implying a state of dejection as well.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>physically weak.</def><br/
 <syn><b>Syn. --</b> down-and-out.</syn><br/
@@ -71588,7 +71588,7 @@ direction.</def><br/
 stroke from the heel to the tip of the bow, in bowing a stringed
 instrument. Contrasted with <contr>up-bow</contr>, when the bow is moved
 in the opposite direction.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>downcast</ent><br/
 <hw>down"cast`</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Cast downward;
@@ -71675,7 +71675,7 @@ calms a person.</def> <mark>[Colloq.]</mark> <br/
 <p><sn>2.</sn> <def>A sudden descent from rank or state, reputation or
 happiness; destruction; ruin; <as>as, the senator's unrestrained sexual
 escapades led to his <ex>downfall</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Dire were the consequences which would follow the
 <qex>downfall</qex> of so important a place.</q>
@@ -71863,7 +71863,7 @@ has no <ex>downstairs</ex> bathroom</as>. Opposite of
 <hw>down"stairs</hw> <pr>(?)</pr>, <pos>adv.</pos> <def>Down the stairs;
 to a lower floor; <as>as, she headed <ex>downstairs</ex> as soon as she
 heard the horn</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Downsteepy</ent><br/
 <hw>Down"steep`y</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Very steep.</def>
@@ -72437,7 +72437,7 @@ herbs and dwarf shrubs of the mind family; the dragonheads.</def><br/
 <hw>Dra*co"ni*an</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Pertaining to
 Draco, a famous lawgiver of Athens, 621 <sc>b. c.</sc> Used especially
 in the phrase <cref>Draconian punishment</cref>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><mcol><col><b>Draconian code</b></col>, <it>or</it>
 <col><b>Draconian laws</b></col></mcol>, <cd>a code of laws made by
@@ -72445,7 +72445,7 @@ in the phrase <cref>Draconian punishment</cref>.</def><br/
 said to be written in letters of blood; hence, any laws of excessive
 rigor.</cd> -- <col><b>Draconian punishment</b></col>, <cd>punishment so
 severe as to seem excessive for the crime being punished.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Draconic</ent><br/
 <hw>Dra*con"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Relating to Draco,
@@ -72649,7 +72649,7 @@ memorial</as>.</def><br/
 district, company, or society; to detach; to select; especially, to
 compulsorily select and induct members of a population to serve in the
 armed forces.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>HotLips Houlihan: How did a degenerate person like him achieve
 such a position of responsibility in the army? Radar: He was
@@ -74274,7 +74274,7 @@ a backward direction on striking another ball.</def> <sd>(d)</sd>
 <p><sn>14.</sn> <def>To leave (a contest) undecided; <as>as, the battle
 or game was <ex>drawn</ex></as>.</def> <ldquo/Win, lose, or
 <xex>draw</xex>.<rdquo/<br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ <xex>Draw</xex>, in most of its uses, retains some shade
 of its original sense, to pull, to move forward by the application of
@@ -74442,7 +74442,7 @@ luck of the <xex>draw</xex>.<rdquo/<br/
 
 <p><sn>3.</sn> <def>A drawn game or battle, etc; a tied game; a
 tie.</def> <mark>[Colloq.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>That part of a bridge which may be raised, swung
 round, or drawn aside; the movable part of a drawbridge. See the Note
@@ -75725,16 +75725,16 @@ United States army is a full-skirted frock coat.</def><br/
 <er>attired</er>.</def><br/
 <syn><b>Syn. --</b> appareled, attired, clad, garbed, garmented,
 habilimented, robed.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>covered with medication or a bandage ; -- of
 wounds.</def><br/
 <syn><b>Syn. --</b> bandaged.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>trim and smooth; -- of lumber or stone.</def><br/
 <syn><b>Syn. --</b> polished.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>dressed to kill</ent><br/
 <hw>dressed to kill</hw> <pos>pred. adj.</pos> <def>attired in
@@ -76038,7 +76038,7 @@ apples</as>.</def><br/
 <hw>dried-out</hw> <pos>adj.</pos> <def>thoroughly dried; having no
 moisture remaining.</def><br/
 <syn><b>Syn. --</b> dehydrated, desiccated.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>dried-up</ent><br/
 <hw>dried-up</hw> <pos>adj.</pos> <def>wrinkled or cracked from
@@ -76778,7 +76778,7 @@ easily or quickly washed and dried and requiring little or no ironing;
 <p><sn>2.</sn> <def>requiring no ironing; -- used of fabrics and
 clothing; <as>as, <ex>drip-dry</ex> shirts for travel</as>.</def><br/
 <syn><b>Syn. --</b> permanent-press.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dripping</ent><br/
 <hw>Drip"ping</hw>, <pos>n.</pos> <sn>1.</sn> <def>A falling in drops,
@@ -77166,7 +77166,7 @@ onward.</def><br/
 <p><sn>2.</sn> <def>The person who drives beasts or a carriage; a
 coachman; a charioteer, etc.; hence, also, one who controls the
 movements of a any vehicle.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>An overseer of a gang of slaves or gang of convicts
 at their work.</def><br/
@@ -77967,7 +77967,7 @@ also commonly been used.</def><br/
 forgings, in which a heavy hammer drops onto the metalwork to be forged,
 pressing it into a form or anvil underneath, or between dies.</def><br/
 <syn><b>Syn. --</b> drop hammer, drop press.</syn>
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>dropforge</ent><br/
 <hw>dropforge</hw> <pos>v. t.</pos> <def>to forge with a drop forge; --
@@ -78030,7 +78030,7 @@ drop-off in sales</as>.</def> <wns>[wns=3]</wns> <-- WNOTE: = 1? --><br/
 <p><ent>dropped</ent><br/
 <hw>dropped</hw> <pos>adj.</pos> <def>born; -- used of an animal.
 Opposite of <ant>unborn</ant>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>dropper</ent><br/
 <hw>drop"per</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>One who,
@@ -78045,7 +78045,7 @@ squeezed to control intake or outflow of the fluid. The word is used in
 combinations with obvious significance, as <stype>eye dropper</stype>,
 <stype>medicine dropper</stype>, etc.</def><br/
 <syn><b>Syn. --</b> eye dropper.</syn>
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Mining)</fld> <def>A branch vein which drops off
 from, or leaves, the main lode.</def><br/
@@ -78176,7 +78176,7 @@ a kind of victoria drawn by one or two horses, and used as a public
 carriage in German cities.</def> <altsp>[Written also
 <asp>droitzschka</asp>, <asp>droshky</asp> and
 <asp>droschke</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Drosometer</ent><br/
 <hw>Dro*som"e*ter</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -78767,7 +78767,7 @@ With hatefullest disrelish writhed their jaws.</q>
 <hw>drugged</hw> <pos>adj.</pos> <def>under the influence of narcotics
 or hypnotic drugs.</def><br/
 <syn><b>Syn. --</b> doped, narcotized.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>drugging</ent><br/
 <hw>drugging</hw> <pos>n.</pos> <def>the administration of a sedative
@@ -78797,7 +78797,7 @@ any material used for the same purpose.</def><br/
 <er>Drug</er>.]</ety> <sn>1.</sn> <def>One who deals in drugs;
 especially, one who buys and sells drugs without compounding them; one
 who owns or operates a drugstore.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>one who compounds drugs or distributes drugs into
 containers for distribution to customers; a pharmacist or
@@ -79112,7 +79112,7 @@ stick with which a drum is beaten.</def><br/
 <p><sn>2.</sn> <def>Anything resembling a drumstick in form; -- applied
 especially to the tibiotarsus, or second joint, of the leg of a fowl,
 when cooked and served at the table.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Drum winding</ent><br/
 <hw>Drum winding</hw>. <fld>(Elec.)</fld> <def>A method of armature
@@ -79728,7 +79728,7 @@ distinct constituents, themselves simple or complex, and possessed of
 opposite chemical or electrical affinities; -- superseded by later
 developments in chemical bonding theory, especially quantum
 mechanics.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Duality</ent><br/
 <hw>Du"al"i*ty</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -81427,7 +81427,7 @@ man-stopping bullet, designed to fragment inside the body and thus
 inflict a severed and painful wound; -- so named from
 <etsep>Dumdum</etsep>, in India, where bullets are manufactured for the
 Indian army.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Dumetose</ent><br/
 <hw>Du"me*tose`</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[From L.
@@ -82605,7 +82605,7 @@ aluminum-based alloy which is both light and strong, containing 4 per
 cent of copper and 0.5 per cent of magnesium and smaller amounts of
 iron, manganese, and silicon. It hardens with aging at room
 temperature.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dura mater</ent><br/
 \'d8<hw>Du"ra ma"ter</hw> <pr>(?)</pr>. <ety>[L., lit., hard mother. The
@@ -83128,7 +83128,7 @@ formerly worn when traveling in open vehicles to protect the clothing
 from dust.</def> <mark>[U.S.]</mark> <sd>(b)</sd> <def>A light housecoat
 worn by women.</def> <sd>(c)</sd> <def>A light overcoat worn by women,
 often having no lining.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>A device for spreading a powder, especially one for
 spreading insecticide on plants.</def><br/
@@ -83850,7 +83850,7 @@ Hindu god of the sky; same as <er>Dyaus</er>.</def><br/
 or a demon, that enters the body of a living person and controls that
 body's behavior. It may be exorcised by religious rites.</def><br/
 <syn><b>Syn. --</b> dibbuk.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dye</ent><br/
 <hw>Dye</hw> <pr>(d<imac/)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. &

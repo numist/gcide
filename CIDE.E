@@ -617,7 +617,7 @@ to keep the ears warm. On some hats the <ex>earflaps</ex> may be
 adjusted or tied to the top of the hat, and lowered when needed in
 colder weather.</def><br/
 <syn><b>Syn. --</b> earlap.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Eariness</ent><br/
 <hw>Ear"i*ness</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Scotch
@@ -2468,7 +2468,7 @@ aftermath.</def><br/
 Contrasted with <ant>uneaten</ant>.</def> [Narrower terms:
 <stype>consumed</stype>; <stype>devoured, eaten
 up(predicate)</stype>]<br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Eater</ent><br/
 <hw>Eat"er</hw> <pr>(<emac/t"<etil/r)</pr>, <pos>n.</pos> <def>One who,
@@ -3460,7 +3460,7 @@ succulent grasses of warm regions.</def><br/
 <fld>(Med.)</fld> <def>infestation with echinococci (tapeworms). An
 infection with the larval form is called <stype>hydatid
 disease</stype>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Echinococcus</ent><br/
 \'d8<hw>E*chi`no*coc"cus</hw> <pr>(<ecr/*k<imac/"n<osl/*k<ocr/k*k)</pr>,
@@ -4108,7 +4108,7 @@ an end.</def> <rj><au>Grew.</au></rj><br/
 
 <p><sn>8.</sn> <def>profitable. Opposite of <ant>uneconomic</ant>.</def>
 <wns>[wns=4]</wns><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>9.</sn> <def>avoiding waste; <as>as, an <ex>economical</ex>
 meal</as>. Opposite of <ant>wasteful</ant>.</def><br/
@@ -4142,7 +4142,7 @@ nation or region, and its effect on the wealth of a country. See
 <cref>Political economy</cref>, under <er>Political</er>.</def>
 <ldquo/In politics and <xex>economics</xex>.<rdquo/ <rj><au>V.
 Knox.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>economise</ent><br/
 <hw>economise</hw> <pos>v. t.</pos> <def>same as
@@ -4957,7 +4957,7 @@ the box kite.</def><br/
 <def>A little, perennial, white, woolly plant (<spn>Leontopodium
 alpinum</spn>), growing at high elevations in the Alps. It is the
 national flower of Austria.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Edema</ent><br/
 <hw>E*de"ma</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL.]</ety>
@@ -5141,7 +5141,7 @@ teeth, as by bringing acids into contact with them.</cd>
 produce a disagreeable or unpleasant sensation; to annoy or repel; --
 often used of sounds; <as>as, the screeching of of the subway train
 wheels <ex>sets my teeth on edge</ex></as>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Edge</ent><br/
 <hw>Edge</hw> <pr>(?)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p.
@@ -5555,7 +5555,7 @@ opinion in an editorial in a publication.</def><br/
 <p><sn>2.</sn> <def>to insert personal opinions into an article or
 statement that is supposed to be an objective statement of
 facts.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Editorially</ent><br/
 <hw>Ed`i*to"ri*al*ly</hw> <pr>(?)</pr>, <pos>adv.</pos> <def>In the
@@ -7158,7 +7158,7 @@ form; in distinction from so-called <contr>intrusive</contr>, or
 <hw>ef*fu"sive*ness</hw> <pos>n.</pos> <def>a friendly open trait of a
 talkative person; enthusiasm exhibited with little restraint.</def><br/
 <syn><b>Syn. --</b> expansiveness.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Efreet</ent><br/
 <hw>Ef"reet</hw> <pr>(?)</pr>, <pos>n.</pos> <def>See
@@ -7377,7 +7377,7 @@ eggs or whipping cream. The electrical variety typically have two such
 blades, which are arranged so that the tips of the blades interlace
 while rotating.</def><br/
 <syn><b>Syn. --</b> eggwhisk.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Egg-bird</ent><br/
 <hw>Egg"-bird`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zo<oum/l.)</fld>
@@ -7486,7 +7486,7 @@ form.</def><br/
 <hw>egg"shell`</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn> <def>of a
 pale, yellowish-white color; <as>as, an <ex>eggshell</ex> ceiling and
 light green walls</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Architecture)</fld> <def>having a smooth but not
 glossy texture like that of a hen's egg; <as>as, a latex paint giving an
@@ -7572,7 +7572,7 @@ conscious and permanent subject of all psychical experiences, whether
 held to be directly known or the product of reflective thought; the
 subject consciously considered as <ldquo/I<rdquo/ by a person; --
 opposed to <contr>non-ego</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Psychoanalysis)</fld> <def>that one of the three
 parts of a person's psychic apparatus that mediates consciously between
@@ -8158,7 +8158,7 @@ eight leaves. The pages have about half the area of a
 <contr>quarto</contr>. Symbolized as <altname>8vo</altname>, and
 <altname>8<deg/</altname>.</def><br/
 <syn><b>Syn. --</b> octavo, 8vo, 8<deg/.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Eighty</ent><br/
 <hw>Eight"y</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[AS.
@@ -8538,7 +8538,7 @@ it was a missing analogue of the boron group. See
 a hypothetical element, -- later discovered and called
 <altname>gallium</altname>. See <er>Gallium</er>, and cf.
 <er>Ekabor</er>. Also see <cref>periodic table</cref>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ekasilicon</ent><br/
 <hw>Ek`a*sil"i*con</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Skr.
@@ -8548,7 +8548,7 @@ a hypothetical element, -- later discovered and called
 <altname>germanium</altname>; -- so called because it was a missing
 analogue of the silicon group. See <er>Germanium</er>, and cf.
 <er>Ekabor</er>. Also see <cref>periodic table</cref>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Eke</ent><br/
 <hw>Eke</hw> <pr>(<emac/k)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. &
@@ -9829,7 +9829,7 @@ are the conditions of an <qex>elective</qex> kingdom.</q>
 <p><sn>4.</sn> <def>Dependent on choice; that can be refused; <as>as, an
 <ex>elective</ex> college course</as>. Opposite of <ant>required</ant>
 or <ant>mandatory</ant>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><mcol><col><b>Elective affinity</b></col> <it>or</it>
 <col><b>Elective attraction</b></col></mcol> <fld>(Chem.)</fld>, <cd>a
@@ -10240,7 +10240,7 @@ mentioning it to him at table.</q> <rj><qau>G. Eliot.</qau></rj><br/
 <p><sn>4.</sn> <def>To equip for employment of electric power; to modify
 (a device) so that it uses electrical power as the main source of
 energy; <as>as, to <ex>electrify</ex> a railroad</as>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Electrify</ent><br/
 <hw>E*lec"tri*fy</hw>, <pos>v. i.</pos> <def>To become
@@ -10385,7 +10385,7 @@ with electrodes that contact the head and limbs. To be executed in such
 a manner is sometimes referred to in grim humor as to <er>ride the
 lightning</er>.</note><br/
 <syn><b>Syn. --</b> burning.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>killing by electric shock.</def><br/
 [<source>WordNet 1.5</source>]</p>
@@ -10405,7 +10405,7 @@ conductors, leading from source of electricity, and terminating in the
 medium traversed by the current.</def> <note>Electrodes may be specially
 designed or made of a special material for particular purposes, as for
 example silver <ex>electrodes</ex> used in electroplating.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Electro-dynamical</ent><br/
 <ent>Electro-dynamic</ent><br/
@@ -10725,7 +10725,7 @@ through metallic conductors is observed as an electric current. A
 particle identical to the electron in mass and most other respects, but
 having a positive instead of a negative charge, is called a
 <er>positron</er>, or <er>antielectron</er></def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Electronegative</ent><br/
 <ent>Electro-negative</ent><br/
@@ -10749,7 +10749,7 @@ charge.</def><br/
 <p><sn>4.</sn> <fld>(Chem. and Physics)</fld> <def>having a tendency to
 take up electrons and form negative ions; having a relatively positive
 electrode potential.</def> <br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Electro-negative</ent><br/
 <hw>E*lec`tro-neg"a*tive</hw>, <pos>n.</pos> <fld>(Chem. &
@@ -10902,7 +10902,7 @@ electrophoresis; <as><ex>electrophoretic</ex> mobility</as>;
 accomplished using electrophoresis; <as>as, <ex>electrophoretic</ex>
 separation; <ex>electrophoretic</ex> analysis</as>.</def><br/
 <syn><b>Syn. --</b> cataphoretic.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Electrophoridae</ent><br/
 <hw>Electrophoridae</hw> <pos>n.</pos> <def>small natural family
@@ -10933,7 +10933,7 @@ organism.</def><br/
 electric phenomena produced through physiological agencies; it is
 especially concerned with electrical impulses generated by and conducted
 between nerves.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Electroplate</ent><br/
 <hw>E*lec"tro*plate`</hw> <pr>(?)</pr>, <pos>v. t.</pos>
@@ -10957,7 +10957,7 @@ be plated as the cathode, in an electrolyte solution in which the
 plating metal is the cation. The process is conducted in a tank called
 an <ecol><b>electroplating bath</b></ecol>, which holds the electrolyte
 solution.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Electropoion fluid</ent><br/
 <ent>Electropoion</ent><br/
@@ -12689,7 +12689,7 @@ closely allied to the American moose. The American elk, or wapiti
 (<spn>Cervus Canadensis</spn>) the largest member of the deer family,
 has large, spreading antlers and is closely related to the European
 stag. See <er>Moose</er>, and <er>Wapiti</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Irish elk</b></col> <fld>(Paleon.)</fld>, <cd>a large,
 extinct, Quaternary deer (<spn>Cervus giganteus</spn>) with widely
@@ -13214,7 +13214,7 @@ orbit.</def> <mark>[R.]</mark><br/
 <hw>elongated</hw> <pos>adj.</pos> <sn>1.</sn> <def>having a length
 noticeably longer than the width.</def><br/
 <syn><b>Syn. --</b> elongate.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>rendered longer.</def><br/
 <syn><b>Syn. --</b> lengthened.</syn><br/
@@ -13978,7 +13978,7 @@ traditional social restraints; -- used especially of women; <as>as, an
 <def>permitting or conducive to the reduction of restraints on
 behavior.</def><br/
 <syn><b>Syn. --</b> freeing, liberating.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Emancipation</ent><br/
 <hw>E*man`ci*pa"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -14312,7 +14312,7 @@ laughter may <ex>embarrass</ex> an orator</as>.</def>
 <wns>[wns=1]</wns><br/
 <syn><b>Syn. --</b> abash, discompose, disconcert, discomfit,
 chagrin.</syn>
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>To hinder from liberty of movement; to impede; to
 obstruct; <as>as, business is <ex>embarrassed</ex>; public affairs are
@@ -17200,14 +17200,14 @@ Browning.</qau></rj><br/
 shrubs including the crowberry (<spn>Empetrum nigrum</spn>).</def><br/
 <syn><b>Syn. --</b> family <fam>Empetraceae</fam>, crowberry
 family.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Empetrum</ent><br/
 <hw>Empetrum</hw> <pos>prop. n.</pos> <def>A genus of heathlike shrubs
 including the <member>crowberry</member> (<spn>Empetrum
 nigrum</spn>).</def><br/
 <syn><b>Syn. --</b> genus <gen>Empetrum</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>emphasis</ent><br/
 <hw>em"pha*sis</hw> <pr>(<ecr/m"f<adot/*s<icr/s)</pr>, <pos>n.</pos>;
@@ -17296,7 +17296,7 @@ statements, actions, or sections of documents; <as>as, the document
 contained a particularly <ex>emphatic</ex> guarantee of religious
 liberty</as>.</def><br/
 <syn><b>Syn. --</b> forceful.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>Sudden and strong; -- of statements; <as>as, an
 <ex>emphatic</ex> no</as>.</def><br/
@@ -21456,7 +21456,7 @@ manipulable from the outside, permitting biopsy or surgery. It is used
 as a non-invasive or minimally invasive tool for diagnosis or treatment,
 especially in organs having an external opening such as the rectum, the
 urethra, and the bladder.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>endoscopic</ent><br/
 <hw>en`do*scop"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <fld>(Med.)</fld>
@@ -23017,7 +23017,7 @@ rack; to torture.</def> <mark>[Obs.]</mark>
 branch of engineering; <as>as, a civil <ex>engineer;</ex> an electronic
 <ex>engineer;</ex> a chemical <ex>engineer</ex></as>. See under
 <er>Engineering</er>, <pos>n.</pos></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>One who manages as engine, particularly a steam
 engine; an engine driver.</def><br/
@@ -23079,7 +23079,7 @@ practise, for the design of any complex system which performs useful
 functions, may be considered as engineering, including such abstract
 tasks as designing software (<stype>software
 engineering</stype>).</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ In a comprehensive sense, engineering includes
 <xex>architecture</xex> as a mechanical art, in distinction from
@@ -23728,7 +23728,7 @@ forestaller.</def> <rj><au>Locke.</au></rj><br/
 attention completely; very interesting.</def><br/
 <syn><b>Syn. --</b> absorbing, fascinating, gripping,
 riveting.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Engrossment</ent><br/
 <hw>En*gross"ment</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>The
@@ -25039,7 +25039,7 @@ provoke; anger; madden; infuriate.</syn><br/
 anger; <as>as, an <ex>enraged</ex> bull</as>.</def><br/
 <syn><b>Syn. --</b> angered, furious, infuriated, maddened,
 raging.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Enragement</ent><br/
 <hw>En*rage"ment</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Act of enraging
@@ -27035,7 +27035,7 @@ of interest</as>.</def> <rj><au>Blackstone.</au></rj><br/
 <hw>En*tire"-wheat"</hw>, <pos>a.</pos> <def>Designating, made of, or
 relating to, flour including a considerable part of the bran;
 whole-wheat.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Entitative</ent><br/
 <hw>En"ti*ta*tive</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[See
@@ -27082,7 +27082,7 @@ qualify; enable; fit.</syn><br/
 <hw>entitlement</hw> <pos>n.</pos> <def>a right granted by law or
 contract, especially to financial benefits from the
 government.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Entitule</ent><br/
 <hw>En*tit"ule</hw> <pr>(?)</pr>, <pos>v. t.</pos> <ety>[See
@@ -27891,7 +27891,7 @@ the initiative to create a product or establish a business for profit;
 generally, whoever undertakes on his own account an enterprise in which
 others are employed and risks are taken.</def> <rj><au>F. A.
 Walker.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>entrepreneurial</ent><br/
 <hw>entrepreneurial</hw> <pos>adj.</pos> <sn>1.</sn> <def>of or
@@ -28342,7 +28342,7 @@ completely; <as>as, the fog-<ex>enveloped</ex> city</as>.</def><br/
 on all sides.</def><br/
 <syn><b>Syn. --</b> ambient, encompassing,
 surrounding(prenominal).</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>enveloping</ent><br/
 <hw>enveloping</hw> <pos>n.</pos> <def>the act or process of enclosing
@@ -28854,7 +28854,7 @@ sequences in the DNA (or in some viruses, the RNA) of the genome. Some
 examples of enzymes are: pepsin, diastase, rennet, DNA polymerase,
 invertase, glucose oxidase, protease, and ribonuclease. There are many
 other types of enzyme.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note>The 1913 Webster defined an enzyme as: <br/
 An unorganized or unformed ferment, in distinction from an organized or
@@ -28880,7 +28880,7 @@ descent of the modern horse. It is classed in the extinct genus
 <gen>Hydracotherium</gen>. Called also <altname>dawn
 horse</altname>.</def><br/
 <syn><b>Syn. --</b> dawn horse.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Eolian</ent><br/
 <hw>E*o"li*an</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[See
@@ -29960,7 +29960,7 @@ skilled in epidemiology.</def><br/
 distribution of disease in a population, and uses such information to
 find the causes, modes of transmission, and methods for control of
 disease.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Epidemy</ent><br/
 <hw>Ep"i*dem`y</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr. <?/, fr. <?/:
@@ -31501,7 +31501,7 @@ abridgement.</def><br/
 <p><sn>2.</sn> <def>A compact or condensed representation of anything;
 something possessing conspicuously or to a high degree the qualities of
 a class.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>An <qex>epitome</qex> of English fashionable life.</q>
 <rj><qau>Carlyle.</qau></rj><br/
@@ -33380,7 +33380,7 @@ equivalent</altname>, and represented by the symbol J. This is equal to
 424 kilogram meters (Centigrade scale). A more recent determination by
 <person>Professor Rowland</person> gives the value 426.9 kilogram
 meters, for the latitude of Baltimore.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Equivalent</ent><br/
 <hw>E*quiv"a*lent</hw>, <pos>v. t.</pos> <def>To make the equivalent to;
@@ -33579,7 +33579,7 @@ ass, etc.</def><br/
 a rare earth element. It has atomic number 68 and an atomic weight of
 167.26.</def><br/
 <syn><b>Syn. --</b> erbium.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>-er</ent><br/
 <hw>-er</hw> <pr>(?)</pr><def>.</def> <sn>1.</sn> <ety>[AS.
@@ -33710,7 +33710,7 @@ grasses of tropics and subtropics.</def><br/
 buttercup family including the <stype>winter aconite</stype>,
 <spn>Eranthis hyemalis</spn>.</def><br/
 <syn><b>Syn. --</b> genus <gen>Eranthis</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Erasable</ent><br/
 <hw>E*ras"a*ble</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Capable of being
@@ -33809,7 +33809,7 @@ other rare earths. Its salts are rose-colored and give characteristic
 spectra, and the pink oxide has been added as a colorant in glass and
 porcelain enamel glazes. Its sesquioxide <chform>Er2O3</chform> is
 called <partof>erbia</partof>.</def> <au>HCP61</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ercedeken</ent><br/
 <hw>Er`ce*de"ken</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[OE., fr. pref.
@@ -34064,7 +34064,7 @@ tension.</def><br/
 which, from having been soft, has become hard and swollen by the
 accumulation of blood in the erectile tissue; -- used especially of the
 penis; <as>as, to get or have an <ex>erection</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>erecting</ent><br/
 <hw>erecting</hw> <pos>n.</pos> <def>the act of building or putting
@@ -34225,7 +34225,7 @@ foot pound is equal to 13,560,000 ergs. The absolute Joule is equivalent
 to 10<exp>7</exp> ergs, which are equivalent to 0.2389 gram-calories at
 15<deg/ C. See also <cref>mechanical equivalent of heat</cref> under
 <er>equivalent</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ergal</ent><br/
 <hw>Er"gal</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[G., fr. Gr. <?/
@@ -34256,7 +34256,7 @@ way.</def> <rj><au>Shak.</au></rj><br/
 of the D vitamins, a group of related substances that prevent
 rickets.</def><br/
 <syn><b>Syn. --</b> vitamin D, calciferol, cholecarciferol, D.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Ergograph</ent><br/
 <hw>Er"go*graph</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr. <?/ work +
@@ -34499,7 +34499,7 @@ shrubs of Western North America.</def><br/
 <fam>Aphididae</fam>, consisting of one type of the wooly
 aphids.</def><br/
 <syn><b>Syn. --</b> genus Eriosoma.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Eristalis</ent><br/
 \'d8<hw>E*ris"ta*lis</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL.]</ety>
@@ -35406,13 +35406,13 @@ of certain fungi which burst through the texture of leaves.</def><br/
 lava, water, etc., as a volcano or geyser; <as>as, when Mount Saint
 Helens <ex>erupted</ex>, some people were taken by
 surprise</as>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>To burst forth; to break out, as ashes from a
 volcano, teeth through the gums, etc.; <as>as, the third molar
 <ex>erupts</ex> late in most people, and in some persons does not occur
 at all.</as></def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><q>When the amount and power of the steam is equal to the demand, it
 <qex>erupts</qex> with violence through the lava flood and gives us a
@@ -35492,7 +35492,7 @@ rock.</def><br/
 among the <fam>Enterobacteriaceae</fam>, that may attack plants. Species
 of <gen>Erwinia</gen> may also be cultured on artificial growth
 media.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Eryngium</ent><br/
 \'d8<hw>E*ryn"gi*um</hw> <pr>(<esl/*r<icr/n"j<icr/*<ucr/m)</pr>,
@@ -35529,7 +35529,7 @@ single point, spreads gradually over its surface. It is often
 accompanied by severe constitutional symptoms. It is caused by a group A
 hemolytic streptococcus (<spn>Streptococcus pyogenes</spn>), is
 contagious, and formerly often occurred epidemically.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Erysipelatoid</ent><br/
 <hw>Er`y*si*pel"a*toid</hw>
@@ -35789,7 +35789,7 @@ irradiation of plutonium isotopes in nuclear reactors. Its chemical
 properties are those of a trivalent actinide element.</def>
 <au>HCP61</au><br/
 <syn><b>Syn. --</b> einsteinium, atomic number 99.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Escalade</ent><br/
 <hw>Es`ca*lade"</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F., Sp.
@@ -35822,7 +35822,7 @@ term, which has become the generic name for such devices. Such devices
 are in common use in large retail establishments such as department
 stores, and in public buildings having a heavy traffic of persons
 between adjacent floors.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Escallop</ent><br/
 <hw>Es*cal"lop</hw> <pr>(?)</pr>, <pos>n.</pos> <def>See
@@ -36109,7 +36109,7 @@ are periodically engaged and disengaged by the anchor.</def><br/
 food; as a dish, it is usually served in the shell with a sauce of
 melted butter and garlic.</def><br/
 <syn><b>Syn. --</b> snail.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>escarole</ent><br/
 <hw>escarole</hw> <pos>n.</pos> <ety>[Fr., from OFr.
@@ -36179,7 +36179,7 @@ and the term is applied in geology to similar ridges created by glaciers
 anywhere in the world. Eskers vary in size and extent, but can be 100
 feet high and up to 100 miles long.</def> <altsp>[Written also
 <asp>eskar</asp> and <asp>esker</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Eschara</ent><br/
 \'d8<hw>Es"cha*ra</hw> <pr>(?)</pr>, <pos>prop. n.</pos> <ety>[NL., fr.
@@ -36381,7 +36381,7 @@ palace and mausoleum of the kings of Spain, being a vast and wonderful
 structure about twenty-five miles northwest of Madrid; called also
 <altname>escurial</altname>. It was erected in 1563-1584 and contains a
 monastery.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The ground plan is said to be in the form of a gridiron,
 the structure being designed in honor of <person>St. Lawrence</person>,
@@ -36923,7 +36923,7 @@ simplified form, called <er>Ido</er> was developed in 1907, but
 popular artificial language designed for normal human linguistic
 communication.</def> -- <wordforms><wf>Es`pe*ran"tist</wf> <pr>(#)</pr>,
 <pos>n.</pos></wordforms><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source> ]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source> ]</p>
 
 <p><q>Esperanto<br/
 <br/
@@ -37817,12 +37817,12 @@ as a member of a major league; enjoyed his prestige as an
 <p><sn>5.</sn> <def>shown to be valid beyond a reasonable doubt; <as>as,
 the <ex>established</ex> facts in the case</as>.</def><br/
 <syn><b>Syn. --</b> proved.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>6.</sn> <fld>(Bot.)</fld> <def>introduced from another region and
 persisting without cultivation; -- of plants.</def><br/
 <syn><b>Syn. --</b> naturalized.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Established suit</ent><br/
 <hw>Es*tab"lished suit</hw>. <fld>(Contract bridge, Whist)</fld> <def>A
@@ -39097,7 +39097,7 @@ cosmological theories based on quantum field theory do not rule out the
 possibility that the inherent energy of the vacuum is greater than zero,
 in which case the concept of an ether pervading the vacuum may have more
 than metaphoric meaning.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Supposed matter above the air; the air
 itself.</def><br/
@@ -39119,7 +39119,7 @@ and R<prime/ are organic radicals which may be of similar or different
 structure. If R and R<prime/ are different parts of the same organic
 radical, the structure forms a <ecol><b>cyclic
 ether</b></ecol>.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><mcol><col><b>Complex ether</b></col>, <col><b>Mixed
 ether</b></col></mcol> <fld>(Chem.)</fld>, <cd>an ether in which the
@@ -39509,7 +39509,7 @@ ethnicism</xex>.<rdquo/ <rj><au>B. Jonson.</au></rj><br/
 <hw>ethnocentric</hw> <pos>adj.</pos> <def>centered on a specific ethnic
 group, usually one's own; exhibiting ethnocentrism (in both
 senses).</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>ethnocentrism</ent><br/
 <hw>ethnocentrism</hw> <pos>n.</pos> <sn>1.</sn> <def>belief in the
@@ -40036,7 +40036,7 @@ flavoring aid in pharmaceuticals. Chemically it is
 <chname>1,3,3-trimethyl-2-oxabicyclo-[2,2,2]-octane</chname>.</def>
 <au>MI11</au><br/
 <syn><b>Syn. --</b> cineole, cajeputol.</syn>
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note> In the 1913 Webster eucalytpol was defined as an oil
 <ldquo/consisting largely of cymene<rdquo/. Cymene (isopropyltoluene,
@@ -40083,7 +40083,7 @@ characteristic of all life forms except primitive microorganisms such as
 bacteria and blue-green algae. Contrasted with
 <contr>prokaryote</contr>.</def><br/
 <syn><b>Syn. --</b> eukaryote.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>eucaryotic</ent><br/
 <hw>eucaryotic</hw> <pos>adj.</pos> <def>of or pertaining to eukaryotes;
@@ -40511,7 +40511,7 @@ characteristic of all life forms except primitive microorganisms such as
 bacteria and blue-green algae. Contrasted with
 <contr>prokaryote</contr>.</def><br/
 <syn><b>Syn. --</b> eucaryote.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>eukaryotic</ent><br/
 <hw>eukaryotic</hw> <pos>adj.</pos> <def>having cells with visible
@@ -40627,14 +40627,14 @@ the vines in the wine countries of Europe.</def><br/
 <hw>Eumops</hw> <pos>n.</pos> <def>one of the genera of mastiff bats, of
 the family <fam>Molossidae</fam>.</def><br/
 <syn><b>Syn. --</b> genus <gen>Eumops</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Eumycetes</ent><br/
 <hw>Eumycetes</hw> <pos>n.</pos> <def>a class used in some
 classifications, which is coextensive with the division
 <class>Eumycota</class>.</def><br/
 <syn><b>Syn. --</b> class <class>Eumycetes</class>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Eumycota</ent><br/
 <hw>Eumycota</hw> <pos>n.</pos> <def>a division consisting of the true
@@ -41170,7 +41170,7 @@ of Europe.</def><br/
 <hw>Europeanization</hw> <pos>n.</pos> <def>the process of becoming like
 the Europeans in manners or character; assimilation into European
 culture.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Europeanize</ent><br/
 <hw>Eu`ro*pe"an*ize</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To cause to
@@ -41189,7 +41189,7 @@ accustom to European usages.</def><br/
 (Lanthanide series), discovered spectroscopically by
 <persfn>Demarcay</persfn> in 1896. Symbol, <it>Eu</it>; atomic number
 63; at. wt., 151.965 (C=12.011); valence = +2 or +3.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Eurotiales</ent><br/
 <hw>Eurotiales</hw> <pos>n.</pos> <def>an order of fungi having a closed
@@ -45705,7 +45705,7 @@ institution which sets regulations and maintains the physical facilities
 of such a place; <as>as, the New York Stock <ex>Exchange</ex>; a
 commodity <ex>exchange</ex></as>. In this sense the word was at one time
 often contracted to <altname>'change</altname></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Arbitration of exchange</b></col>. <cd>See under
 <er>Arbitration</er>.</cd> -- <col><b>Bill of exchange</b></col>.
@@ -46093,7 +46093,7 @@ level; -- used especially of atoms or molecules, or of electrons within
 atoms or molecules; <as>as, absorption of a photon <ex>excites</ex> the
 cesium atom, which subsequently radiates the excess
 energy</as>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><syn><b>Syn.</b> -- To incite; awaken; animate; rouse or arouse;
 stimulate; inflame; irritate; provoke.</syn> <usage> -- To
@@ -46838,7 +46838,7 @@ vindicate; justify.</syn><br/
 <hw>exculpated</hw> <pos>adj.</pos> <def>freed from any question of
 guilt; having suspicion of guilt eliminated.</def><br/
 <syn><b>Syn. --</b> absolved, cleared, exonerated, vindicated.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Exculpation</ent><br/
 <hw>Ex`cul*pa"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Cf. LL.
@@ -47828,7 +47828,7 @@ See <er>Exercise</er>.]</ety> <def>Practicing; professional.</def>
 exercised, used, or exerted; <as>as, the stock options are
 <ex>exercisable</ex> for only five years from the date of
 issue</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Exercise</ent><br/
 <hw>Ex"er*cise</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.
@@ -47864,7 +47864,7 @@ knightly <xex>exercise</xex>.<rdquo/ <rj><au>Spenser.</au></rj><br/
 and functions in a healthy state; hygienic activity; <as>as, to take
 <ex>exercise</ex> on horseback; to <ex>exercise</ex> on a treadmill or
 in a gym</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The wise for cure on <qex>exercise</qex> depend.</q>
 <rj><qau>Dryden.</qau></rj><br/
@@ -48179,7 +48179,7 @@ From hill or steaming lake.</q> <rj><qau>Milton.</qau></rj><br/
 
 <p><sn>3.</sn> <def>A bright phenomenon; a meteor.</def>
 <mark>[archaic]</mark> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>I shall fall<br/
 Like a bright <qex>exhalation</qex> in the evening.</q>
@@ -48327,12 +48327,12 @@ worn out(predicate).</syn><br/
 
 <p><sn>2.</sn> <def>used up; completely consumed.</def>
 <wns>[wns=2]</wns>[Narrower terms: <stype>gone, expended, spent</stype>]
-<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>emptied by being pumped out or having a vacuum
 created. Opposite of <ant>unexhausted</ant>.</def><br/
 <syn><b>Syn. --</b> exhausted, evacuated.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Exhauster</ent><br/
 <hw>Ex*haust"er</hw> <pr>(?)</pr> <pos>n.</pos> <def>One who, or that
@@ -48353,7 +48353,7 @@ Mill.</qau></rj><br/
 <hw>Ex*haust"i*ble</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Capable of
 being exhausted, drained off, or expended. Opposite of
 <ant>inexhaustible</ant>.</def> <rj><au>Johnson.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Exhausting</ent><br/
 <hw>Ex*haust"ing</hw>, <pos>a.</pos> <def>Producing exhaustion; <as>as,
@@ -49893,7 +49893,7 @@ in the spring; metals <ex>expand</ex> by heat; the heart
 <hw>expandable</hw> <pos>adj.</pos> <def>able to expand or to be
 expanded.</def><br/
 <syn><b>Syn. --</b> expandible, expansible, expansile.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>expanded</ent><br/
 <hw>expanded</hw> <pos>adj.</pos> <def>increased in extent or size or
@@ -49918,7 +49918,7 @@ expanding a tube, etc.</def><br/
 <hw>expandible</hw> <pos>adj.</pos> <def>same as
 <er>expandable</er>.</def><br/
 <syn><b>Syn. --</b> expandable, expansible.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Expanding</ent><br/
 <hw>Ex*pand"ing</hw>, <pos>a.</pos> <def>That expands, or may be
@@ -50017,7 +50017,7 @@ business transactions, generally associated with an increase in
 employment and an increase in the money supply. Opposite of
 <contr>contraction</contr>.</def><br/
 <syn><b>Syn. --</b> economic expansion.</syn>
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>5.</sn> <fld>(Math.)</fld> <def>The developed result of an
 indicated operation; <as>as, the <ex>expansion</ex> of <mathex>(a +
@@ -50095,7 +50095,7 @@ wide-extending; <as>as, the <ex>expansive</ex> force of heat; the
 
 <p><sn>2.</sn> <def>causing expansion; <as>as, the <ex>expansive</ex>
 force of heat</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>of much expanse; wide-extending; <as>as, an
 <ex>expansive</ex> view of the mountains</as>.</def><br/
@@ -52134,7 +52134,7 @@ gunpowder</as>.</def><br/
 a compound or mixture susceptible of a rapid chemical reaction, as
 <stype>gunpowder</stype>, <stype>TNT</stype>, <stype>dynamite</stype>,
 or <stype>nitro-glycerine</stype>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A sound produced by an explosive impulse of the
 breath; <fld>(Phonetics)</fld> one of consonants <xex>p</xex>,
@@ -52383,7 +52383,7 @@ shield; <as>as, the <ex>exposed</ex> northeast frontier</as>.</def><br/
 <p><sn>2.</sn> <def>visible due to absence of clothing at that point; --
 of body parts.</def><br/
 <syn><b>Syn. --</b> uncovered, bare.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Exposedness</ent><br/
 <hw>Ex*pos"ed*ness</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The state of
@@ -52847,7 +52847,7 @@ conveyed; a mode of speech; a phrase; <as>as, a common
 <p><sn>6.</sn> <fld>(Math.)</fld> <def>The representation of any
 quantity or relation by appropriate characters or symbols, usually in a
 specific order.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <fld>(Genetics)</fld> <def>the production of products by
 a gene that cause the appearance of the corresponding protein or
@@ -55797,7 +55797,7 @@ than one's own thoughts and feelings.</def><br/
 is extroverted; a person who is marked by an interest in others or
 concerned primarily with external reality. Contrasted with
 <contr>introvert</contr>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>extrovertive</ent><br/
 <ent>extroverted</ent><br/
@@ -55807,7 +55807,7 @@ interest in other people or concerned primarily with external
 reality.</def><br/
 <syn><b>Syn. --</b> extrovert, extravert, extraverted, extravertive,
 extroversive, extraversive.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Extruct</ent><br/
 <hw>Ex*truct"</hw> <pr>(?)</pr>, <pos>v. t.</pos> <ety>[L.
@@ -56517,7 +56517,7 @@ seizes the attention; <as>as, her Statue of Liberty outfit was an
 <as>as, <ex>eye-catching</ex> posters</as>; <as>as, she wore an
 <ex>eye-catching</ex> low-cut gown</as>.</def><br/
 <syn><b>Syn. --</b> attention-getting.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>eyecup</ent><br/
 <hw>eye"cup`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A small oval
@@ -56583,7 +56583,7 @@ of glass worn in front of the eye to assist vision; -- usually used in
 the plural, referring to a pair of lenses fixed together in a frame, and
 worn resting on the bridge of the nose, to improve the vision. A single
 eyeglass in a frame is called a <altname>monocle</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Eyepiece of a telescope, microscope, etc.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -56599,7 +56599,7 @@ eyeglass in a frame is called a <altname>monocle</altname>.</def><br/
 together in a frame, used for correcting defective vision. Also called a
 <altname>pair of eyeglasses</altname>. See also eyeglass{1}.</def><br/
 <syn><b>Syn. --</b> spectacles, specs, glasses.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Eyehole</ent><br/
 <hw>Eye"hole`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A circular opening

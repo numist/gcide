@@ -1045,7 +1045,7 @@ airplane with four superposed main supporting surfaces. Contrasted with
 <contr>triplane</contr> <contr>biplane</contr> and
 <contr>monoplane</contr>. They are now used only for hobbyist or
 historical activities.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Quadruple</ent><br/
 <hw>Quad"ru*ple</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -1199,7 +1199,7 @@ quagga</spn> syn. <spn>Hippotigris quagga</spn>). The upper parts are
 reddish brown, becoming paler behind and behind and beneath, with dark
 stripes on the face, neck, and fore part of the body. The species became
 extinct in the late 1800's, largely due to excessive hunting.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Quaggy</ent><br/
 <hw>Quag"gy</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[See <er>Quag</er>,
@@ -5169,7 +5169,7 @@ tobacco</as>.</def><br/
 <hw>Quid</hw> <pr>(kw<icr/d)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
 <plw>quid</plw>.</plu> <ety>[Etym. uncertain.]</ety> <def>An English
 coin, a sovereign.</def> <mark>[Slang, Eng.]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><q>They invited him to come to-morrow, . . . and bring half a
 <qex>quid</qex> with him.</q> <rj><qau>Charles Reade.</qau></rj><br/

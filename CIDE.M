@@ -344,7 +344,7 @@ Indies</as>.</def> <note><spn>Macaca mulatta</spn> is the <stype>Rhesus
 monkey</stype>, much used in biomedical research, and namesake of the Rh
 factor used in blood typing (due to discovery of that factor in the
 <it>Rh</it>esus monkey).</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Macaranga gum</ent><br/
 <hw>Mac`a*ran"ga gum`</hw> <pr>(?)</pr>. <def>A gum of a crimson color,
@@ -481,7 +481,7 @@ macaw, as for example the <stype>Hyacinthine macaw</stype>, which has
 been variously classified as <spn>Anodorhyncus hyacynthinus</spn>,
 <spn>Anodorhyncus maximiliani</spn>, and <spn>Macrocercus
 hyacynthinus</spn>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><-- e.g. Scarlet macaw --> <-- Insert: Illustration of Blue and
 Yellow Macaw --><br/
@@ -780,7 +780,7 @@ principles for conduct of government, as enunciated in his tract
 <booki>The Prince</booki>; politically cunning; characterized by
 duplicity, political expediency, unscrupulous cunning, or bad faith;
 crafty.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Machiavellian</ent><br/
 <ent>Machiavelian</ent><br/
@@ -1032,7 +1032,7 @@ set of instructions{3} in a binary form that can be executed directly by
 the CPU of a computer without translation by a computer
 program.</def><br/
 <syn><b>Syn. --</b> machine code, binary code.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>machine-like</ent><br/
 <ent>machinelike</ent><br/
@@ -1182,7 +1182,7 @@ ratio of the speed of a moving body to the speed of sound.</def><br/
 <hw>Ma"cho</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Sp.]</ety>
 <fld>(Zool.)</fld> <def>The striped mullet of California (<spn>Mugil
 cephalus</spn>, syn. <spn>Mugil Mexicanus</spn>).</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>macho</ent><br/
 <hw>ma"cho</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[Sp.]</ety> <def>Manly,
@@ -2434,7 +2434,7 @@ inhabitant of Madagascar, or Madecassee. See <er>Malagasy</er></def><br/
 <hw>Mad`e*cas"see</hw>, <pos>prop. a.</pos> <def>Of or pertaining to
 Madagascar or its inhabitants; now replaced by
 <altname>Madagascan</altname>.</def> <mark>[archaic]</mark> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Madefication</ent><br/
 <ent>Madefaction</ent><br/
@@ -2519,7 +2519,7 @@ perch</altname>.</def><br/
 for a specific purpose; -- of articles of manufacture. Contrasted with
 <er>mass-produced</er>, <er>standard</er>.</def><br/
 <syn><b>Syn. --</b> custom-made.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>made or tailored to fit a specific person; -- of
 clothing. Contrasted with <er>off-the-rack</er>,
@@ -2922,7 +2922,7 @@ whirlpool.</def><br/
 <p><sn>2.</sn> <specif>Also</specif> <mark>(Fig.)</mark> <def>An
 uncontrollable agitated or confusedly disordered state or situation;
 <as>as, a <ex>maelstrom</ex> of vice</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Maenad</ent><br/
 \'d8<hw>Mae"nad</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -2953,7 +2953,7 @@ manner.</def><br/
 m<aum/*<asl/s"tr<osl/)</pr>, <pos>n.</pos> <ety>[It., fr. L.
 <ets>magister</ets>. See <er>Master</er>.]</ety> <def>A master in any
 art, especially in music; a composer or orchestra conductor.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mafa</ent><br/
 <hw>Mafa</hw> <pr>(?)</pr> <pos>prop. n.</pos>. <fld>(Linguistics)</fld>
@@ -3710,7 +3710,7 @@ See <er>Master</er>.]</ety> <sn>1.</sn> <def>A person of rank; a noble
 or grandee; a person of influence or distinction in any sphere; -- used
 mostly of prominent business executives; <as>as, an industrial
 <ex>magnate</ex></as>.</def> <rj><au>Macaulay.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>One of the nobility, or certain high officers of
 state belonging to the noble estate in the national representation of
@@ -3861,7 +3861,7 @@ attachment.</def><br/
 <p><sn>5.</sn> <def>Having, susceptible to, or induced by, animal
 magnetism, so called; hypnotic; <as>as, a <ex>magnetic</ex> sleep</as>.
 See <er>Magnetism</er>.</def> <mark>[Archaic]</mark> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><mcol><col><b>Magnetic amplitude</b></col>,
 <col><b>attraction</b></col>, <col><b>dip</b></col>,
@@ -4027,7 +4027,7 @@ ferromagnetic substances; a magnetic force manifests itself as an
 attraction for iron. It is associated with electric currents and moving
 charged paticles as well as permanent magnets.</def><br/
 <syn><b>Syn. --</b> magnetism, magnetic attraction.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>magnetic head</ent><br/
 <hw>magnetic head</hw> <pos>n.</pos> <fld>(Electronics)</fld> <def>An
@@ -4149,7 +4149,7 @@ phenomenon resulting from quantization in the magnetic field of
 electrons or atoms or molecules or nuclei exposed to an external
 magnetic field, by which a narrow frequency band of radio waves may be
 absorbed and re-emitted by the object.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>magnetic resonance imaging</ent><br/
 <hw>mag*net"ic res"on*ance im"ag*ing</hw> <pos>n.</pos>
@@ -4206,7 +4206,7 @@ is seen in a magnet. At one time it was believed to be separate from the
 electrical force, but it is now known to be intimately associated with
 electricity, as part of the phenomenon of
 <er>electromagnetism</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The science which treats of magnetic
 phenomena.</def><br/
@@ -4647,7 +4647,7 @@ observable only in the telescope are classified down to below the
 twelfth magnitude. The difference in actual brightness between
 magnitudes is now specified as a factor of 2.512, i.e. the difference in
 brightness is 100 for stars differing by five magnitudes.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Magnolia</ent><br/
 <hw>Mag*no"li*a</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL. Named after
@@ -4966,7 +4966,7 @@ his advocacy of non-violence in resisting oppression, and played an
 important role in convincing Great Britain to grant independence to
 India and Pakistan.</note> -- <wordforms><wf>Ma*hat"ma*ism</wf>
 <pr>(#)</pr>, <pos>n.</pos></wordforms><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Mahatma Ghandi</ent><br/
 <hw>Ma*hat"ma Ghandi</hw> <pr>(?)</pr>, <pos>prop. n.</pos> <def>See the
@@ -5032,7 +5032,7 @@ slender food and game fish (<spn>Coryphaena equisetis</spn> or
 as food fish, especially in Hawaii. See also
 <er>dolphin{2}</er>.</def><br/
 <syn><b>Syn. --</b> dolphin, dolphinfish.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>lean-fleshed fish of warm waters, esp.
 Hawaii.</def><br/
@@ -5754,7 +5754,7 @@ usage.</note><br/
 into the mail. Opposed to <ant>non-mailable</ant>. Dangerous items such
 as explosives, weapons, or corrosive chemicals are often classified by
 the postal authorities as non-mailable.</def> <mark>[U.S.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>mail bag</ent><br/
 <ent>mailbag</ent><br/
@@ -5788,7 +5788,7 @@ is used both for boxes receiving mail delivered by the public postal
 authority, or by a private services, such as for mail to employees in
 large corporations.</def><br/
 <syn><b>Syn. --</b> letter box.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Computers)</fld> <def>A location within a computer
 storage device where electronic mail is held until it is retrieved by
@@ -5801,21 +5801,21 @@ requires special software as well as a data storage device.</def><br/
 persons receiving mail for the purpose of transmitting mail to them; --
 a technique used in the military services to deliver mail to enlisted
 personnel.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>mail car</ent><br/
 <hw>mail car</hw> <pos>n.</pos> <def>A railway car of special design
 used for the transportation and sorting of mail en route to its
 destination, and having employees of the post office inside to perform
 those functions.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>mail carrier</ent><br/
 <hw>mail carrier</hw> <pos>n.</pos> <def>A person who delivers the mail;
 -- also called a <altname>letter carrier</altname>. A male mail carrier
 is also called a <altname>mailman</altname>.</def><br/
 <syn><b>Syn. --</b> postman, letter carrier, carrier, mailman.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Mailclad</ent><br/
 <hw>Mail"clad`</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Protected by a coat
@@ -5864,7 +5864,7 @@ organization; <as>as, the ads with coupons will go out in our next
 <p><ent>mailing address</ent><br/
 <hw>mailing address</hw> <pos>n.</pos> <def>The postal address where a
 maile can be addressed to a person or organization.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>mailing list</ent><br/
 <hw>mailing list</hw> <pos>n.</pos> <def>A list of names and addresses
@@ -5875,7 +5875,7 @@ organizations to other organizations, and are frequently used for
 <ecol><b>targeted mailing</b></ecol>, i. e., mailing to groups of people
 who are more likely htan the general population to respond as desired to
 the message in the mail.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>maillot</ent><br/
 <hw>maillot</hw> <pos>n.</pos> <def>A woman's one-piece bathing
@@ -5901,7 +5901,7 @@ through the mail to the purchaser. Information about to be purchased may
 be found in catalogs, advertisements, on the web, etc., and purchase
 orders transmitted to the vendor by mail, telephone, or internet
 connection.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>mail pouch</ent><br/
 <hw>mail pouch</hw> <pos>n.</pos> <def>Same as
@@ -5917,7 +5917,7 @@ connection.</def><br/
 <hw>mail slot</hw> <pos>n.</pos> <def>A usually horizontal slot in a
 door through which mail can be delivered. It often has a hinged cover to
 keep the opening cloised when not in use.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>mailsorter</ent><br/
 <hw>mailsorter</hw> <pos>n.</pos> <def>A machine that sorts mail,
@@ -6095,7 +6095,7 @@ W. Scott.</au><br/
 <p><sn>4.</sn> <def>Principal; chief; first in size, rank, importance,
 etc.; <as>as, the <ex>main</ex> reason to go; the <ex>main</ex>
 proponent</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Our <qex>main</qex> interest is to be happy as we can.</q>
 <rj><qau>Tillotson.</qau></rj><br/
@@ -6172,7 +6172,7 @@ New England States.</def><br/
 manufacture and sale of intoxicating beverages, esp. one resembling that
 enacted in the State of Maine. At present, the state of Maine sells such
 beverages in its own stores.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>maine lobster</ent><br/
 <hw>maine lobster</hw> <pos>n.</pos> <sn>1.</sn> <def>Any of several
@@ -6219,7 +6219,7 @@ which will in turn be faster and more capable than a <contr>personal
 computer</contr>. The typical personal computer in 1999 is faster than a
 <ex>mainframe</ex> was in 1970.</def><br/
 <syn><b>Syn. --</b> mainframe computer.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The board holding the CPU and the memory forming the
 central part of a computer to which the peripherals are
@@ -6926,7 +6926,7 @@ enlargement.</def> <mark>[Obs.]</mark> <rj><au>Bacon.</au></rj><br/
 axis of a geometrical figure.</def> <specif>Especially</specif>:
 <def>the longest axis of an ellipse or ellipsoid, which passes through
 the two foci. See <er>Focus</er>, <pos>n.</pos>, 2.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Majorcan</ent><br/
 <hw>Ma*jor"can</hw> <pr>(?)</pr>, <pos>prop. a.</pos> <def>Of or
@@ -7007,7 +7007,7 @@ on the whole group; <as>as, our club makes decisions by <ex>majority
 rule</ex>.</as>. Contrasted with <contr>unanimous consent</contr>, or
 decision by a <contr>decree</contr> of a single person or small
 committee forming part of an organization.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>major league</ent><br/
 <hw>major league</hw> <pos>n.</pos> <fld>(Sports)</fld> <def>The most
@@ -7015,7 +7015,7 @@ important league{2} in any sport (especially baseball); contrasted with
 <contr>minor league</contr>. Its teams are more competent, its members
 are paid more, and its games attract more interest and publicity, than
 those of a minor league.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>major league</ent><br/
 <ent>major-league</ent><br/
@@ -7068,7 +7068,7 @@ leagues.</def><br/
 playing cards which has higher scoring value; specifically, either
 spades or hearts. Contrasted with a <contr>minor suit</contr>, being
 either diamonds or clubs.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>major term</ent><br/
 <hw>major term</hw> <pos>n.</pos> <fld>(Logic)</fld>, <def>That term of
@@ -7494,7 +7494,7 @@ great profits; greedy of gain.</cd> <mark>[Low, U. S.]</mark></cs>
 <sd>(b)</sd> <cd>seeking higher social status or a higher employment
 position.</cd> <sd>(c)</sd> <cd>seeking a sexual partner; looking for
 sexual adventure.</cd> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Make and break</ent><br/
 <hw>Make and break</hw>. <fld>(Elec.)</fld> <def>Any apparatus for
@@ -7611,7 +7611,7 @@ adjustments.</def><br/
 <def>That with which one makes shift; a temporary expedient, with
 implication of inferiority to the more usual object or means.</def>
 <rj><au>James Mill.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>I am not a model clergyman, only a decent
 <qex>makeshift</qex>.</q> <rj><qau>G. Eliot.</qau></rj><br/
@@ -7685,7 +7685,7 @@ as assignments given by teachers to students to keep them busy while the
 teacher performs other tasks, or chores performed to while away time;
 also called <altname>busywork</altname>.</def><br/
 <syn><b>Syn. --</b> busywork.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Maki</ent><br/
 \'d8<hw>Ma"ki</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F., from native
@@ -8215,7 +8215,7 @@ symptoms, characterized by their tendency to recur at definite and
 usually uniform intervals. The protozoal infection is usually
 transmitted from another infected individual by the bite of an
 <gen>Anopheles</gen> mosquito.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Malarious</ent><br/
 <ent>Malarian</ent><br/
@@ -8388,7 +8388,7 @@ Burma.</def><br/
 including the former nation of <part>Malaya</part> on the Malay
 Peninsula, and part of Borneo; sometimes still referred to as
 <altname>Malaya</altname>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Malaysian</ent><br/
 <hw>Malaysian</hw> <pos>adj.</pos> <def>Of or pertaining to or
@@ -8612,14 +8612,14 @@ discriminatory or abusive speech or behavior by males toward females
 stemming from a belief that males are superior to females and females
 therefore worthy of less respect and inferior treatment. A form of
 <isa>sexism</isa>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>male chauvinist</ent><br/
 <hw>male chauvinist</hw> <pos>n.</pos> <def>A man with a belief in the
 inferiority of women; one who believes in or practises male
 chavinism.</def><br/
 <syn><b>Syn. --</b> sexist.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><-- p. 887 --></p>
 
@@ -8696,7 +8696,7 @@ public prosecution and punishment; a criminal.</def><br/
 a criminal. Opposite of <ant>benefactor</ant>.</def> <rj><au>H.
 Brooke.</au> <au>Fuller.</au></rj><br/
 <ldquo/Malefactors of great wealth.<rdquo/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><syn><b>Syn.</b> -- Evil doer; criminal; culprit; felon;
 convict.</syn><br/
@@ -8928,7 +8928,7 @@ malfeasance.</def><br/
 irregular or anomalous formation; abnormal or wrong conformation or
 structure; -- often used of body parts such as limbs which do not
 develop properly during fetal maturation.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Malgracious</ent><br/
 <hw>Mal*gra"cious</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[F.
@@ -8984,7 +8984,7 @@ the temperature and concentration; the natural form is of L-
 conformation. A synthetic variety is a derivative of succinic acid, but
 as with most simple synthetic compounds, is a racemic mixture of isomers
 and thus has no rotatory action on polarized light.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>malice</ent><br/
 <hw>mal"ice</hw> <pr>(m<acr/l"<icr/s)</pr>, <pos>n.</pos> <ety>[F.
@@ -9217,7 +9217,7 @@ exhaustion and often fatal. The disease in animals is called
 <altname>charbon</altname>; in man it is called <altname>cutaneous
 anthrax</altname>, and formerly was sometimes called simply
 <altname>anthrax</altname>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Malignant</ent><br/
 <hw>Ma*lig"nant</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>A man
@@ -10035,7 +10035,7 @@ will be the inability to dispose of the waste products of industry,
 leading to a steady degradation of the environment in the absence of
 population limitation. However, even those that believe this differ
 widely in their estimates of when this limit will be reached.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Malthusian</ent><br/
 <hw>Mal*thu"sian</hw>, <pos>n.</pos> <def>A follower of
@@ -10100,7 +10100,7 @@ and pancreatic juice; called also <altname>maltobiose</altname> and
 <chname>4-O-<alpha/-D-glucopyranosyl-D-glucose</chname>. It rotates the
 plane of polarized light further to the right than does dextrose and
 possesses a lower cupric oxide reducing power.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>maltreat</ent><br/
 <hw>mal*treat"</hw> <pr>(m<acr/l*tr<emac/t")</pr>, <pos>v. t.</pos>
@@ -10176,7 +10176,7 @@ this family. It was formerly classified as an order, and included the
 baobab and the silk-cotton trees. The baobab and silk-cotton trees are
 now placed in the family <fam>Bombacaceae</fam>, which is included with
 the <fam>Malvaceae</fam> in the order <ord>Malvales</ord>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Malvales</ent><br/
 <hw>Malvales</hw> <pos>n.</pos> <def>A natural order of plants including
@@ -10754,7 +10754,7 @@ half of the 20th century it became used in a broader sense as simply a
 familiar and informal form of address, but is not used in business or
 formal situations; <as>as, hey, <ex>man</ex>! You want to go to a movie
 tonight?</as>.</def> <mark>[Informal]</mark> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>8.</sn> <def>A married man; a husband; -- correlative to
 <inv>wife</inv>.</def><br/
@@ -10850,7 +10850,7 @@ contributions to social or intellectual endeavors; <as>as, Einstein was
 one of the <ex>great men</ex> of the twentieth century</as>.</cd> --
 <col><b>To be one's own man</b></col>, <cd>to have command of one's
 self; not to be subject to another.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Man</ent><br/
 <hw>Man</hw> <pr>(m<acr/n)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. &
@@ -11724,7 +11724,7 @@ sphinx</spn>, formerly <spn>Cynocephalus mormon</spn> syn. <spn>Papio
 mormon</spn>). The adult male has, on the sides of the nose, large,
 naked, grooved swellings, conspicuously striped with blue and red. It is
 an <isa>endangered species</isa>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Manduca</ent><br/
 <hw>Manduca</hw> <pos>prop. n.</pos> <def>A genus of moths whose larvae
@@ -11997,7 +11997,7 @@ difficulty (melting point 1244<deg/ C), but easily oxidized. Its ores
 occur abundantly in nature as the minerals pyrolusite, manganite, etc.
 Symbol <it>Mn.</it> Atomic number 25; Atomic weight 54.938
 [C=12.011].</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ An alloy of manganese with iron (called
 <xex>ferromanganese</xex>) is used to increase the density and hardness
@@ -12350,7 +12350,7 @@ habit.</note><br/
 (<fam>Rhizophoraceae</fam>) of trees and shrubs that usually form dense
 jungles along tropical seacoasts. It includes the mangrove
 <member><spn>Rhizophora Mangle</spn></member>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>mangrove snapper</ent><br/
 <hw>mangrove snapper</hw> <pos>n.</pos> <def>A fish (<spn>Lutjanus
@@ -12590,7 +12590,7 @@ manic-depressive illness.</def><br/
 usually stuffed with mild cheese and baked in tomato sauce; -- a type of
 Italian <isa>pasta</isa>; also a dish of such noodles thus
 prepared.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Manicure</ent><br/
 <hw>Man"i*cure</hw>, <pos>v. t. & i.</pos> <vmorph>[<pos>imp. & p.
@@ -12752,7 +12752,7 @@ understanding.</def><br/
 evidence of something hidden; exhibition; display; revelation; <as>as,
 the <ex>manifestation</ex> of God's power in creation</as>; the delayed
 <ex>manifestation</ex> of a disease.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The secret manner in which acts of mercy ought to be performed,
 requires this public <qex>manifestation</qex> of them at the great
@@ -13151,7 +13151,7 @@ form larger aggregates.</def><br/
 <hw>Ma*nip"u*la`tor</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One who
 manipulates, sometimes in an underhanded or fraudulent manner; <as>as, a
 stock market <ex>manipulator</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><-- p. 892 --></p>
 
@@ -13404,7 +13404,7 @@ vehicles; <as>as, a <ex>manned</ex> earth satellite was considered a
 necessary research step; to minimize casualties, the military used
 cruise missiles rather than <ex>manned</ex> aircraft for the
 bombardment</as>. Opposite of <ant>unmanned</ant>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>mannequin</ent><br/
 <hw>mannequin</hw> <pos>n.</pos> <sn>1.</sn> <def>a woman who wears
@@ -13483,7 +13483,7 @@ xxi.5.</qau></rj><br/
 <p><sn>4.</sn> <def>Sort; kind; style; -- in this application sometimes
 having the sense of a plural, sorts or kinds; <as>as, all
 <ex>manners</ex> of people came to the rally</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>And they being afraid wondered, saying to one another, What
 <qex>manner</qex> of man is this! for he commandeth even the winds and
@@ -13691,7 +13691,7 @@ anti-caking properties, or as a sweetener, and, illegally, to "cut"
 (dilute) illegal drugs such as cocaine or heroin.</def> <syn><b>Syn.
 --</b> D-mannitol; manna sugar; cordycepic acid; Diosmol; Mannicol;
 Mannidex; Osmiktrol; Osmosal.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mannitose</ent><br/
 <hw>Man"ni*tose`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Chem.)</fld>
@@ -13715,7 +13715,7 @@ grinding corn on a metate.</def> <mark>[Mexico & Local U. S.]</mark><br/
 rather than contemplate and gets things accomplished quickly an
 efficiently.</def><br/
 <syn><b>Syn. --</b> man of deeds.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>man of affairs</ent><br/
 <hw>man of affairs</hw> <pos>n.</pos> <def>A person engaged in
@@ -14082,7 +14082,7 @@ across and up to a ton in weight) make it dangerous if harpooned. Called
 also <altname>manta</altname>, <altname>sea devil</altname> and
 <altname>devilfish</altname>. See also <er>Cephaloptera</er> and <er>Sea
 devil</er>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Mantchoo</ent><br/
 <hw>Mant*choo"</hw> <pr>(?)</pr>, <pos>a. & n.</pos> <def>Same as
@@ -14501,7 +14501,7 @@ labor</as>.</def><br/
 contrasted with <contr>automatic</contr> or
 <contr>mechanical</contr>.</def> <ldquo/<xex>Manual</xex> and ocular
 examination.<rdquo/ <rj><au>Tatham.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Manual exercise</b></col> <fld>(Mil.)</fld> <cd>the
 exercise by which soldiers are taught the use of their muskets and other
@@ -14565,7 +14565,7 @@ hands, rather than with the mind.</def><br/
 <p><ent>manually</ent><br/
 <hw>man"u*al*ly</hw>, <pos>adv.</pos> <def>By hand. In some contexts,
 contrasted with <contr>automatically</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Manuary</ent><br/
 <hw>Man"u*a*ry</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -14867,7 +14867,7 @@ lit., something written with the hand. See <er>Manuscript</er>,
 composition written by the author, formerly with the hand, now usually
 by typewriter or word processor. It is contrasted with a printed
 copy.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Writing, as opposed to print; <as>as, the book
 exists only in <ex>manuscript</ex></as>.</def>
@@ -16336,7 +16336,7 @@ as an inexpensive substitute for butter, made primarily from refined
 vegetable oils, sometimes including animal fats, and churned with skim
 milk to form a semisolid emulsion; also called
 <altname>oleomargarine</altname>; artificial butter.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><q>The word <qex>margarine</qex> shall mean all substances, whether
 compounds or otherwise, prepared in imitation of butter, and whether
@@ -16994,7 +16994,7 @@ m<acr/r"<icr/*t<icr/m; 277)</pr>, <pos>a.</pos> <ety>[L.
 by site, interest, or power; having shipping and commerce or a navy;
 <as>as, <ex>maritime</ex> states</as>.</def> <ldquo/A
 <xex>maritime</xex> town.<rdquo/ <rj><au>Addison.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Of or pertaining to the ocean; marine; pertaining to
 navigation and naval affairs, or to shipping and commerce by sea.</def>
@@ -17047,7 +17047,7 @@ retained by subsequent German states up to the time of the Federal
 Republic of Germany. In 1995, the value was approximately 65 cents
 American. In 1999 it began to be superseded by the Euro as a unit of
 currency in Germany and throughout much of the European union.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mark</ent><br/
 <hw>Mark</hw>, <pos>n.</pos> <ety>[OE. <ets>marke</ets>,
@@ -17297,7 +17297,7 @@ demand, as shown by price offered or obtainable; <as>as, to find a
 cloths in that region; India is a <ex>market</ex> for English goods;
 there are none for sale on the <ex>market</ex>; the best price on the
 <ex>market</ex>.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>There is a third thing to be considered: how a <qex>market</qex>
 can be created for produce, or how production can be limited to the
@@ -17505,7 +17505,7 @@ process</asp>.]</altsp><br/
 <ets>markman</ets>; <ets>mark</ets> + <ets>man</ets>.]</ety> <sn>1.</sn>
 <def>One skillful to hit a mark with a missile; one who shoots well.
 especially with a pistol or rifle.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Law)</fld> <def>One who makes his mark, instead of
 writing his name, in signing documents.</def>
@@ -17764,7 +17764,7 @@ European species. The common American species (<spn>Marmota monax</spn>)
 is the <stype>woodchuck</stype> (also called <stype>groundhog</stype>),
 but the name <ex>marmot</ex> is usually used only for the western
 variety.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Any one of several species of ground squirrels or
 gophers of the genus <gen>Spermophilus</gen>; also, the prairie
@@ -18751,7 +18751,7 @@ foina</spn>); the <stype>pine marten</stype> (<spn>Martes martes</spn>);
 and the <stype>American marten</stype>, or <stype>sable</stype>
 (<spn>Martes Americana</spn>), which some Zoologists consider only a
 variety of the Russian sable.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The fur of the marten, used for hats, muffs,
 etc.</def><br/
@@ -18957,7 +18957,7 @@ likelihood of winning, but in a short run it increases the probability
 of winning a small sum, balancing it against an increased probability of
 losing a large sum.</def> <mark>[Cant]</mark>
 <rj><au>Thackeray.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Martinmas</ent><br/
 <hw>Mar"tin*mas</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[St. <ets>Martin +
@@ -19200,7 +19200,7 @@ eyes.</q> <rj><qau>Ps. cxiii. 23.</qau></rj><br/
 <p><sn>2.</sn> <def>Partaking of the character of miracle, or
 supernatural power; incredible; so improbable as to defy
 belief.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The <qex>marvelous</qex> fable includes whatever is supernatural,
 and especially the machines of the gods.</q>
@@ -19356,7 +19356,7 @@ household to which he or she belongs.</def><br/
 <p><sn>2.</sn> <specif>Hence:</specif> <def>Anything that brings good
 luck; especially, an animal kept by a group, as a sports team, to serve
 as a symbol and to bring luck.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Masculate</ent><br/
 <hw>Mas"cu*late</hw> <pr>(?)</pr>, <pos>v. t.</pos> <ety>[L.
@@ -20039,7 +20039,7 @@ cruelty, or contrary to the usages of civilized people; <as>as, the
 <ex>massacre</ex> on St. Bartholomew's Day; the St. Valentine's Day
 <ex>massacre</ex>; the Amritsar <ex>massacre</ex>; the Wounded Knee
 <ex>massacre</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Murder.</def> <mark>[Obs.]</mark>
 <rj><au>Shak.</au></rj><br/
@@ -20172,7 +20172,7 @@ amorphous powder, the fused and crystalline form of which is called
 also called <altname>lead oxide yellow</altname>, as opposed to
 <contr>red lead</contr>, which is lead tetroxide
 <chform>Pb3O4</chform>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ <xex>Massicot</xex> is sometimes used by painters, and
 also as a drier in the composition of ointments and plasters.</note><br/
@@ -20949,7 +20949,7 @@ capability. Some members are pathogenic in man.</def><br/
 <def>Formerly considered identical to the Infusoria, now distinguished
 from that group, which has been reordered. See
 <er>Mastigophora</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mastigure</ent><br/
 <hw>Mas"ti*gure</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -21128,14 +21128,14 @@ thick flat fabric of sedge, rushes, flags, husks, straw, hemp, or
 similar material, placed on the floor and used for wiping and cleaning
 shoes at the door, for covering the floor of a hall or room to protect
 its surface, and for other purposes.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Any similar flat object made of fabric or other
 material, such as rubber or plastic, placed flat on a surface for
 various uses, as for covering plant houses, putting beneath dishes or
 lamps on a table, securing rigging from friction, and the
 like.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>Anything growing thickly, or closely interwoven, so
 as to resemble a mat in form or texture; <as>as, a <ex>mat</ex> of
@@ -21174,7 +21174,7 @@ into, or like, a mat; to entangle.</def><br/
 interwoven or felted together like a mat, as hair when wetted with a
 sticky substance; <as>as, a long-haired cat whose fur is
 <ex>matted</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Matabeles</ent><br/
 <ent>Matabele</ent><br/
@@ -21203,7 +21203,7 @@ South African Kaffir tribe.</def><br/
 <ets>matar</ets> to kill, L. <ets>mactare</ets> to sacrifice,
 kill.]</ety> <sn>1.</sn> <def>The killer; the man appointed to kill the
 bull in bullfights; a bullfighter; a toreador.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Card Playing)</fld> <def>In the game of quadrille
 or omber, the three principal trumps, the ace of spades being the first,
@@ -21864,7 +21864,7 @@ who denies the existence of spiritual substances or agents, and
 maintains that spiritual phenomena, so called, are the result of some
 peculiar organization of matter. A believer in <cref>philosophical
 materialism</cref>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>One who holds to the existence of matter, as
 distinguished from the idealist, who denies it.</def>
@@ -21990,7 +21990,7 @@ all substances used as curative agents in medicine.</def><br/
 sources, nature and properties of all the substances that are employed
 for the cure of diseases, primarily with natural preparations, rather
 than pure or synthetic medicines; pharmacognosy.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Materiarian</ent><br/
 <hw>Ma*te`ri*a"ri*an</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -22270,7 +22270,7 @@ owner of the largest interest.</def><br/
 <hw>ma`tri*ar"chal</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Of or
 pertaining to a matriarch; governed by a matriarch or matriarchs;
 <as>as, a <ex>matriarchal</ex> society</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Matriarchate</ent><br/
 <hw>Ma"tri*ar"chate</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The office or
@@ -23796,7 +23796,7 @@ abbreviated <abbr>Mx</abbr>; it is equal to the magnetic flux passing
 through one square centimeter which is normal to a magnetic field of one
 gauss.</def><br/
 <syn><b>Syn. --</b> Mx.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>May</ent><br/
 <hw>May</hw> <pr>(m<amac/)</pr>, <pos>v.</pos> <vmorph>[<pos>imp.</pos>
@@ -23963,10 +23963,10 @@ architecture comprised elaborately carved temples and palaces, and they
 possessed a superior calendar, and a developed system of hieroglyphic
 writing, with records said to go back to about 700 <sc>a.
 d</sc>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>the language of the Mayas.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Mayaca</ent><br/
 <hw>Mayaca</hw> <pos>prop. n.</pos> <def>A small genus of delicate mossy
@@ -24373,7 +24373,7 @@ Joseph <etsep>McCarthy</etsep></person>, who repeatedly asserted without
 evidence that numerous communists were present in the United States
 government.]</ety> <def>Unscrupulously accusing people of disloyalty (as
 by saying they were Communists).</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>McKinley</ent><br/
 <hw>McKinley</hw> <pos>prop. n.</pos> <def>Mount McKinley, the highest
@@ -24391,7 +24391,7 @@ abusively and illegally without a prescription.</def>
 <mark>[acronym]</mark><br/
 <syn><b>Syn. --</b> methylenedioxymethamphetamine, Adam,
 ecstasy.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Me</ent><br/
 <hw>Me</hw> <pr>(m<esl/)</pr>, <pos>pron.</pos> <def>One. See
@@ -25310,7 +25310,7 @@ appearance on the third day of an eruption of distinct red circular
 spots, which coalesce in a crescentic form, are slightly raised above
 the surface, and after the fourth day of the eruption gradually decline;
 rubeola. It is a common childhood disease.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q><qex>Measles</qex> commences with the ordinary symptoms of
 fever.</q> <rj><qau>Am. Cyc.</qau></rj><br/
@@ -25473,7 +25473,7 @@ a given number a number of times without a remainder; as in the phrases,
 the <xex>common measure</xex>, the <xex>greatest common measure</xex>,
 etc., of two or more numbers; a denominator. See <cref>common
 denominator</cref> under <er>denominator</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>11.</sn> <def>A step or definite part of a progressive course or
 policy; a means to an end; an act designed for the accomplishment of an
@@ -25639,7 +25639,7 @@ which they first pull the rear legs forward toward their front legs,
 forming a loop which resembles the process of measuring with a tape
 measure. The motion is completed by subsequently moving the front legs
 forward to an advanced position. See <er>Geometrid</er>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Meat</ent><br/
 <hw>Meat</hw> <pr>(m<emac/t)</pr>, <pos>n.</pos> <ety>[OE.
@@ -25810,7 +25810,7 @@ uniting materials, as wood, metal, etc., into any kind of structure,
 machine, or other object, requiring the use of tools, or instruments.
 Also, a technician who maintains or repairs machinery; <as>as, an auto
 <ex>mechanic</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>An art quite lost with our <qex>mechanics</qex>.</q> <rj><qau>Sir
 T. Browne.</qau></rj><br/
@@ -25864,7 +25864,7 @@ from <contr>mental</contr>, <contr>vital</contr>,
 <specif>especially,</specif> <def>using only the interactions of solid
 parts against each other; <as>as <ex>mechanical</ex> brakes, in contrast
 to <contr>hydraulic</contr> brakes.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Of or pertaining to a machine or to machinery or
 tools; made or formed by a machine or with tools; <as>as,
@@ -25982,7 +25982,7 @@ of all kinds.</cd> -- <col><b>orbital mechanics</b></col>, <cd>the
 principles governing the motion of bodies in orbit around other bodies
 under gravitational influence, such as artificial Earth
 satellites.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>mechanisation</ent><br/
 <hw>mechanisation</hw> <pos>n.</pos> <def>Mechanization.</def><br/
@@ -26054,7 +26054,7 @@ highly technical implementation, usually involving electronic hardware;
 process</as>.</def><br/
 <syn><b>Syn. --</b> automation, mechanisation, high technology,
 high-tech.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Mechanize</ent><br/
 <hw>Mech"an*ize</hw> <pr>(?)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. &
@@ -26377,7 +26377,7 @@ sometimes used as a singular noun with the same meaning as
 installation <ex>media</ex> into the device which will read it;
 <fld>(Microbiology)</fld> the tuberculosis bacterium will only grow in a
 special <ex>media</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The public institutions that report the news, such
 as newspapers, magazines, radio, and television, collectively; the news
@@ -26715,7 +26715,7 @@ healed.</def><br/
 States government to provide health care for the needy. It is funded by
 contributions from the salaries of workers, and is therefore a form of
 health insurance.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Medical</ent><br/
 <hw>Med"ic*al</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[LL.
@@ -27139,7 +27139,7 @@ land. See <er>Mid</er>, and <er>Terrace</er>.]</ety><br/
 Sea or on the adjacent lands; <as>as, <ex>Mediterranean</ex> trade; a
 <ex>Mediterranean</ex> voyage; a <ex>Mediterranean</ex>
 plant.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mediterranean fruit fly</ent><br/
 <hw>Med`i*ter*ra"ne*an fruit" fly</hw> <pr>(?)</pr>, <pos>n.</pos>
@@ -27275,7 +27275,7 @@ Turkey formerly rated at twenty, but since 1880 at nineteen, piasters
 (about 83 cents).</def> <sd>(b)</sd> <def>A gold coin of Turkey equal
 (in 1913) to one hundred piastres ($4.396 or 18s. <frac34/d.); a lira,
 or Turkish pound.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A Turkish honorary order established in 1851 by
 <persfn>Abdul-Mejid</persfn>, having as its badge a medallion surrounded
@@ -27857,7 +27857,7 @@ times</sig>, <sig>a million of</sig>; <as>as, <ex>mega</ex>byte, a
 million bytes; <ex>mega</ex>watt, a million watts; <ex>mega</ex>meter, a
 million meters; <ex>mega</ex>farad, a million farads; <ex>meg</ex>ohm, a
 million ohms</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Megacephalous</ent><br/
 <ent>Megacephalic</ent><br/
@@ -27925,7 +27925,7 @@ platelets; it is up to 100 <mu/m in diameter, with a polyploid nucleus.
 Also referred to as <altname>megacaryocyte</altname>,
 <altname>megalokaryocyte</altname>, and
 <altname>thromboblast</altname>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>megakaryocytic</ent><br/
 <hw>megakaryocytic</hw> <pos>adj.</pos> <def>Of or pertaining to a
@@ -28274,7 +28274,7 @@ and cf. <er>Hemicrania</er>, <er>Migraine</er>.]</ety> <sn>1.</sn>
 <def>A kind of sick or nervous headache, usually periodical and confined
 to one side of the head; now more commonly called <altname>migraine
 headache</altname> or <altname>migraine</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A fancy; a whim; a freak; a humor; esp., in the
 plural, lowness of spirits.</def><br/
@@ -28346,7 +28346,7 @@ smaller, from <grk>mei`wn</grk>. See <er>Meionite</er>.]</ety>
 <sn>1.</sn> <fld>(Rhet.)</fld> <def>Diminution; a species of hyperbole,
 representing a thing as being less than it really is; understatement;
 see also <stype>litotes</stype>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Cell Biology)</fld> <def>The cellular process by
 which a diploid progenitor cell forms haploid gametes, including a
@@ -28740,7 +28740,7 @@ also <altname>phoenicocroite</altname>.</def><br/
 containing dark pigment. Such tumors are usually malignant and often
 fatal.</def> <sd>(b)</sd> <def>Development of dark-pigmented
 tumors.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Melanorrhoea</ent><br/
 \'d8<hw>Mel`a*nor*rhoe"a</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL., fr.
@@ -28871,7 +28871,7 @@ with sleep disorders. However, the evidence is not convincing and the
 effect is not profound. Nevertheless, the deregulation of melatonin and
 its availability over-the-counter has led to many people taking
 melatonin to help sleep, without consulting a physician.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><q>A role for melatonin in sleep facilitation has been inferred from
 its effect on electroencephalogram patterns, but it has not been
@@ -28931,7 +28931,7 @@ fowls including the turkeys and some extinct forms.</def><br/
 the Guinea fowl.]</ety> <fld>(Zool.)</fld> <def>A genus of American
 gallinaceous birds, including the <member>common turkey</member> and the
 <members>wild turkeys</members>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Melee</ent><br/
 \'d8<hw>M<ecir/`l<eacute/e"</hw> <pr>(m<asl/`l<asl/")</pr>,
@@ -29904,7 +29904,7 @@ of Friends</as>.</def> <sd>(f)</sd> <fld>(Math.)</fld> <def>one of the
 elements which, taken together, comprise a set.</def> <sd>(g)</sd>
 <fld>(Math.)</fld> <def>one of the individual objects which comprise a
 group or class.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><mcol><col><b>Compression member</b></col>, <col><b>Tension
 member</b></col></mcol> <fld>(Engin.)</fld>, <cd>a member, as a rod,
@@ -30186,7 +30186,7 @@ the <qex>memorial</qex> word ASH.</q> <rj><qau>Skeat.</qau></rj><br/
 <p><cs><col><b>Memorial Day</b></col>. <cd>See <er>Memorial Day</er> in
 the vocabulary. Also called <altname><er>Decoration
 Day</er></altname>.</cd> <mark>[U.S.]</mark></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Memorial</ent><br/
 <hw>Me*mo"ri*al</hw>, <pos>n.</pos> <ety>[Cf. F.
@@ -30637,7 +30637,7 @@ rectify; reform.</syn><br/
 <hw>Mend</hw>, <pos>v. i.</pos> <def>To grow better; to advance to a
 better state; to become improved; to recover; to heal.</def>
 <rj><au>Shak.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>on the mend</b></col> <pos>pred. a.</pos> <cd>recovering
 from an illness or injury.</cd></cs><br/
@@ -30709,7 +30709,7 @@ with Mendel's laws of inheritance; -- said of the distribution of
 inherited characteristics and of traits thus distributed.</def> --
 <wordforms><wf>Men*de"li*an*ism</wf> <pr>(#)</pr>, <wf>Men*del"ism</wf>
 <pr>(#)</pr>, <pos>n.</pos></wordforms><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Mendelian character</ent><br/
 <hw>Mendelian character</hw>. <fld>(Biol.)</fld> <def>A character which
@@ -31370,7 +31370,7 @@ extracted from oil of peppermint (<gen>Mentha</gen>); -- called also
 camphor</altname>. It has the peculiar effect on skin and membranes of
 making them feel cool, and is used in liqueurs, confections, cigarettes,
 cough drops and perfumes, among other things.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Menthyl</ent><br/
 <hw>Men"thyl</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[<ets>Mentha</ets> +
@@ -32477,7 +32477,7 @@ tawdriness, glitz.</syn><br/
 <subfam>Merginae</subfam>. They are allied to the ducks, but have a
 sharply serrated bill, eat fish, and dive for food. Also called
 <altname>fish duck</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The red-breasted merganser (<spn>Merganser
 serrator</spn>) inhabits both hemispheres. It is called also
@@ -32555,7 +32555,7 @@ mixing.</def><br/
 <p><sn>2.</sn> <def>flowing together.</def>
 <mark>[prenominal]</mark><br/
 <syn><b>Syn. --</b> confluent.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>merging</ent><br/
 <hw>merging</hw> <pos>n.</pos> <sn>1.</sn> <def>The act or process of
@@ -34139,7 +34139,7 @@ segment of the thorax in insects.</def><br/
 stereoisomer of <isa>tartaric acid</isa> due to internal compensation of
 the rotatory activity of the two asymmetric centers; it has a plane of
 symmetry in the molecule.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mesotheca</ent><br/
 \'d8<hw>Mes`o*the"ca</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL., fr. Gr.
@@ -34196,7 +34196,7 @@ late 1950's and early 1960's. The primary isotope of radium (radium-226)
 has a half-life of 1620 years, and these isotopes with shorter
 half-lives proved difficult to isolate and study for the purpose of
 finding the cause of such diseases.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Mesotrochal</ent><br/
 <hw>Mes"o*tro`chal</hw> <pr>(?)</pr>, <pos>a.</pos>
@@ -35052,7 +35052,7 @@ alloy.</as></def><br/
 characterized by, the essential and implied properties of a metal, as
 contrasted with a nonmetal or metalloid; conductive of electricity;
 basic; forming positive ions in solution; antacid.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Metallic iron</b></col>, <cd>iron in the state of the
 metal, as distinquished from its ores, as magnetic iron.</cd> --
@@ -35531,7 +35531,7 @@ metaphors.</def><br/
 phosphoric acid, obtained as a crystalline substance, commonly called
 <altname>glacial phosphoric acid</altname>. Compare the tribasic
 <contr>orthophosphoric acid</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Metaphrase</ent><br/
 <hw>Met"a*phrase</hw> <pr>(m<ecr/t"<adot/*fr<amac/z)</pr>, <pos>n.</pos>
@@ -36512,7 +36512,7 @@ alcohol of the paraffin series, <chform>CH3.OH</chform>; methyl alcohol.
 Called also <altname>wood alcohol</altname>. It is used as an antifreeze
 solvent, as a fuel, and as a denaturant for ethyl alcohol.</def><br/
 <syn><b>Syn. --</b> methyl alcohol, wood alcohol, wood spirit.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Methanometer</ent><br/
 <hw>Meth`a*nom"e*ter</hw> <pr>(?)</pr>, <pos>n.</pos>
@@ -37126,7 +37126,7 @@ and for (10<sup>-15</sup>) (one quintillionth) <xex>femto</xex>; for
 (10<sup>-18</sup>) <xex>atto</xex>. See the words formed with these
 prefixes in the Vocabulary. For <xex>metric tables</xex>, see p.
 1682.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Metric ton</ent><br/
 <hw>Met"ric ton</hw>. <def>A weight of 1,000 kilograms, or 2,204.6
@@ -37584,7 +37584,7 @@ ambrosioides</spn>).</cd></cs><br/
 cause to be like the Mexicans, or their country.</def> <note>At one time
 this word referred to frequent revolutions of government, considered
 characteristic of Mexican politics.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mexicanize</ent><br/
 <hw>Mex"i*can*ize</hw>, <pos>prop. v. i.</pos> <def>To become like the
@@ -37625,7 +37625,7 @@ parchment bearing the Decalogue and attached to the doorpost; -- in use
 among orthodox Hebrews. The term is also used to refer to the small case
 containing this scroll, together with the biblical inscription inside.
 The text is usually taken from Deuteronomy 6:4-9 and 11:13-21.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mezza majolica</ent><br/
 \'d8<hw>Mez"za ma*jol"i*ca</hw> <pr>(?)</pr>. <ety>[It. See
@@ -38172,7 +38172,7 @@ cholera</as>.</def><br/
 <pos>a.</pos> <fld>(Biol.)</fld> <def>Of, pertaining to, or caused by,
 microbes; <as>as, <ex>microbial</ex> growth; the <ex>microbian</ex>
 theory; a <ex>microbian</ex> disease.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Microbic</ent><br/
 <hw>Mi*crob"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <fld>(Biol.)</fld>
@@ -38193,7 +38193,7 @@ studying minute organisms, or microbes, such as the bacteria, fungi,
 viruses, and protozoa.</def> --
 <wordforms><wf>Mi`cro*bi`o*log"ic*al</wf> <pr>(#)</pr>, <pos>a.</pos> --
 <wf>Mi`cro*bi*ol"o*gist</wf> <pr>(#)</pr>, <pos>n.</pos></wordforms><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Microcephalous</ent><br/
 <ent>Microcephalic</ent><br/
@@ -38334,7 +38334,7 @@ elements; <as>thus, an atom of oxygen weighs sixteen
 by the <altname>Dalton</altname>, which is of approximately the same
 value. See <er>molecular weight</er> and <er>Crith</er></as>.</def>
 <rj><au>J. P. Cooke.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Microcrystalline</ent><br/
 <hw>Mi`cro*crys"tal*line</hw> <pr>(?)</pr>, <pos>a.</pos>
@@ -38598,7 +38598,7 @@ millionth part of a meter.</def> <note>The millionth part of a meter is
 now termed a <altname>micron</altname>, and the word
 <ex>micromillimeter</ex> does not conform to the IS use of the prefix
 <er>micro-</er>.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Micromyx</ent><br/
 <hw>Micromyx</hw> <pos>prop. n.</pos> <def>A genus of Old World harvest
@@ -38681,7 +38681,7 @@ transmission as radio waves. The latter method is popular for use in
 small mobile microphones used by performers in plays and other
 entertainment events, at public meetings, and by broadcast
 personnel.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>microphonic</ent><br/
 <hw>mi`cro*phon"ic</hw> <pr>(m<imac/`kr<osl/*f<ocr/n"<icr/k)</pr>,
@@ -38822,7 +38822,7 @@ observation</as>.</def><br/
 <def>visible only by the aid of a microscope; <as>as, a
 <ex>microscopic</ex> insect</as>; also used figuratively; <as>as, a
 <ex>microscopic</ex> advantage</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Microscopically</ent><br/
 <hw>Mi`cro*scop"ic*al*ly</hw>, <pos>adv.</pos> <def>By the microscope;
@@ -38881,7 +38881,7 @@ having the orbits broad transversely; -- opposed to
 <hw>microsome</hw> <pos>n.</pos> <fld>(Cell biology)</fld> <def>a tiny
 granule in the cytoplasm of a cell; it consists of ribosomes bound to
 fragments of the endoplasmic reticulum and mitochondria.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Microsorium</ent><br/
 <hw>Microsorium</hw> <pos>prop. n.</pos> <def>A genus of tropical
@@ -39098,7 +39098,7 @@ fly.</def><br/
 <hw>mid*air"</hw> <pos>n.</pos> <def>some point in the air; above ground
 level; <as>as, the planes collided in <ex>midair</ex></as>; also used
 attributively; <as>as, a <ex>midair</ex> collision</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Midas</ent><br/
 <hw>Mi"das</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[So called from L.
@@ -39269,7 +39269,7 @@ the Middle Ages; mediaeval.</def><br/
 middle of the ordinary age of man; early in the century, it was
 considered between 30 and 50 years old, but by the end of the 19th
 centruy it was considered as 40 to 60.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Middle-earth</ent><br/
 <hw>Mid"dle-earth`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The world,
@@ -39449,7 +39449,7 @@ bloodsucking fly.</def> <mark>[Local, U. S.]</mark><br/
 
 <p><sn>2.</sn> <def>A very diminutive person having normal proportions
 of the body parts; compare <contr>dwarf</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Midgut</ent><br/
 <hw>Mid"gut`</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[<ets>Mid</ets>, a. +
@@ -40630,7 +40630,7 @@ weapons; armed; -- used of persons, regions, or the military. Contrasted
 to <ant>unarmed</ant> and <contr>demilitarized</contr>; <as>as, if
 that's a demilitarized zone, I wonder what a <ex>militarized</ex> zone
 would look like</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Military</ent><br/
 <hw>Mil"i*ta*ry</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -41583,7 +41583,7 @@ hats, bonnets, headdresses, etc., for women.</def><br/
 millinery, that occupation having been at one time predominantly
 performed by women; hence, contemptuously, a man who is busied with
 trifling occupations or embellishments.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Millinery</ent><br/
 <hw>Mil"li*ner*y</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>The
@@ -41890,7 +41890,7 @@ including the European kite.</def><br/
 <er>Mimosa</er>.]</ety> <sn>1.</sn> <def>A kind of drama in which real
 persons and events were generally represented in a ridiculous manner; an
 ancient Greek or Roman form of farce.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>An actor in such representations.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -43266,7 +43266,7 @@ existence</as>; -- applied to animalcula; and the like.</def><br/
 drop; the sixtieth part of a fluid drachm, equal to one
 four-hundred-eightieth of a fluid ounce, or 0.06161 milliliter (U. S.
 measure) or 0.05919 milliliters (British measure).</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Zool.)</fld> <def>A small fish; a minnow.</def>
 <mark>[Prov. Eng.]</mark><br/
@@ -43767,7 +43767,7 @@ The common American mink (<spn>Mustela vison</spn>) varies from
 yellowish brown to black. Its fur is highly valued. Called also
 <altname>minx</altname>, <altname>nurik</altname>, and
 <altname>vison</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The fur of the mink{1}. Together with sable, it is
 one of the most expensive furs not taken from endangerd species. When
@@ -44149,7 +44149,7 @@ or other production, made in a mint.</def><br/
 people could bring precious metals, as gold or silver, to a mint and
 receive in return coins of the same value, minus the commision charged
 by the mint, which was the <ex>mintage</ex>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>The act or process of minting{1}; <as>as, a coin of
 recent <ex>mintage</ex></as>.</def><br/
@@ -44201,7 +44201,7 @@ diminish. See <er>Minish</er>.]</ety> <fld>(Arith.)</fld> <def>In the
 process of subtraction{2}, the number from which another number (the
 <corr>subtrahend</corr>) is to be subtracted, to find the
 <corr>difference</corr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Minuet</ent><br/
 <hw>Min"u*et</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F., fr.
@@ -44772,7 +44772,7 @@ murky.</def> <mark>[Archaic]</mark> <au>Spenser.</au> --
 <sn>1.</sn> <def>A kind of musical toy into which one sings, hums, or
 speaks, producing a coarse, reedy sound. It is also called a
 <altname>kazoo</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><q>Trilby singing <ldquo/Ben Bolt<rdquo/ into a <qex>mirliton</qex>
 was a thing to be remembered, whether one would or no!</q> <rj><qau>Du
@@ -45379,7 +45379,7 @@ misfortune.</def> <rj><au>Spenser.</au></rj><br/
 
 <p><sn>2.</sn> <def>To judge wrongly, especially about the effects of
 action or the likely course of events.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>miscalculation</ent><br/
 <hw>mis*cal`cu*la"tion</hw> <pos>n.</pos> <sn>1.</sn> <def>a mistake in
@@ -45423,7 +45423,7 @@ failings and <ex>miscarriages</ex> of the righteous</as>.</def>
 <p><sn>3.</sn> <def>The act of bringing forth a child before the time it
 is viable; a premature birth, resulting in death of the fetus;
 spontaneous abortion.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Miscarriageable</ent><br/
 <hw>Mis*car"riage*a*ble</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Capable of
@@ -45452,7 +45452,7 @@ suffer defeat.</def><br/
 
 <p><sn>2.</sn> <def>To bring forth young before the time they are
 viable; to have a spontaneous abortion.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Miscast</ent><br/
 <hw>Mis*cast"</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To cast or reckon
@@ -45476,7 +45476,7 @@ person of another race.</def><br/
 white.</def> <note>Until the late twentieth century,
 <ex>misceganation</ex> was a crime in some states of the Southern United
 States.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Miscellanarian</ent><br/
 <hw>Mis`cel*la*na"ri*an</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[See
@@ -45729,7 +45729,7 @@ forming a single phase when mixed in any proportion; -- of liquids;
 water and gasoline are not <ex>miscible</ex>; benzene and ethyl alcohol
 are <ex>miscible</ex>, and ethyl alcohol is <ex>miscible</ex> with
 water, but water is not <ex>miscible</ex> with benzene.</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Miscitation</ent><br/
 <hw>Mis`ci*ta"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Erroneous
@@ -46020,7 +46020,7 @@ religious faith.</def><br/
 
 <p><sn>2.</sn> <def>Destitute of conscience; unscrupulous; villainous;
 base; depraved.</def> <rj><au>Pope.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Miscreate</ent><br/
 <hw>Mis`cre*ate"</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Miscreated;
@@ -46949,7 +46949,7 @@ incorrectly.</def><br/
 <ets>mish-mash</ets>, fr. <ets>mischen</ets> to mix.]</ety> <def>A
 hodgepodge or hotchpotch; a confused jumble.</def> <altsp>[Also spelled
 <asp>mishmosh</asp>.]</altsp> <rj><au>Sir T. Herbert.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mishna</ent><br/
 <hw>Mish"na</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NHeb.
@@ -47132,7 +47132,7 @@ source.</def><br/
 
 <p><sn>2.</sn> <def>To lay in a place not recollected; to misplace; to
 lose.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The . . . charter, indeed, was unfortunately <qex>mislaid</qex>:
 and the prayer of their petition was to obtain one of like import in its
@@ -47267,7 +47267,7 @@ misfortune.</def><br/
 <p><ent>Misly</ent><br/
 <hw>Mis"ly</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Raining in very small
 drops; drizzling.</def> <mark>[archaic]</mark> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mismake</ent><br/
 <hw>Mis*make"</hw> <pr>(m<icr/s*m<amac/k")</pr>, <pos>v. t.</pos>
@@ -47420,7 +47420,7 @@ marriage.</def><br/
 <grk>misei^n</grk> to hate + <grk>gynh`</grk> woman: cf. F.
 <ets>misogyne</ets>.]</ety> <def>A woman hater. Contrast
 <contr>misandrist</contr>.</def> <rj><au>Fuller.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Misogynous</ent><br/
 <hw>Mi*sog"y*nous</hw> <pr>(m<icr/*s<ocr/j"<icr/*n<ucr/s)</pr>,
@@ -47580,7 +47580,7 @@ amiss.</def><br/
 mistake in printing; a deviation from the copy; <as>as, a book full of
 <ex>misprints</ex></as>. Misprints are sometimes noted and corrected in
 a list of <partof>corrigenda</partof> distributed with a book.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Misprise</ent><br/
 <hw>Mis*prise"</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>See
@@ -48245,7 +48245,7 @@ His end of being on earth, and <qex>mission</qex> high.</q>
 <p><sn>3.</sn> <def>Persons sent; any number of persons appointed to
 perform any service; a delegation; an embassy; <as>as, the Russian
 <ex>mission</ex> to the United Nations</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>In these ships there should be a <qex>mission</qex> of three of
 the fellows or brethren of Solomon's house.</q>
@@ -48872,7 +48872,7 @@ similar plants are called by this name. The mistletoe is used as a
 decoration at Christmas time, and it is a tradition that two persons of
 the oposite sex finding each other under a mistletoe sprig should
 kiss.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mistonusk</ent><br/
 \'d8<hw>Mis"to*nusk</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[From the
@@ -48977,7 +48977,7 @@ relationship with a man, who may provide her with financial support in
 return; a concubine; a loose woman with whom one consorts habitually;
 <as>as, both his wife and his <ex>mistress</ex> attended his
 funeral</as>.</def> <rj><au>Spectator.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>5.</sn> <def>A title of courtesy formerly prefixed to the name of
 a woman, married or unmarried, but now superseded by the contracted
@@ -49025,7 +49025,7 @@ pronoun.</def> <mark>[Obs.]</mark> <rj><au>Massinger.</au></rj><br/
 false or erroneous trial; a trial which has no result; a trial which
 comes to no conclusion, such as a criminal trial which does not produce
 a unanimous verdict of the jurors.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mistrist</ent><br/
 <hw>Mis*trist"</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To
@@ -49558,7 +49558,7 @@ situations; <as>as, <ex>mitigating</ex> factors; <ex>mitigating</ex>
 circumstances</as>. Opposite of <ant>aggravating</ant>.</def> [Narrower
 terms: <stype>exculpatory</stype>]<br/
 <syn><b>Syn. --</b> extenuating.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Mitigation</ent><br/
 <hw>Mit`i*ga"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[OE.
@@ -49821,7 +49821,7 @@ united into a compound; to be blended promiscuously together.</def><br/
 
 <p><sn>2.</sn> <def>To associate; to mingle; <as>as, Democrats and
 Republicans <ex>mixed</ex> freely at the party</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>He had <qex>mixed</qex><br/
 Again in fancied safety with his kind.</q>
@@ -50909,7 +50909,7 @@ to form; having the form without the essence or reality.</def>
 <p><sn>2.</sn> <fld>(Logic & Metaph.)</fld> <def>Indicating, or
 pertaining to, some mode of conceiving existence, or of expressing
 thought, such as the modes of possibility or obligation.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Gram.)</fld> <def>Pertaining to or denoting
 mood.</def><br/
@@ -51114,7 +51114,7 @@ Who was the <qex>model</qex> of thy father's life.</q>
 <p><sn>6.</sn> <def>A person who poses as a pattern for an artist;
 <as>as, the artist used his daughter as a <ex>model</ex> for an Indian
 maiden</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <def>A person who is employed to wear clothing for the
 purpose of advertising or display, or who poses with a product for the
@@ -51322,7 +51322,7 @@ quality of warm water.</q> <rj><qau>Arbuthnot.</qau></rj><br/
 <p><sn>2.</sn> <def>To preside over, direct, or regulate, as a public
 meeting or a discussion; <as>as, to <ex>moderate</ex> a synod; to
 <ex>moderate</ex> a debate</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Moderate</ent><br/
 <hw>Mod"er*ate</hw>, <pos>v. i.</pos> <sn>1.</sn> <def>To become less
@@ -51343,7 +51343,7 @@ the divinity disputation.</q> <rj><qau>Bp. Barlow's Remains
 mixed in proper or suitable proportions; especially, made less severe.
 Contrasted with <ant>harsh</ant>.</def><br/
 <syn><b>Syn. --</b> qualified, tempered.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Moderately</ent><br/
 <hw>Mod"er*ate*ly</hw> <pr>(?)</pr>, <pos>adv.</pos> <def>In a moderate
@@ -51669,7 +51669,7 @@ or condition; state as modified; <as>as, the various
 <ex>modifications</ex> of light; the latest <ex>modification</ex> of the
 operating system crashes less frequently</as>.</def><br/
 <syn><b>Syn. --</b> model{8}.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Gram.)</fld> <def>The alteration of the meaning of
 a word or phrase by another word or phrase; -- usually a restriction of
@@ -52250,7 +52250,7 @@ the religion and institutions founded by Mohammed; in the latter sense,
 synonymous with <altname>Islamic</altname>, the term preferred by
 Moslems.</def> <altsp>[Written also <asp>Mahometan</asp>,
 <asp>Mahomedan</asp>, <asp>Muhammadan</asp>, etc.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mohammedan</ent><br/
 <hw>Mo*ham"med*an</hw>, <pos>n.</pos> <def>A follower of Mohammed, the
@@ -52259,7 +52259,7 @@ Islam; one who professes Islam; a Muslim; a Moslem; a Musselman; -- this
 term is used mostly by non-Moslems, and some Moslems find it
 offensive.</def> <altsp>[Written also <asp>Muhammadan</asp>,
 <asp>Mahometan</asp>, <asp>Mahomedan</asp>, etc.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mohammedan calendar</ent><br/
 <hw>Mo*ham"med*an cal"en*dar</hw>. <def>The Muslim calendar, a lunar
@@ -52361,7 +52361,7 @@ precepts, of <persfn>Mohammed</persfn>, contained in the
 is preferred by most Moslems, and some find the term
 <ex>Mohammedanism</ex> to be offensive, as they worship
 <persfn>Allah</persfn>, not <persfn>Mohammed</persfn>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mohammedize</ent><br/
 <ent>Mohammedanize</ent><br/
@@ -53272,7 +53272,7 @@ the <ex>molecular weight</ex> of water (<chform>H2O</chform>) is
 carbon-12 is used as the standard, that isotope having the value of
 12.000. In this systen, now used almost universally, the hydrogen atom
 has a weight of 1.0079.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>molecular formula</ent><br/
 <hw>mo*lec"u*lar form"u*la</hw> <pr>(?)</pr>, <pos>n.</pos>
@@ -53471,7 +53471,7 @@ follower of the opinions of <persfn>Molina</persfn>, a Spanish Jesuit
 <sn>1.</sn> <def>One of the higher order of Turkish; also, a Turkish
 title of respect for a religious and learned man.</def> <altsp>[Written
 also <asp>mullah</asp> and <asp>moolah</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A title of respect used in Islamic countries for one
 who is learned in Islamic law; a teacher or expounder of Islamic
@@ -53593,7 +53593,7 @@ develop a mantle, which incloses either a branchial or a pulmonary
 cavity. They are generally more or less covered and protected by a
 calcareous shell, which may be univalve, bivalve, or
 multivalve.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ Formerly the Brachiopoda, Bryzoa, and Tunicata were
 united with the Lamellibranchiata in an artificial group called
@@ -53860,7 +53860,7 @@ masses or scales, resembling graphite; sulphide of molybdenum.</def><br/
 in nature in the minerals molybdenite and wulfenite, and when reduced
 obtained as a hard, silver-white, difficulty fusible metal. Symbol Mo.
 Atomic number 42. Atomic weight 95.94.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Molybdic</ent><br/
 <hw>Mo*lyb"dic</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[Cf. F.
@@ -54359,7 +54359,7 @@ striking orange-brown wings with black veins in a reticulated pattern;
 -- called also <altname>milkweed butterfly</altname> and
 <altname>monarch</altname>. Its larvae feed on the leaves of the
 milkweed.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Monarchess</ent><br/
 <hw>Mon"arch*ess</hw>, <pos>n.</pos> <def>A female monarch.</def>
@@ -54713,7 +54713,7 @@ currency, as the dollar in the United States, the pound in England, the
 peso in Mexico, the ruble in Russia, the franc in France, the mark in
 Germany. Also, the standard of an international currency, such as the
 euro used in the European union.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Moneth</ent><br/
 <hw>Mon"eth</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A month.</def>
@@ -54822,7 +54822,7 @@ plastic; also called <altname>plastic</altname>; <as>as, put it on the
 <ex>plastic</ex></as>.</cd> -- <col><b>To make money</b></col>, <cd>to
 gain or acquire money or property; to make a profit in
 dealings.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Money</ent><br/
 <hw>Mon"ey</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To supply with
@@ -55432,7 +55432,7 @@ does; to ape; to act in a grotesque or meddlesome manner.</def><br/
 <p><cs><mcol><col><b>To monkey with</b></col>, <col><b>To monkey around
 with</b></col></mcol>, <cd>to handle in a meddlesome manner.</cd>
 <mark>[Colloq.]</mark></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Monkey-bread</ent><br/
 <hw>Mon"key-bread`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Bot.)</fld>
@@ -55494,7 +55494,7 @@ jaw.</def><br/
 <sd>(b)</sd> <def>The angler (<gen>Lophius</gen>), esp. the goosefishes
 <spn>Lophius Americanus</spn> in America and <spn>Lophius
 piscatorius</spn> in Europe, used for food.</def> <au>[MW10]</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Monkflower</ent><br/
 <hw>Monk"flow`er</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Bot.)</fld>
@@ -55578,7 +55578,7 @@ carboxyl group; <as>as, acetic acid is a <ex>monocarbonic</ex>
 acid</as>. The more common term is <altname>monocarboxylic</altname>.
 Contrasted with <contr>dicarboxylic</contr>,
 <contr>tricarboxylic</contr>, etc.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Monocardian</ent><br/
 <hw>Mon`o*car"di*an</hw> <pr>(?)</pr>, <pos>a.</pos>
@@ -55679,7 +55679,7 @@ color; a picture made with a single color.</def><br/
 with a single color; <as>as, a <ex>monochromic</ex> picture</as>. Called
 also, <altname>monochromatic</altname> and
 <altname>monochrome</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Monochromy</ent><br/
 <hw>Mon"o*chro`my</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The art of
@@ -55930,7 +55930,7 @@ one capacity or power.</def> <ldquo/<xex>Monodynamic</xex> men.<rdquo/
 that the various forms of activity in nature are manifestations of the
 same force.</def> <rj><au>G. H. Lewes.</au></rj> <note>A philosophical
 form of the grand unified theory?</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Monoecia</ent><br/
 \'d8<hw>Mo*noe"ci*a</hw> <pr>(?)</pr>, <pos>n. pl.</pos> <ety>[NL., fr.
@@ -58302,7 +58302,7 @@ manned or unmanned missions.</def><br/
 <hw>moon-splashed</hw> <pos>adj.</pos> <def>splashed or covered patchily
 with moonlight; <as>as, the <ex>moon-splashed</ex> world</as>.</def><br/
 <syn><b>Syn. --</b> moon splashed.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Moonstone</ent><br/
 <hw>Moon"stone`</hw> <pr>(m<oomac/n"st<omac/n`)</pr>, <pos>n.</pos>
@@ -58611,7 +58611,7 @@ many Zoologists is considered the same species. See
 <p><sn>2.</sn> <def>A member of the Progressive Party; a Bull
 Moose.</def> <mark>[Obsolescent. Cant, from the early
 1900's.]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <mark>[capitalized]</mark> <def>A member of the fraternal
 organization named <membof>Loyal Order of Moose</membof>.</def><br/
@@ -58709,7 +58709,7 @@ students of law for practicing the conduct of law cases.</cd> --
 <col><b>Moot point</b></col>, <cd>a point or question to be debated; a
 doubtful question.</cd> -- <col><b>to make moot</b></col> <pos>v.
 t.</pos> <cd>to render moot{2}; to moot{3}.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Moot</ent><br/
 <hw>Moot</hw>, <pos>a.</pos> <sn>1.</sn> <def>Subject, or open, to
@@ -59803,7 +59803,7 @@ birds, as <spn>Podargus Cuveiri</spn>.</def><br/
 <ety>[L.]</ety> <def>Customs; habits; esp., moral customs conformity to
 which is more or less obligatory; customary law.</def> <mark>[singular
 is rarely used]</mark> <br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Moresk</ent><br/
 <hw>Mo*resk"</hw> <pr>(?)</pr>, <pos>a. & n.</pos> <def>Moresque.</def>
@@ -59866,7 +59866,7 @@ houndfish. See the Note under <er>Houndfish</er>.</def><br/
 <hw>Morgue</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.]</ety> <sn>1.</sn>
 <def>A place where the bodies of dead persons are kept, until they are
 identified, or claimed by their friends; a deadhouse.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Newspapers)</fld> <def>A room containing reference
 files of older material in a newspaper office; also, the material
@@ -59951,7 +59951,7 @@ tinctoria</spn> syn. <spn>Maclura tinctoria</spn>, formerly called
 acid</altname> and <altname>natural yellow 8</altname>. It is used as a
 dye for wool, giving a color from lemon yellow through olive to olive
 brown, depending on the metal with which it is mordanted.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Morinda</ent><br/
 <hw>Mo*rin"da</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Bot.)</fld> <def>A
@@ -59969,7 +59969,7 @@ found in the fruit of the <spn>Morinda citrifolia</spn>, called
 <prodby>noni</prodby>, which is touted by some merchants to have a
 stimulatory effect on the immune system. It is a disaccharide derivative
 of anthracenedione.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Morinel</ent><br/
 <hw>Mor"i*nel`</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Cf. F.
@@ -60096,7 +60096,7 @@ to the Bible, engraved on golden plates, called the <col><it>Book of
 Mormon</it></col>, first published in 1830. The Mormons believe in
 polygamy, and their hierarchy of apostles, etc., has control of civil
 and religious matters.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The Mormons call their religious organization
 <membof>The Church of Jesus Christ of Latter-day Saints</membof>. Its
@@ -60105,7 +60105,7 @@ supernatural powers. The church headquarters are in <city>Salt Lake
 City</city>, Utah. They form a substantial fraction of the population of
 Utah, and at the end of the 20th centrury their numbers were increasing
 due to active proselytization.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mormon</ent><br/
 <hw>Mor"mon</hw>, <pos>n.</pos> <fld>(Eccl.)</fld> <def>A member of a
@@ -60293,7 +60293,7 @@ then arrested so that there is little or no further development; an
 adult having the mental development of an 8-to-12-year old. A
 <ex>moron</ex> is considered capable of doing routine work under
 supervision.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Hence, a very stupid person.</def> <mark>[informal,
 derogatory]</mark> <br/
@@ -60784,7 +60784,7 @@ numbers, and other elements of text. The original code was invented by
 <person>Samuel B. <etsep>Morse</etsep></person>. The code now mostly
 used is the <stype>International Morse code</stype>, also referred to
 simply as the <ex>Morse code</ex>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <note><p>The present International Morse Code is given in the table
 below. There are no spaces in the <stype>International Morse
@@ -60844,7 +60844,7 @@ G --.         N -.         U ..-<br/
 
 <p>The Morse code was used chiefly with the electric telegraph, but is
 also employed in signalling with flags, lights, etc.<br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 </note>
 
 <p><ent>Morsel</ent><br/
@@ -61267,7 +61267,7 @@ is troublesome, yet nothing that is unreasonable.</q>
 <p><sn>2.</sn> <def>Deep humiliation or shame, from a loss of pride;
 painful embarassment, usually arising from exposure of a mistake;
 chagrin; vexation.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>That which mortifies; the cause of humiliation,
 chagrin, or vexation.</def><br/
@@ -61561,7 +61561,7 @@ flavor.</note><br/
 <p><ent>Mos</ent><br/
 <hw>Mos</hw> <pr>(?)</pr>, <pos>n.</pos>, <def><pos>sing.</pos> of
 <er>Mores</er>.</def> <mark>[Rare]</mark> <br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Mosaic</ent><br/
 <hw>Mo*sa"ic</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.
@@ -62015,7 +62015,7 @@ which receives from it the most favorable terms in respect of those
 matters. It is used most frequently in treaties regarding the terms of
 trade between countries, as regarding tariffs and non-tariff barriers to
 trade.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><q>There was a <ldquo/<qex>most-favored-nation</qex><rdquo/
 <qex>clause</qex> with provisions for the good treatment of strangers
@@ -62555,7 +62555,7 @@ moth-eaten.</def> <ldquo/An old <xex>mothy</xex> saddle.<rdquo/
 or element of a composition or work; esp., the theme, or central or
 dominant feature;</def> <specif>specif.</specif> <fld>(Music)</fld>,
 <def>a motive{3}. See also <er>leitmotif</er>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><q>This <qex>motif</qex>, of old things lost, is a favorite one for
 the serious ballade.</q> <rj><qau>R. M. Alden.</qau></rj><br/
@@ -62569,7 +62569,7 @@ the serious ballade.</q> <rj><qau>R. M. Alden.</qau></rj><br/
 <p><sn>3.</sn> <fld>(Dressmaking)</fld> <def>A decorative
 appliqu<eacute/ design or figure, as of lace or velvet, used in
 trimming; also, a repeated design.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Motific</ent><br/
 <hw>Mo*tif"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L. <ets>motus</ets>
@@ -62583,7 +62583,7 @@ make.]</ety> <def>Producing motion.</def> <mark>[R.]</mark><br/
 or capable of, spontaneous movement; <as>as, <ex>motile</ex> bacteria,
 <ex>motile</ex> protozoa, <ex>motile</ex> cilia, <ex>motile</ex> spores,
 etc.</as></def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Producing motion; <as>as, <ex>motile</ex>
 powers</as>.</def><br/
@@ -62709,7 +62709,7 @@ independently of any action from without. According to the law of
 conservation of energy, such perpetual motion is impossible, and no
 device has yet been built that is capable of perpetual
 motion.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><syn><b>Syn.</b> -- See <er>Movement</er>.</syn><br/
 [<source>1913 Webster</source>]</p>
@@ -62820,7 +62820,7 @@ motivating.</def><br/
 action; <as>as, a large part of a teacher's job is to give students the
 <ex>motivation</ex> to learn on their own</as>.</def><br/
 <syn><b>Syn. --</b> motive, need.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>The goal or mental image of a goal that creates a
 motivation{2}; <as>as, the image of a peaceful world is a powerful
@@ -64202,7 +64202,7 @@ S.]</mark> <br/
 <hw>Mous"er</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>A cat that
 catches mice; <as>as, a good <ex>mouser</ex> is better than a dozen
 mousetraps</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>One who pries about on the lookout for
 something.</def><br/
@@ -64419,7 +64419,7 @@ embarrassment.</cd> -- <col><b>To run off at the mouth</b></col>, <cd>to
 speak excessively.</cd> -- <col><b>To talk out of both sides of one's
 mouth</b></col>, <cd>to say things which are
 contradictory.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q><qex>The mouth</qex> of them that speak lies shall be
 <qex>stopped</qex>.</q> <rj><qau>Ps. lxiii. 11.</qau></rj><br/
@@ -64591,7 +64591,7 @@ letter that is pronounced, as opposed to one that is quiescent.</cd> --
 <col><b>Movable feast</b></col> <fld>(Ecclesiastical)</fld>, <cd>a holy
 day that changes date, depending on the lunar cycle. An example of such
 a day is <stype>Easter</stype>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Movable</ent><br/
 <hw>Mov"a*ble</hw>, <pos>n.</pos>; <plu><it>pl.</it> <plw>Movables</plw>
@@ -64732,7 +64732,7 @@ one of the pieces, from one position to another, in the progress of the
 game; also, the opportunity or obligation to so move a piece; one's
 turn; <as>as, you can only borrow from the bank in Monopoly when it's
 your <ex>move</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>An act for the attainment of an object; a step in
 the execution of a plan or purpose.</def><br/
@@ -64743,7 +64743,7 @@ action toward a goal, usually one involving interaction with other
 people.</cd> <sd>(b)</sd> <cd>To move a piece, as in a game.</cd> --
 <col><b>To be on the move</b></col>, <cd>to bustle or stir about.</cd>
 <mark>[Colloq.]</mark></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>moveable</ent><br/
 <hw>moveable</hw> <pos>adj.</pos> <def>movable.</def><br/
@@ -64780,7 +64780,7 @@ or sudden, <ex>movement</ex></as>.</def><br/
 another; a change of situation; progress toward a goal; advancement;
 <as>as, after months of fruitless discussion there was finally some
 <ex>movement</ex> toward an agreement</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>Motion of the mind or feelings; emotion.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -65377,7 +65377,7 @@ connective tissue, as in tendons. They form viscous solutions and serve
 to provide lubrication for movement within body cavities, and some
 protection of surfaces. See <xex>Illust.</xex> of
 <er>Demilune</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mucinogen</ent><br/
 <hw>Mu*cin"o*gen</hw> <pr>(m<usl/*s<icr/n"<osl/*j<ecr/n)</pr>,
@@ -65627,7 +65627,7 @@ or designating, an organic acid (<chform>C6H6O4</chform>,
 <chname>2-4-hexadienedoic acid</chname>), obtained indirectly from mucic
 acid, and somewhat resembling itaconic acid. Various other means of
 synthesis have been reported.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mucopurulent</ent><br/
 <hw>Mu`co*pu"ru*lent</hw> <pr>(?)</pr>, <pos>a.</pos>
@@ -66001,7 +66001,7 @@ annectens</spn>). See <er>Lipedosiren</er>.</def> <sd>(d)</sd> <def>The
 mud minnow, a fish of the genus <gen>Umbra</gen> or family
 <fam>Umbridae</fam>.</def> <sd>(e)</sd> <cd>any fish which lives in
 muddy waters, such as the <er>mummichog</er>, a killifish.</cd><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mudhole</ent><br/
 <hw>Mud"hole`</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>A hole,
@@ -66267,7 +66267,7 @@ cylindrical and without a lip.</def><br/
 <p><sn>2.</sn> <def>The face or mouth; <as>as, I don't want to see your
 ugly <ex>mug</ex> again</as>; -- often used contemptuously.</def>
 <mark>[Slang]</mark> <rj><au>Thackeray.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>mug</ent><br/
 <hw>mug</hw> <pr>(m<ucr/g)</pr>, <pos>v. t.</pos> <def>To take property
@@ -66277,7 +66277,7 @@ weapon such as a knife or gun.</def> <note>To rob a person or a business
 indoors is not usually referred to as to <ex>mug</ex>, but to
 <contr>stick up</contr> or <contr>hold up</contr>.</note><br/
 <syn><b>Syn. --</b> rob, stick up</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>mugful</ent><br/
 <hw>mugful</hw> <pos>n.</pos> <def>the quantity that can be held in a
@@ -66308,7 +66308,7 @@ threatening (or performing) violence on the person who is robbed; a
 person who commits a mugging; one who mugs. See <er>mug</er>, <pos>v.
 t.</pos></def><br/
 <syn><b>Syn. --</b> robber</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Mugget</ent><br/
 <hw>Mug"get</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The small entrails of
@@ -68371,7 +68371,7 @@ glands, and sometimes causing inflammation of the testes or ovaries;
 also called <altname>epidemic parotitis</altname> or <altname>infectious
 parotitis</altname>. It is caused by infection with a
 <causes>paramyxovirus</causes>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mun</ent><br/
 <hw>Mun</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[See
@@ -68988,7 +68988,7 @@ transmitted light. It was formerly used in dyeing calico, and was
 obtained in a large quantities from guano. It is now synthesized from
 alloxan. Formerly called also <altname>ammonium
 purpurate</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Murexoin</ent><br/
 <hw>Mu*rex"o*<ium/n</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Chem.)</fld>
@@ -70128,7 +70128,7 @@ are very poisonous. The term <ex>mushroom</ex> is used most often for
 edible varieties, the poisonous ones being termed
 <contr>toadstools</contr> or other names. But this distinction is often
 ignored.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>One who rises suddenly from a low condition in life;
 an upstart.</def> <rj><au>Bacon.</au></rj><br/
@@ -70155,7 +70155,7 @@ mushroom.</cd> -- <col><b>mushroom cloud</b></col>, <cd>a cloud of smoke
 rising and then spreading laterally to take on the shape of a mushroom
 -- caused by large fires or explosions, esp. nuclear
 explosions.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>mushroom</ent><br/
 <hw>mush"room</hw> <pr>(?)</pr>, <pos>v. i.</pos> <sn>1.</sn> <def>to
@@ -70495,7 +70495,7 @@ matchlock, for which several mechanical appliances (including the
 flintlock, and finally the percussion lock) were successively
 substituted. This arm has been completely superseded by the rifle, and
 is now only of historical interest.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Musketeer</ent><br/
 <hw>Mus`ket*eer"</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.
@@ -70561,7 +70561,7 @@ fur. It has scent glands which secrete a substance having a strong odor
 of musk. Called also <altname>musquash</altname>, <altname>musk
 beaver</altname>, <altname>ondatra</altname>, and sometimes
 <altname>water rat</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Zool.)</fld> <def>The musk shrew.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -70603,7 +70603,7 @@ or printed. The name is also applied to coarser and heavier cotton
 goods; <as>as, shirting and sheeting <ex>muslins</ex></as>. In sheeting,
 <ex>muslin</ex> is not as finely woven as
 <contr>percale</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Muslin cambric</b></col>. <cd>See <er>Cambric</er>.</cd>
 -- <col><b>Muslin delaine</b></col>, <cd>a light woolen fabric for
@@ -70828,7 +70828,7 @@ elephants which become so at irregular intervals, typicaly due to
 increased testosterone levels.</def> -- <def2><pos>n.</pos> <sd>(a)</sd>
 <def>The condition of frenzy.</def> <sd>(b)</sd> <def>An elephant in
 must.</def></def2><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Mustac</ent><br/
 <hw>Mus"tac</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.
@@ -71230,7 +71230,7 @@ produce variation in the genotype of an organism, such as sexual mixing
 of chromosomes in offspring, or artificially induced recombination or
 introduction of novel genetic material into an organism, are not
 referred to as <ex>mutation</ex>.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <fld>(Biol.)</fld> <def>a variant strain of an organism
 in which the hereditary variant property is caused by a
@@ -72297,7 +72297,7 @@ largest species. They are also called <altname>trapdoor
 spiders</altname>. Some of the species are erroneously called
 <xex>tarantulas</xex>, as the Texas tarantula (<spn>Mygale
 Hentzii</spn>).</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Mykiss</ent><br/
 <hw>My"kiss</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Russ.
@@ -72613,7 +72613,7 @@ in muscle contraction.</def> <note>It was earlier considered as being
 formed in the process of coagulation which takes place in <er>rigor
 mortis</er>. See <cref>Muscle plasma</cref>, under
 <er>Plasma</er>.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ Myosin belongs to the group of globulins. It is
 insoluble in water, but soluble in dilute solution of salt, and is
@@ -73643,7 +73643,7 @@ condition due to severe hyperthyroidism, marked by dry skin and
 swellings around lips and nose as well as mental and physical
 deterioration.</def> <altsp>[Also spelled
 <asp>myxoedema</asp>.]</altsp><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Myxine</ent><br/
 <hw>Myx"ine</hw> <pr>(?)</pr>, <pos>prop. n.</pos> <fld>(Zool.)</fld>
@@ -73669,7 +73669,7 @@ distinguished from lampreys.</def><br/
 <p><ent>Myxobacter</ent><br/
 <hw>Myxobacter</hw> <pos>prop. n.</pos> <fld>(Microbiol.)</fld> <def>One
 genus of <er>myxobacteria</er>.</def><br/
-[<source>PJC</source> <source>+PJC</source>]</p>
+[<source>PJC</source> + <source>PJC</source>]</p>
 
 <p><ent>myxobacterium</ent><br/
 <hw>myxobacterium</hw> <pos>n.</pos>; <plu><it>pl.</it>

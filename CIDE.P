@@ -288,7 +288,7 @@ attainments he <xex>kept pace with</xex> his age.<rdquo/
 <au>Southey.</au> -- <col><b>To put (someone) through one's
 paces</b></col> <cd>to cause (someone) to perform an act so as to
 demonstrate his/her skill or ability.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pace</ent><br/
 <hw>Pace</hw> <pr>(p<amac/s)</pr>, <pos>v. i.</pos> <vmorph>[<pos>imp. &
@@ -326,7 +326,7 @@ velvet plain.<rdquo/ <rj><au>T. Warton.</au></rj><br/
 <p><sn>2.</sn> <def>To measure by steps or paces; <as>as, to
 <ex>pace</ex> a piece of ground</as>. Often used with <ptcl>out</ptcl>;
 <as>as, to <ex>pace</ex> out the distance</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>To develop, guide, or control the pace or paces of;
 to teach the pace; to break in.</def><br/
@@ -787,7 +787,7 @@ the corpuscula lamellosa; called also <altname>Vater's
 corpuscles</altname> and <altname>Vater-Pacini corpuscles</altname>.
 They are sensitive to pressure, and supposed to be tactile
 organs.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pack</ent><br/
 <hw>Pack</hw> <pr>(p<acr/k)</pr>, <pos>n.</pos> <ety>[Cf.
@@ -909,7 +909,7 @@ repletion; to stow away within; to cause to be full; to crowd into;
 
 <p><sn>3.</sn> <def>To shuffle, sort and arrange (the cards) in a pack
 so as to secure the game unfairly; to stack{3} (the deck).</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>And mighty dukes <qex>pack</qex> cards for half a crown.</q>
 <rj><qau>Pope.</qau></rj><br/
@@ -1628,7 +1628,7 @@ vagabond.</def> <ldquo/Such <xex>pady</xex> persons.<rdquo/ <au>Digges
 tutelar saint of Ireland.]</ety> <def>A jocose or contemptuous name for
 an Irishman; -- usually considered offensive.</def>
 <mark>[Obsolescent]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Paddy</ent><br/
 <hw>Pad"dy</hw>, <pos>n.</pos> <ety>[Either fr. Canarese
@@ -2258,7 +2258,7 @@ written. It was taken from the Aramaic alphabet.</def><br/
 <def>A name given in Hawaii to lava having a relatively smooth or
 billowing surface, in distinction from the rough-surfaced lava, called
 <contr>aa</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pah-Utes</ent><br/
 <hw>Pah"-Utes`</hw> <pr>(?)</pr>, <pos>n. pl.</pos> <fld>(Ethnol.)</fld>
@@ -2383,7 +2383,7 @@ upon her.</q> <rj><qau>1 Sam. iv. 19.</qau></rj><br/
 <p><sn>4.</sn> <def>Uneasiness of mind; mental distress; disquietude;
 anxiety; grief; solicitude; anguish. Also called <altname>mental
 pain</altname>.</def> <rj><au>Chaucer.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>In rapture as in <qex>pain</qex>.</q>
 <rj><qau>Keble.</qau></rj><br/
@@ -2841,7 +2841,7 @@ the final vote</as>.</def> <mark>[Parliamentary Cant]</mark> <note>A
 member who is thus paired with one who would have voted oppositely is
 said to be <it>paired for</it> or <it>paired against</it> a measure,
 depending on the member's position.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <fld>(Kinematics)</fld> <def>In a mechanism, two
 elements, or bodies, which are so applied to each other as to mutually
@@ -3887,7 +3887,7 @@ held dominion for a long period after their invasion of the country by
 <col><b>beyond the pale</b></col> <cd>outside the limits of what is
 allowed or proper; also, outside the limits within which one is
 protected.</cd> <rj><au>Spencer.</au></rj></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note> <b>The English Pale</b>. That part of
 <country>Ireland</country> in which English law was acknowledged, and
@@ -4602,7 +4602,7 @@ the mode of individual development has been modified so that the
 evolutionary process had become obscured. Sometimes, in Zoology, the
 term is applied to the abrupt metamorphosis of insects, crustaceans,
 etc. See also the note under <er>recapitulation</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Palingenetic</ent><br/
 <hw>Pal`in*ge*net"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Of or
@@ -4941,7 +4941,7 @@ goddess of wisdom, called also <altname>Athena</altname>,
 <altname>Pallas Athene</altname> or <altname>Athene</altname>, and
 identified, at a later period, with the Roman
 <persfn>Minerva</persfn>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>pallbearer</ent><br/
 <hw>pall"bear*er</hw> <pr>(p<add/l"b<acir/r*<etil/r)</pr>, <pos>n.</pos>
@@ -5390,7 +5390,7 @@ it</as>.</def><br/
 unfair means; -- usually with <ptcl>on</ptcl> or <ptcl>upon</ptcl>;
 <as>as, to <ex>palm</ex> a stolen coin on an unsuspecting dealer</as>.
 See also <er>palm off</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>For you may <qex>palm</qex> upon us new for old.</q>
 <rj><qau>Dryden.</qau></rj><br/
@@ -5750,7 +5750,7 @@ next before <er>Easter</er>; -- so called in commemoration of the
 triumphal entry of Jesus Christ into Jerusalem, when the multitude
 strewed palm branches in the way. The event is commemorated in Christian
 churches by distribution of blessed palm leaves.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Palmy</ent><br/
 <hw>Palm"y</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn> <def>Bearing
@@ -6077,7 +6077,7 @@ agitans</it>, a disease usually occurring in old people, characterized
 by muscular tremors and a peculiar shaking and tottering gait; now
 called <altname>parkinsonism</altname>, or <altname>Parkinson's
 disease</altname>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Palsy</ent><br/
 <hw>Pal"sy</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -6862,7 +6862,7 @@ gland. It is one of the most important of the digestive fluids,
 containing at least three distinct enzymes, trypsin, steapsin (lipase)
 and an amylase, by which it acts upon all three classes of food stuffs.
 See <er>Pancreas</er>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>pancreatin</ent><br/
 <hw>pan"cre*a*tin</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[See
@@ -6874,7 +6874,7 @@ digestive enzymes of the pancreatic juice.</def><br/
 the amylolytic ferment of the pancreatic juice (amylase), by others it
 is applied to trypsin, and by still others to <xex>steapsin</xex> (the
 lipase of pancreatic juice).</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A preparation of pancreatic juice, usually obtained
 from the ox or hog, containing the three main digestive enzymes trypsin,
@@ -6895,7 +6895,7 @@ Northern India. It was once thought to be related to the bears, but is
 now believed to be more closely related to raccoons. It has
 reddish-brown fur on the back and sides, and black fur on the legs and
 underside. Called also the <altname>lesser panda</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The <altname>giant panda</altname> (<spn>Ailuropoda
 melanoleuca</spn>), a bearlike black-and white mammal now found wild
@@ -7012,7 +7012,7 @@ assemblage.</def><br/
 
 <p><sn>3.</sn> <def>A condition of unrestrained disorder and chaotic,
 riotous uproar.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pander</ent><br/
 <hw>Pan"der</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[From
@@ -7208,7 +7208,7 @@ surface, or a flat space; hence, one side or face of a building; <as>as,
 an octagonal tower is said to have eight <ex>panes</ex></as>.</def>
 <sd>(b)</sd> <def>Especially, in modern use, the glass in one
 compartment of a window sash; a windowpane.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>In irrigating, a subdivision of an irrigated surface
 between a feeder and an outlet drain.</def><br/
@@ -7496,7 +7496,7 @@ hypothesis, but now known to be wrong. Although now, a hundred years
 later, we know that all transmitted genetic information (other than that
 in plasmids) is contained in the genome of a single cell, scientists are
 still only beginning to understand the development process.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pangenetic</ent><br/
 <hw>Pan`ge*net"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <fld>(Biol.)</fld>
@@ -8063,7 +8063,7 @@ originally suggested by <person>S. Arrhenius</person> in 1907, is
 sometimes advanced by those who feel that the time required for
 evolution of life is too long for life to have evolved on Earth from
 inanimate matter.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Panstereorama</ent><br/
 <hw>Pan*ste`re*o*ra"ma</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL., fr.
@@ -8228,7 +8228,7 @@ and stockings in one.</def><br/
 
 <p><sn>3.</sn> <pluf>pl.</pluf> <def>In recent times, a loose-fitting
 variety of <er>Trousers</er>, often of less than ankle length.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pantaloonery</ent><br/
 <hw>Pan`ta*loon"er*y</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -8577,7 +8577,7 @@ follow the performance from the action alone.</q>
 dumb show; a depiction of an event, narrative, or situation using only
 gestures and bodily movements, without speaking; hence, dumb show,
 generally.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>A dramatic and spectacular entertainment of which
 dumb acting as well as burlesque dialogue, music, and dancing by Clown,
@@ -8937,7 +8937,7 @@ name in the West Indies; cf. Sp. <ets>papayo</ets> papaw,
 <ets>papaya</ets> the fruit of the papaw.]</ety> <altsp>[Written also
 <asp>pawpaw</asp>.]</altsp> <sn>1.</sn> <fld>(Bot.)</fld> <def>Same as
 <er>papaya</er>, senses 1 and 2.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Bot.)</fld> <def>A tree of the genus
 <gen>Asimina</gen> (<spn>Asimina triloba</spn>), growing in the western
@@ -8955,7 +8955,7 @@ America, belonging to the order <ord>Passiflore<ae/</ord>; called also
 spongy stem, eighteen or twenty feet high, crowned with a tuft of large,
 long-stalked, palmately lobed leaves. The milky juice of the plant is
 said to have the property of making meat tender.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The fruit of the papaya tree; it is a dull
 orange-colored, melon-shaped fruit, which is eaten both raw and cooked
@@ -9124,7 +9124,7 @@ paper.</def><br/
 <p><sn>2.</sn> <def>Existing only on paper; unsubstantial; having very
 overrated power; <as>as, a <ex>paper</ex> box; a <ex>paper</ex> army; a
 <ex>paper</ex> tiger.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>paper</ent><br/
 <hw>pa"per</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -9133,7 +9133,7 @@ n.</pos> <conjf>papering</conjf>.]</vmorph> <sn>1.</sn> <def>To cover or
 line with paper, especially with wallpaper; to furnish with paper
 hangings; to wallpaper; <as>as, to <ex>paper</ex> a room or a
 house</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>To fold or inclose in paper.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -9576,7 +9576,7 @@ formed by writing or drawing with corrosive ink, is used. The word is
 also used of other means of multiplying copies of writings, drawings,
 etc. See <er>Copygraph</er>, <er>Hectograph</er>,
 <er>Manifold</er>.</def> <mark>[Obsolescent]</mark> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Papyrography</ent><br/
 <hw>Pap`y*rog"ra*phy</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The process
@@ -9650,7 +9650,7 @@ Thus if <xex>par</xex> for a course is 75, <xex>bogey</xex> is usually
 put down, arbitrarily, as 81 or 82. If <ex>par</ex> for one hole is 5, a
 <contr>bogey</contr> is 6, and a score of 7 strokes would be a
 <contr>double bogey</contr>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>At par</b></col>, <cd>at the original price; neither at a
 discount nor at a premium; -- used especially of financial instruments,
@@ -9665,7 +9665,7 @@ his ability is <ex>on a par</ex> with his ambition</as>.</cd> --
 <col><b>Par of exchange</b></col>. <cd>See under <er>Exchange</er>.</cd>
 -- <col><b>Par value</b></col>, <cd>nominal value; face value; -- used
 especially of financial instruments, such as bonds.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Para-</ent><br/
 <hw>Par"a-</hw> <pr>(?)</pr>. <ety>[Gr. <grk>para`</grk> beside; prob.
@@ -9820,7 +9820,7 @@ the revolution of a parabola, or by a line that moves on a parabola as a
 directing curve; <as>as, a <ex>parabolic</ex> conoid; a
 <ex>parabolic</ex> reflector; a <ex>parabolic</ex>
 antenna</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Parabolic conoid</b></col>, <cd>a paraboloid; a conoid
 whose directing curve is a parabola. See <er>Conoid</er>.</cd> --
@@ -10286,7 +10286,7 @@ place.</def><br/
 <p><sn>2.</sn> <def>To assemble in military order for evolutions and
 inspection; to form or march, as in review or in a public celebratory
 parade{3}.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>parader</ent><br/
 <hw>parader</hw> <pos>n.</pos> <def>One who walks with regular or
@@ -10634,7 +10634,7 @@ mixture of several higher hydrocarbons of the methane or marsh-gas
 series; hence, by extension, any substance, whether solid, liquid, or
 gaseous, of the same chemical series; thus gasoline, coal gas and
 kerosene consist largely of <xex>paraffins</xex>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ In the present chemical usage this word is spelled
 <xex>paraffin</xex>, but in commerce it is commonly spelled
@@ -10653,7 +10653,7 @@ kerosene consist largely of <xex>paraffins</xex>.</def><br/
 by concentration of a formaldehyde solution. Formula
 <chform>(CH20)n</chform>. It dissolves in hot water with the release of
 formaldehyde, and is used as a disinfectant.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Parage</ent><br/
 <hw>Par"age</hw>, <pos>n.</pos> <ety>[F., fr. L. <ets>par</ets>, adj.,
@@ -11260,7 +11260,7 @@ the surface of the earth, parallel to the equator, marking the latitude;
 also, the corresponding line on a globe or map; <as>as, the counry was
 divided into North and South at the 38th
 <ex>parallel</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <fld>(Mil.)</fld> <def>One of a series of long trenches
 constructed before a besieged fortress, by the besieging force, as a
@@ -11813,7 +11813,7 @@ America.</def><br/
 change of physical characters, by a change in crystal structure without
 alteration of chemical composition, as the change of aragonite to
 calcite; called also <altname>allomorph</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Biol.)</fld> <def>A taxonomic variant observed
 within a species, for which a more specific term has not been
@@ -11946,7 +11946,7 @@ are not out to get you</as>.</def> <mark>[Colloq.]</mark><br/
 <hw>Par`a*noi"ac</hw> <pr>(p<acr/r`<adot/*noi"<acr/k)</pr>,
 <pos>a.</pos> <fld>(Med.)</fld> <def>Of or pertaining to paranoia;
 affected with, or characteristic of, paranoia; paranoid.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Paranoiac</ent><br/
 <hw>Par`a*noi"ac</hw>, <pos>n.</pos> <def>A person affected with
@@ -11960,7 +11960,7 @@ forces or mental processes, such as extrasensory perception or
 psychokinesis, outside the possibilities defined by natural or
 scientific laws; <as>as, <ex>paranormal</ex> phenomena</as>.</def><br/
 <syn><b>Syn. --</b> psychic, psychical, parapsycholological.</syn>
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Paranthracene</ent><br/
 <hw>Par*an"thra*cene</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Pref.
@@ -12100,7 +12100,7 @@ degree.</def><br/
 
 <p><sn>2.</sn> <def>Personal belongings; ornaments; finery; sundry
 objects carried about for personal convenience.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>The appendages, apparatus, or equipment used in a
 particular activity; <as>as, surveyors unloading their
@@ -12456,7 +12456,7 @@ jager</b></col></mcol>. <fld>(Zool.)</fld> <cd>See
 parasites, especially capable of expelling or destroying parasitic
 worms.</def><br/
 <syn><b>Syn. --</b> anthelmintic, anthelminthic, helminthic.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Parasiticide</ent><br/
 <hw>Par`a*sit"i*cide</hw>
@@ -12844,7 +12844,7 @@ could not exceed 11 pounds in weight nor 72 inches in length and girth
 combined. Provision is made from insuring parcels, and also for sending
 parcels C.O.D. The rates of postage vary with the distance. See
 <er>Zone</er>, below.</def><-- ##?? update! --><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Parcenary</ent><br/
 <hw>Par"ce*na*ry</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[See
@@ -13040,7 +13040,7 @@ punishment; absolution.</def><br/
 I beg your <ex>pardon</ex></as>; or in indicating that one has not
 understood another; <as>as, I beg <ex>pardon</ex>; or <ex>pardon</ex>
 me?</as>.</usage><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>An official warrant of remission of
 penalty.</def><br/
@@ -13117,7 +13117,7 @@ My great profaneness 'gainst thine oracle!</q>
 phrase used also to express courteous denial or contradiction, or to
 request forgiveness for a mild transgression, such as bumping a person
 while passing.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><syn><b>Syn.</b> -- To forgive; absolve; excuse; overlook; remit;
 acquit. See <er>Excuse</er>.</syn><br/
@@ -13837,7 +13837,7 @@ proporation to their bets, and less a portion for the management; --
 used commonly in betting at horse racing track. In <ex>parimutuel</ex>
 betting, the payoff for a bet does not have fixed odds, but depends on
 the amount bet on each outcome.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Paring</ent><br/
 <hw>Par"ing</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[From <er>Pare</er>,
@@ -14542,7 +14542,7 @@ Hale.</au></rj><br/
 of deliberative bodies; <as>as, a <ex>parliamentary</ex> motion;
 <ex>parliamentary</ex> order; <ex>parliamentary</ex>
 procedure</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Parliamentary agent</b></col>, <cd>a person, usually a
 solicitor, professionally employed by private parties to explain and
@@ -14571,7 +14571,7 @@ house, where the dining parlor is usually on the ground floor.</def>
 room where visitors are received and entertained; a room in a private
 house where people can sit and talk and relax, not usually the same as
 the dining room.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ <ldquo/In England people who have a drawing-room no
 longer call it a <xex>parlor</xex>, as they called it of old and till
@@ -14724,7 +14724,7 @@ characterized by narrow interests centered on oneself or one's local
 community; narrow-minded; provincial; <as>as, <ex>parochial</ex>
 views</as>.</def> <ldquo/The <xex>parochial</xex> mind.<rdquo/ <au>W.
 Black.</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Parochialism</ent><br/
 <hw>Pa*ro"chi*al*ism</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The quality
@@ -16958,7 +16958,7 @@ wall dividing one part or apartment of a house, a compartment of a room,
 an inclosure, or the like, from another; <as>as, a brick
 <ex>partition</ex>; lath and plaster <ex>partitions</ex>; cubicles with
 four-foot high <ex>partitions</ex>.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>No sight could pass<br/
 Betwixt the nice <qex>partitions</qex> of the grass.</q>
@@ -17003,7 +17003,7 @@ within.</q> <rj><qau>Bacon.</qau></rj><br/
 <hw>partitioned</hw> <pos>adj.</pos> <def>Divided into
 partitions.</def><br/
 <syn><b>Syn. --</b> partitioned off.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>partitioning</ent><br/
 <hw>partitioning</hw> <pos>n.</pos> <def>An analysis into mutually
@@ -18127,7 +18127,7 @@ team sports, a transfer of the ball, puck, etc., to another player of
 one's own team, usually at some distance. In American football, the
 <ex>pass</ex> is through the air by an act of throwing the
 ball.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Pass boat</b></col> <fld>(Naut.)</fld>, <cd>a punt, or
 similar boat.</cd> -- <col><b>Pass book</b></col>. <sd>(a)</sd> <cd>A
@@ -18168,7 +18168,7 @@ acceptable; generally receivable; current.</def><br/
 <p><sn>3.</sn> <def>Such as may be accepted or allowed to pass without
 serious objection; adequate; acceptable; tolerable; admissable;
 moderate; mediocre.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>My version will appear a <qex>passable</qex> beauty when the
 original muse is absent.</q> <rj><qau>Dryden.</qau></rj><br/
@@ -18457,7 +18457,7 @@ railroad during a given period.</def><br/
 pigeon of North America (<spn>Ectopistes migratorius</spn>), now
 extinct. It was so called on account of its extensive
 migrations.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The passenger pigeon presents a striking example of how
 dramatic a negative influence man can have on other species. The
@@ -18509,7 +18509,7 @@ passenger.</def><br/
 <mhw><hw>pas`ser*by"</hw>, <hw>Pass`er-by"</hw></mhw> <pr>(?)</pr>,
 <pos>n.</pos> <def>One who passes by, especially casually or by chance;
 one not directly involved in some action; a passer.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Passeres</ent><br/
 \'d8<hw>Pas"se*res</hw> <pr>(?)</pr>, <pos>prop. n. pl.</pos> <ety>[NL.,
@@ -19384,7 +19384,7 @@ used to soothe a sore throat; a troche.</def> <wns>[wns=1]</wns><br/
 <ets>passetemps</ets>.]</ety> <def>That which amuses, and serves to make
 time pass agreeably; sport; amusement; diversion; <as>as, that great
 American <ex>pastime</ex>, baseball</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>pastime</ent><br/
 <hw>pas"time`</hw>, <pos>v. i.</pos> <def>To sport; to amuse one's
@@ -19846,7 +19846,7 @@ patchboard.</def><br/
 <hw>patched</hw> <pr>(p<acr/cht)</pr> <pos>adj.</pos> <sn>1.</sn>
 <def>Mended, usually clumsily by covering a hole with a patch; <as>as,
 <ex>patched</ex> jeans</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <ety>[<pos>p. p.</pos> of <er>patch</er>, <pos>v.
 t.</pos>.]</ety> <def>Partly covered; <as>as, The field was
@@ -21729,7 +21729,7 @@ watered</stype>, <stype>pinstriped, pinstripe(prenominal)</stype>,
 <stype>sprigged</stype>, <stype>streaked, streaky</stype>,
 <stype>striped, stripy</stype>, <stype>tessellated</stype>,
 <stype>veined, venose</stype>] <ant>plain, solid</ant><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>patternlike</ent><br/
 <hw>patternlike</hw> <pos>adj.</pos> <sn>1.</sn> <def>resembling a
@@ -22842,7 +22842,7 @@ yields a profit to the miner.</cd> <mark>[Western U.S.]</mark> --
 entitled to payment, with the amounts due; now usually one word,
 <altname>payroll</altname>.</cd> <sd>(b)</sd> <cd>the total sum of money
 which is paid to all employees on payday.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Payable</ent><br/
 <hw>Pay"a*ble</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[Cf. F.
@@ -23130,7 +23130,7 @@ operating from a different input device (in the 1990's, usually a
 terminal). A <er>personal computer</er> typically uses a microprocessor
 for its CPU.</def> <mark>[Initialism]</mark><br/
 <syn><b>Syn. --</b> personal computer, microcomputer.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>PC</ent><br/
 <hw>PC</hw> <pr>(p<emac/`s<emac/")</pr> <pos>a.</pos> <def>An initialism
@@ -23935,7 +23935,7 @@ best pearls are still expensive, and natural pearls even more so.
 Artificial pearls may be made of various materials, including material
 similar to that of natural pearls; these are less expensive than natural
 or cultured pearls. See <cref>cultured pearl</cref>, below.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Hence, figuratively, something resembling a pearl;
 something very precious.</def><br/
@@ -24421,7 +24421,7 @@ America</geog>.</note><br/
 -- used colloquially to express confession or acknowledgment of an
 offense; -- used rarely, superseded by the approximate equivalent
 <altname>mea culpa</altname>.</def> <rj><au>Aubrey.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pecco</ent><br/
 <hw>Pec"co</hw> <pr>(?)</pr>, <pos>n.</pos> <def>See
@@ -26512,7 +26512,7 @@ tooth</cref> under <er>Fleam</er>.</cd> -- <col><b>Peg top</b></col>,
 <cd>a boy's top which is spun by throwing it.</cd> -- <col><b>Screw
 peg</b></col>, <cd>a small screw without a head, for fastening
 soles.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Peg</ent><br/
 <hw>Peg</hw> <pr>(p<ecr/g)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. &
@@ -27059,7 +27059,7 @@ rosa</altname>, <altname>mal rosso</altname>, and
 <ex>pellagra</ex> seen in children is called <stype>infantile
 pellagra</stype> or <stype>kwashiorkor</stype>.</def>
 <au>[Stedman]</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pellagrin</ent><br/
 <hw>Pel"la*grin</hw> <pr>(p<ecr/l"l<adot/*gr<icr/n)</pr>, <pos>n.</pos>
@@ -27093,7 +27093,7 @@ little ball; <as>as, a <ex>pellet</ex> of wax on paper</as>.</def><br/
 less than 3 mm diameter, usually made of metal.</cd> -- <col><b>Pellet
 molding</b></col> <fld>(Arch.)</fld>, <cd>a narrow band ornamented with
 smalt, flat disks.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pellet</ent><br/
 <hw>Pel"let</hw>, <pos>v. t.</pos> <def>To form into small balls; to
@@ -27692,7 +27692,7 @@ make penal.</def><br/
 <p><ent>penalized</ent><br/
 <hw>penalized</hw> <pos>adj.</pos> <def>Subjected to a penalty.</def>
 [Narrower terms: <stype>fined</stype>, <stype>mulcted</stype>]<br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Penally</ent><br/
 <hw>Pe"nal*ly</hw> <pr>(?)</pr>, <pos>adv.</pos> <def>In a penal
@@ -28632,7 +28632,7 @@ peninsula.</def><br/
 <ety>[L.]</ety> <fld>(Anat.)</fld> <def>The erectile external sexual
 organ of males, used in copulation, and in mammals, also for
 urination.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Penitence</ent><br/
 <hw>Pen"i*tence</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.
@@ -29089,13 +29089,13 @@ money; reluctance to spend money unnecessarily.</def><br/
 <hw>penny-pinching</hw> <pos>adj.</pos> <def>Scrimping; reluctant to
 spend money; stingy; miserly; same as <er>cheesparing</er>.</def><br/
 <syn><b>Syn. --</b> cheeseparing, close.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>penny-wise</ent><br/
 <hw>penny-wise</hw> <pos>adj.</pos> <sn>1.</sn> <def>Thrifty in small
 matters only. Used mostly in the phrase <ex>penny-wise</ex> and pound
 foolish.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Pennyroyal</ent><br/
 <hw>Pen`ny*roy"al</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[A corruption of
@@ -31033,7 +31033,7 @@ traveled is shown by an index. See <er>Odometer</er>.</def><br/
 <p><sn>3.</sn> <def>A low carriage for a child, propelled by pushing; a
 baby carriage; -- called also <altname>pram</altname>, in
 Britain.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Perameles</ent><br/
 \'d8<hw>Per`a*me"les</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL., fr. Gr.
@@ -31083,7 +31083,7 @@ fresh-water perch.</def><br/
 <def>A fine cotton fabric, having a linen finish, and often printed on
 one side, -- used for women's and children's wear, and for
 bedsheets.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Percaline</ent><br/
 <hw>Per`ca*line"</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.]</ety> <def>A
@@ -31603,7 +31603,7 @@ who, or that which, filters.</def> <ldquo/[Tissues] act as
 driven by its boiling action up above a porous canister of coffee held
 above the level of the water in the pot, and then filters (percolates)
 back through the coffee thus extracting its essence.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Pharmacy)</fld> <def>An apparatus for producing an
 extract from a drug by percolation.</def><br/
@@ -31742,7 +31742,7 @@ family <fam>Perdicid<ae/</fam>, or partridges.</def><br/
 substantively (chiefly U. S.), an allowance or amount of so much by the
 day. Also used adjectivally; <as>as, a <ex>per diem</ex>
 allowance</as>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Perdifoil</ent><br/
 <hw>Per"di*foil</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -33251,7 +33251,7 @@ is nearest to the earth; -- opposed to <ant>apogee</ant>. It is
 sometimes, but rarely, used of the nearest points of bodies not orbiting
 the earth, such as of a comet, a planet, etc. Called also
 <altname>epigee</altname>, <altname>epigeum</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Perigenesis</ent><br/
 <hw>Per`i*gen"e*sis</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Biol.)</fld>
@@ -34606,7 +34606,7 @@ a periwig, or with false hair.</def> <rj><au>Swift.</au></rj><br/
 <hw>periwigged</hw> <pos>adj.</pos> <def>Wearing a peruke (a style of
 wig popular for men in the 17th and 18th centuries).</def><br/
 <syn><b>Syn. --</b> peruked.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Periwinkle</ent><br/
 <hw>Per"i*win`kle</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[From AS.
@@ -36242,7 +36242,7 @@ niceties; unduly particular; fastidious; -- of people.</def>
 <mark>[Colloq.]</mark><br/
 <syn><b>Syn. --</b> finical, finicky, fussy, meticulous, painstaking,
 pernickety, pernicketty, punctilious.</syn><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Snobbish; behaving aloofly.</def>
 <mark>[Colloq.]</mark><br/
@@ -36517,7 +36517,7 @@ each operating from a different input device (in the 1990's, usually a
 terminal or personal computer). A <er>personal computer</er> typically
 uses a microprocessor for its CPU.</def><br/
 <syn><b>Syn. --</b> PC, microcomputer.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Personalism</ent><br/
 <hw>Per"son*al*ism</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The quality or
@@ -36531,7 +36531,7 @@ state of being personal; personality.</def> <mark>[R.]</mark><br/
 <sn>1.</sn> <def>That which constitutes distinction of person; the
 externally evident aspects of the character or behavior of a person;
 individuality.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q><qex>Personality</qex> is individuality existing in itself, but
 with a nature as a ground.</q> <rj><qau>Coleridge.</qau></rj><br/
@@ -36730,7 +36730,7 @@ public service, as the army, navy, etc.; -- distinguished from
 <mhw><hw>person-to-person</hw>, <hw>person to person</hw></mhw>
 <pos>adj.</pos> <sn>1.</sn> <def>By direct contact between
 persons.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Without intervening persons.</def><br/
 <syn><b>Syn. --</b> face-to-face.</syn><br/
@@ -38928,7 +38928,7 @@ petrify.</def> <mark>[Obs.]</mark><br/
 <p><ent>petrified</ent><br/
 <hw>petrified</hw> <pos>adj.</pos> <sn>1.</sn> <def>Converted into
 stone.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Converted into a mineral; <as>as, <ex>petrified</ex>
 wood</as>.</def><br/
@@ -40526,7 +40526,7 @@ pharmacy; a pharmaceutist; a druggist; an apothecary.</def><br/
 branch of pharmacology which treats of the action and the effects of
 medicines in the body, and also their distribution in various bodily
 tissues over time, and their breakdown and excretion.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Pharmacognosis</ent><br/
 <hw>Phar`ma*cog*no"sis</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -40839,7 +40839,7 @@ or 360<deg/.</def><br/
 to nonplus; -- an older spelling, now replaced by <asp>faze</asp>.</def>
 <mark>[Colloq., Archaic]</mark><br/
 <syn><b>Syn. --</b> faze.</syn>
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Phase angle</ent><br/
 <hw>Phase angle</hw>. <fld>(Elec.)</fld> <def>The angle expressing phase
@@ -41170,7 +41170,7 @@ effects.</def><br/
 <syn><b>Syn. --</b> N-(4-ethoxyphenyl)acetamide, p-acetophenetidide,
 p-ethoxyacetanilide, acetophenetidin, para-acetphenetidin,
 p-acetophenetide.</syn><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Phenacite</ent><br/
 <hw>Phen"a*cite</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -41384,7 +41384,7 @@ by condensation of the anhydride of phthalic acid and phenol. Its
 solution in alkalies is brilliant red, but is decolorized by acids. This
 reaction, being very delicate, is used as a pH indicator. It is
 sometimes used as a laxative in veterinary medicine.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Phenomenal</ent><br/
 <hw>Phe*nom"e*nal</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[Cf. F.
@@ -41448,7 +41448,7 @@ with, and resembling, dextrose.</def><br/
 observable characteristics of an organism, resulting from the genetic
 characteristics influenced by a particular environment. Contrasted with
 <contr>genotype</contr>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>phenotypical</ent><br/
 <ent>phenotypic</ent><br/
@@ -41456,7 +41456,7 @@ characteristics influenced by a particular environment. Contrasted with
 <fld>(Biology)</fld> <def>Of, pertaining to, or characteristic of a
 phenotype; <as>as, <ex>phenotypic</ex> profile</as>. Contrasted with
 <contr>genotypic</contr>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Phenyl</ent><br/
 <hw>Phe"nyl</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr. <grk>
@@ -43712,7 +43712,7 @@ which shine in the dark after exposure to the sunlight or other intense
 light.</cd> -- <col><b>yellow phosphorus</b></col> <fld>(Chem.)</fld>,
 <cd>the waxy yellow allotropic form of elemental phosphorus. See also
 <er>phosphorus</er>{2}.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><-- p. 1079 --></p>
 
@@ -44293,7 +44293,7 @@ of light, explaining its nature and phenomena; optics.</def>
 <ety>[<ets>Photo-</ets> + <ets>luminescence</ets>.]</ety>
 <fld>(Physics)</fld> <def>Luminescence induced by exposure to light
 waves in the infrared to ultraviolet range.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Photoluminescent</ent><br/
 <hw>Pho`to*lu`mi*nes"cent</hw> <pr>(?)</pr>, <pos>a.</pos>
@@ -46549,7 +46549,7 @@ be expressed as a root of an algebraic equation with a finite number of
 terms; and from this fact follows the impossibility of the quadrature of
 the circle by purely algebraic processes, or by the aid of a ruler and
 compass.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The first 1000 decimal digits of the number pi are as
 displayed below.<br/
@@ -46579,7 +46579,7 @@ lines, proceeding left to right in each line.<br/
 5982534904 2875546873 1159562863 8823537875 9375195778<br/
 1857780532 1712268066 1300192787 6611195909 2164201989<br/
 </note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Pi</ent><br/
 <hw>Pi</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -47177,7 +47177,7 @@ Fl.</au></rj><br/
 <p><sn>4.</sn> <def>Choice; right of selection; <as>as, to have one's
 <ex>pick</ex>; in cat breeding, the owner of a stud gets the
 <ex>pick</ex> of the litter</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>France and Russia have the <qex>pick</qex> of our stables.</q>
 <rj><qau>Ld. Lytton.</qau></rj><br/
@@ -47217,7 +47217,7 @@ miners.</cd></cs><br/
 <ex>pickback</ex></as>.</def> <altsp>[Written also <asp>pickapack</asp>,
 <asp>pickback</asp>, and <asp>pickpack</asp>.]</altsp> <syn><b>Syn.
 --</b> piggyback.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>A woman stooping to take a child <qex>pickaback</qex>.</q>
 <rj><qau>R,Jefferies.</qau></rj><br/
@@ -48764,7 +48764,7 @@ pigeon</er>, and <cref>Carolina dove</cref> under <er>Dove</er>. See,
 also, <cref>Fruit pigeon</cref>, <cref>Ground pigeon</cref>, <cref>Queen
 pigeon</cref>, <cref>Stock pigeon</cref>, under <er>Fruit</er>,
 <er>Ground</er>, etc.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>An unsuspected victim of sharpers; a gull.</def>
 <mark>[Slang]</mark><br/
@@ -49160,7 +49160,7 @@ rabbits, but with short ears alnd legs. They inhabit the high mountains
 of Asia and America. Called also <altname>calling hare</altname>, and
 <altname>crying hare</altname> and <altname>rock rabbit</altname>. See
 <er>Chief hare</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pike</ent><br/
 <hw>Pike</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F. <ets>pique</ets>;
@@ -50231,7 +50231,7 @@ error.</def><br/
 <p><sn>6.</sn> <fld>(A<eum/ronautics)</fld> <def>One who flies, or is
 qualified to fly, an airplane, balloon, or other flying
 machine.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <fld>(Mach.)</fld> <def>A short plug at the end of a
 counterbore to guide the tool. Pilots are sometimes made
@@ -50466,7 +50466,7 @@ applied both to the tree and its fruit. See <er>Allspice</er>.</def><br/
 <def>The Spanish sweet pepper, the fruit of which is used as a
 vegetable, to stuff olives, etc.; also the fruit itself. Also called
 <altname>pimento</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Pimlico</ent><br/
 <hw>Pim"li*co</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
@@ -51324,7 +51324,7 @@ bats, or battledores, and a very light, hollow, celluloid ball, on a
 large table divided across the middle by a net. Also called
 <altname>table tennis</altname>.</def> <mark>[[originally a trade
 name]</mark> <br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A size of photograph a little larger than a postage
 stamp.</def><br/
@@ -51964,7 +51964,7 @@ Scott.</au></rj><br/
 <pos>n.</pos> <def>A game at cards, played with forty-eight cards, being
 all the cards above the eight spots in two packs.</def> <altsp>[Also
 spelled <asp>penuchle</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pinole</ent><br/
 <hw>Pi*nole"</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>An
@@ -52465,7 +52465,7 @@ usually written as one word.</def> <mark>[U.S.]</mark><br/
 line of pipe with pumping machinery and apparatus for conveying liquids,
 gases, or finely divided solids, such as petroleum or natural gas,
 between distant points.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def><mark>fig.</mark> an information channel direct from
 the source.</def><br/
@@ -54180,7 +54180,7 @@ contemporary humans except for having a stouter bone structure.</def>
 <wordforms><wf>Pith`e*can"thrope</wf> <pr>(#)</pr>, <pos>n.</pos> --
 <wf>Pith`e*can"thro*poid</wf> <pr>(#)</pr>,
 <pos>a.</pos></wordforms><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Pitheci</ent><br/
 \'d8<hw>Pi*the"ci</hw> <pr>(?)</pr>, <pos>n. pl.</pos> <ety>[NL., fr.
@@ -54518,7 +54518,7 @@ adrenal corticotropin and other peptide hormones. It affects all
 hormonal functions, and is thus called the <ldquo/master
 gland<rdquo/.</cd> -- <col><b>Pituitary fossa</b></col>
 <fld>(Anat.)</fld>, <cd>the ephippium.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pituite</ent><br/
 <hw>Pit"u*ite</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -57297,7 +57297,7 @@ plasma</b></col> <fld>(Physiol.)</fld>, <cd>the fundamental part of
 muscle fibers, a thick, viscid, albuminous fluid contained within the
 sarcolemma, which on the death of the muscle coagulates to a semisolid
 mass.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><-- p. 1096 --></p>
 
@@ -57614,7 +57614,7 @@ membrane, robosomes, and DNA. Among plant cells the most common are
 photosynthetic machinery of the cell. They are divided by their colors
 into three classes, chloroplastids, chromoplastids, and
 leucoplastids.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Plastidozoa</ent><br/
 \'d8<hw>Plas`ti*do*zo"a</hw> <pr>(?)</pr>, <pos>n. pl.</pos> <ety>[NL.,
@@ -58114,7 +58114,7 @@ platform.</def> <mark>[R.]</mark><br/
 \'d8<hw>Plat`hel*min"thes</hw> <pr>(?)</pr>, <pos>n. pl.</pos>
 <ety>[NL.]</ety> <fld>(Zool.)</fld> <def>Same as
 <er>Platyelminthes</er>; -- an older term.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Platin</ent><br/
 <hw>Plat"in</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Mach.)</fld> <def>See
@@ -58263,7 +58263,7 @@ operations, as a catalyst, in jewelry, for stills for sulphuric acid,
 rarely for coin, and in the form of foil and wire for many purposes.
 Specific gravity 21.5. Atomic weight 195.1. Symbol Pt. Formerly called
 <altname>platina</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Platinum black</b></col> <fld>(Chem.)</fld>, <cd>a soft,
 dull black powder, consisting of finely divided metallic platinum
@@ -59619,7 +59619,7 @@ pleasure.</def> <mark>[R.]</mark> <rj><au>Sir T. Browne.</au></rj><br/
 <p><sn>2.</sn> <ety>[Cf. <er>Plebeian</er>.]</ety> <def>A member of the
 lowest class in the military academy at West Point; also, a freshman at
 any military or naval academy.</def> <mark>[Cant, U.S.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Plebeian</ent><br/
 <hw>Ple*be"ian</hw> <pr>(pl<esl/*b<emac/"y<ait/n)</pr>, <pos>a.</pos>
@@ -59980,7 +59980,7 @@ thoroughly discounted by modern observations. Only six pleiads are
 distinctly visible to the naked eye, whence the ancients supposed that a
 sister had concealed herself out of shame for having loved a mortal,
 Sisyphus.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Plein</ent><br/
 <hw>Plein</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Plan.</def>
@@ -61970,7 +61970,7 @@ possessing it.</def><br/
 or choice thing of its kind, as among appointments, positions, parts of
 a book, etc.; <as>as, the mayor rewarded his cronies with cushy
 <ex>plums</ex>, requiring little work for handsome pay</as></def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>5.</sn> <def>A color resembling that of a plum; a slightly
 grayish deep purple, varying somewhat in its red or blue tint.</def><br/
@@ -63966,7 +63966,7 @@ one abnormally filled with a fluid; <as>as, a <ex>pocket</ex> of
 pus</as>.</def> <sd>(e)</sd> <fld>(Dentistry)</fld> <def>a small space
 between a tooth and the adjoining gum, formed by an abnormal separation
 of the gum from the tooth.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>9.</sn> <def>An isolated group or area which has properties in
 contrast to the surrounding area; <as>as, a <ex>pocket</ex> of poverty
@@ -65370,7 +65370,7 @@ genus are harmless. The tree (<spn>Rhus vernicifera</spn>) which yields
 the celebrated Japan lacquer is almost identical with the poison sumac,
 and is also very poisonous. The juice of the poison sumac also forms a
 lacquer similar to that of Japan.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><syn><b>Syn.</b> -- Venom; virus; bane; pest; malignity.</syn>
 <usage> -- <er>Poison</er>, <er>Venom</er>. <xex>Poison</xex> usually
@@ -67520,7 +67520,7 @@ preparation than isolation from ores is the preparation by neutron
 bombardment of bismuth in a nuclear reactor, and it may be obtained
 commercially by users having an appropriate permit.</def>
 <au>[HBCF61]</au><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Polony</ent><br/
 <hw>Po*lo"ny</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Prob. corrupt. fr.
@@ -70038,7 +70038,7 @@ a Vickers-Maxim one-pounder automatic machine cannon using metallic
 ammunition fed from a lopped belt attached to the gun; -- popularly so
 called from its peculiar drumming sound in action. More recently, the
 term is applied mostly to automatic antiaircraft cannons.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Pompom</ent><br/
 <hw>Pom"pom`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>an ornamental ball or
@@ -70063,7 +70063,7 @@ cheering routine.</def><br/
 <p><sn>2.</sn> <fld>(Mil.)</fld> <def>A tuft or ball of wool, or the
 like, sometimes worn by soldiers on the front of the hat (such as a
 shako), instead of a feather.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <sd>(a)</sd> <def>A hardy garden chrysanthemum having
 buttonlike heads of flowers.</def> <sd>(b)</sd> <def>Any of several
@@ -71145,7 +71145,7 @@ because it expels the cork with a pop from the bottle containing it;
 <as>as, ginger <ex>pop</ex>; lemon <ex>pop</ex>, etc.</as></def>
 <rj><au>Hood.</au></rj><br/
 <syn><b>Syn. --</b> soda, soda pop, minerals.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Zool.)</fld> <def>The European redwing.</def>
 <mark>[Prov. Eng.]</mark><br/
@@ -71254,7 +71254,7 @@ sheep.</cd> <au>R. D. Blackmore.</au> -- <col><b>Pope's nose</b></col>,
 stringently to Roman Catholic practices and doctrine than is required by
 church doctrine; -- usually used in a negative sense to mean, to be
 excessively pious.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Popedom</ent><br/
 <hw>Pope"dom</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[AS.
@@ -85343,7 +85343,7 @@ order from a physician for a medication, which allows a patient to
 legally obtain medication which is required by law to be dispensed only
 on authorization from a physician or other qualified medical
 practitioner.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Law)</fld> <def>A prescribing for title; the claim
 of title to a thing by virtue of immemorial use and enjoyment; the right
@@ -91487,7 +91487,7 @@ way</b></col>, <cd>a right of private passage over another man's ground;
 also, a road on private land, contrasted with <contr>public
 road</contr>, which is on a public right of way.</cd></cs>
 <rj><au>Kent.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Private</ent><br/
 <hw>Pri"vate</hw> <pr>(pr<imac/"v<asl/t)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -91902,7 +91902,7 @@ party. The term, in its proper sense, is distinguished from
 
 <p><sn>2.</sn> <def>A necessary house or place for performing excretory
 functions in private; an outhouse; a backhouse.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Prizable</ent><br/
 <hw>Priz"a*ble</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Valuable.</def>
@@ -96128,7 +96128,7 @@ Specific instruments have been called by different names, such as
 <altname>balopticon</altname>, <altname>radiopticon</altname>,
 <altname>radiopticon</altname>, <altname>mirrorscope</altname>,
 etc.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Slide projector</b></col> <cd>a projector for displaying
 images from individual transparencies (slides), each mounted in a
@@ -101361,7 +101361,7 @@ constituents of vegetable tissues. See 2d Note under
 <er>Food</er>.<rdquo/</note> -- <wordforms><wf>Pro"te*id</wf>,
 <pos>a.</pos></wordforms><br/
 <syn><b>Syn. --</b> protein.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Defensive proteid</b></col> <fld>(Physiol. Chem.)</fld>,
 <cd>one of a class of proteid substances, present in some animal tissues
@@ -101370,7 +101370,7 @@ destroying or rendering inactive the toxic products of bacterial growth;
 -- this is an older term replaced by more precise modern immunological
 concepts such as <er>antibody</er> and <er>immunoglobulin</er>.</cd>
 <mark>[archaic]</mark></cs><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Protein</ent><br/
 <hw>Pro"te*in</hw>, <pos>n.</pos> <fld>(Physiol. Chem.)</fld> <def>In
@@ -105341,7 +105341,7 @@ patient's mental history, effort being made to bring unconsciuos and
 preconscious material to consciousness; the methods include analysis of
 transferance and resistance. In some variants, stress is laid upon the
 dream life, and of treatment by means of suggestion.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The theory of human psychology which is the
 foundation for the psychoanalytic therapy, which explores the relation
@@ -113055,7 +113055,7 @@ n.</pos> <conjf>Puttering</conjf>.]</vmorph> <ety>[See
 <er>Potter</er>.]</ety> <def>To act inefficiently or idly; to occupy
 oneself in a leisurely manner; to trifle; to potter; <as>as, to
 <ex>putter</ex> around in the garden</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Putter-on</ent><br/
 <hw>Put"ter-on`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>An
@@ -113543,7 +113543,7 @@ drawers worn at night, or a kind of nightdress with legs. Usually used
 in the plural. See <er>pajamas</er>.</def> <altsp>[Written also
 <asp>paijama</asp> <asp>pajama</asp>.]</altsp> <mark>[Chiefly British
 variant of <er>pajama</er>.]</mark> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pajamas</ent><br/
 <ent>Pyjamas</ent><br/
@@ -113754,7 +113754,7 @@ to buy or sell additional amounts on a margin, as where one buys on a
 series of operations constitutes a <xex>pyramid</xex>. A similar process
 of reinvesting gains or winnings (as of a gamble), but not involving
 operation on margin, is called a <contr>parlay</contr>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Pyramid</ent><br/
 <hw>Pyr"a*mid</hw>, <pos>v. t.</pos> <fld>(Speculation)</fld> <def>To
@@ -114279,7 +114279,7 @@ pyrography.</def><br/
 <ety>[<ets>Pyro-</ets> + <ets>-graphy</ets>.]</ety> <def>A process of
 printing, ornamenting, or carving, by burning with heated instruments.
 One variant is <stype>wood burning</stype>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Pyrogravure</ent><br/
 <hw>Py`ro*gra*vure"</hw> <pr>(?)</pr>, <pos>n.</pos>

@@ -608,7 +608,7 @@ or mass of ice resembling a frozen waterfall.</def>
 <hw>ice"house`</hw> <pos>n.</pos> <def>a building used for storing ice,
 especially one built partly below ground and insulated so as to preserve
 ice obtained during the winter from frozen lakes or rivers.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Icelander</ent><br/
 <hw>Ice"land*er</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A native, or one
@@ -1144,7 +1144,7 @@ used especially for a highly stylized and conventionalized
 representation of a holy person, rich in symbolism and used in
 devotional services in many of the eastern Orthodox churches, especially
 the Greek and Russian Orthodox Churches.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>a symbol, especially a symbol whose form suggests
 its meaning or the object it represents.</def><br/
@@ -1771,7 +1771,7 @@ expectations.</def><br/
 <p><sn>2.</sn> <def>One who holds the doctrine of idealism, in any
 sense. In senses 4 and 5 of <er>idealism</er>, opposed to
 <contr>realist</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Idealistic</ent><br/
 <hw>I*de`al*is"tic</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Of or
@@ -2010,7 +2010,7 @@ etc.</def> <mark>[Obs. or R.]</mark></p>
 to associate oneself in name, goals, or feelings; usually used with
 <ptcl>with</ptcl>; <as>as, he <ex>identified</ex> with the grief she
 felt at her father's death</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>An enlightened self-interest, which, when well understood, they
 tell us will <qex>identify</qex> with an interest more enlarged and
@@ -2355,7 +2355,7 @@ itself and not predictable as a combination of the meanings of the
 individual words, but sanctioned by usage; <as>as, an <ex>idiomatic</ex>
 expression</as>; less commonly, a single word used in a peculiar
 sense.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>It is not by means of rules that such <qex>idioms</qex> as the
 following are made current: <ldquo/I can <examp>make nothing</examp> of
@@ -2549,7 +2549,7 @@ classification of mentally retarded people, <ex>idiot</ex> designated a
 person whose adult level of intelligence was equivalent to that of a
 three-year old or younger; this corresponded with an I.Q. level of
 approximately 25 or less.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Life . . . is a tale<br/
 Told by an <qex>idiot</qex>, full of sound and fury,<br/
@@ -2806,7 +2806,7 @@ word <ldquo/Ido<rdquo/ means in the language itself
 Internaciona di la Delegitaro (Sistema Ido).<rdquo/</def> --
 <wordforms><wf>I"dism</wf> <pr>(#)</pr>, <pos>n.</pos> --
 <wf>I"dist</wf> <pr>(#)</pr>, <pos>n.</pos></wordforms><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Idocrase</ent><br/
 <hw>Id"o*crase</hw> <pr>(<icr/d"<osl/*kr<amac/s; 277)</pr>,
@@ -3324,7 +3324,7 @@ burn.</def><br/
 <p><ent>ignited</ent><br/
 <hw>ignited</hw> <pos>adj.</pos> <def>set afire or burning.</def><br/
 <syn><b>Syn. --</b> enkindled, kindled, lit, lighted.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>igniter</ent><br/
 <hw>igniter</hw> <pos>n.</pos> <sn>1.</sn> <def>a substance used to
@@ -3995,13 +3995,13 @@ person's surname and the title of his estate are the same; as,
 <xex>Grant of that ilk</xex>, i.e., <xex>Grant of Grant</xex>.</cd>
 <mark>[Scottish]</mark> <rj><au>Jamieson.</au></rj> <sd>(a)</sd> <cd>Of
 the same kind.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ilk</ent><br/
 <hw>Ilk</hw> <pr>(<icr/lk)</pr>, <pos>n.</pos> <def>Kind; class; sort;
 type; <as>as, him and his <ex>ilk</ex></as>; -- sometimes used to
 indicate disapproval when applied to people.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ilke</ent><br/
 <hw>Il"ke</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[See
@@ -4506,7 +4506,7 @@ improper means; <as>as, <ex>ill-gotten</ex> gains</as>.</def><br/
 <def>ill-natured; having a sour, disagreeable, or surly disposition.
 Opposite of <ant>good-natured</ant>.</def><br/
 <syn><b>Syn. --</b> crusty, curmudgeonly, gruff.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Illiberal</ent><br/
 <hw>Il*lib"er*al</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -4867,7 +4867,7 @@ as to be ugly; <as>as, an <ex>ill-shapen</ex> vase</as>.</def><br/
 <p><ent>ill-sorted</ent><br/
 <hw>ill-sorted</hw> <pos>adj.</pos> <def>not well matched.</def><br/
 <syn><b>Syn. --</b> incompatible, mismated, unsuited.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Ill-starred</ent><br/
 <hw>Ill"-starred`</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Fated to be
@@ -6453,7 +6453,7 @@ plot, as of a drama or work of fiction.</def><br/
 <p><sn>2.</sn> <def>A complicated and embarrassing state of things; a
 serious misunderstanding or disagreement, especially one that is
 bitter.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Wrestling to free itself from the baleful
 <qex>imbroglio</qex>.</q> <rj><qau>Carlyle.</qau></rj><br/
@@ -9588,7 +9588,7 @@ drive; urge; actuate; move.</syn><br/
 <hw>impelled</hw> <pos>adj.</pos> <def>motivated by an irresistible
 compulsion.</def><br/
 <syn><b>Syn. --</b> driven.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Impellent</ent><br/
 <hw>Im*pel"lent</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -10204,7 +10204,7 @@ nation, as by the acquirement of new, esp. distant, territory or
 dependencies, or by the closer union of parts more or less independent
 of each other for operations of war, copyright, internal commerce, etc.
 The practise of building or extending an empire.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><q>The tide of English opinion began to turn about 1870, and since
 then it has run with increasing force in the direction of what is called
@@ -10800,7 +10800,7 @@ quantity or effectiveness.</note><br/
 <as>as, the President's strong recommendation provided the
 <ex>impetus</ex> needed to pass the campaign reform bill</as>.</def>
 <rj><au>Buckle.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Gun.)</fld> <def>The altitude through which a heavy
 body must fall to acquire a velocity equal to that with which a ball is
@@ -12086,7 +12086,7 @@ friend to drive her daughter to school</as>.</cd> <sd>(c)</sd> <cd>to
 take unfair advantage of (a person, a friendship); <as>as, he
 <ex>imposed on</ex> his friendship with The Mayor to gain
 business</as>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Impose</ent><br/
 <hw>Im*pose"</hw>, <pos>n.</pos> <def>A command; injunction.</def>
@@ -12426,7 +12426,7 @@ inability to copulate, or beget children; also, sometimes, sterility;
 barrenness;</def> <specif>specifically, in males:</specif> <def>the
 inability to achieve or sustain a penile erection; erectile
 dysfunction.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>impregnated</ent><br/
 <hw>impregnated</hw> <pos>adj.</pos> <sn>1.</sn> <def>same as
@@ -12468,7 +12468,7 @@ ungovernable; violent.</def><br/
 unable to copulate; also, sometimes, sterile; barren;</def>
 <specif>specifically, in males:</specif> <def>unable to achieve or
 sustain a penile erection.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Impotent</ent><br/
 <hw>Im"po*tent</hw>, <pos>n.</pos> <def>One who is impotent.</def>
@@ -12488,7 +12488,7 @@ inclosure called a <xex>pound</xex>; hence, to hold in the custody of
 some authority such as police or a court; <as>as, to <ex>impound</ex>
 stray cattle; to <ex>impound</ex> an illegally parked car; to
 <ex>impound</ex> a document for safe keeping.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>But taken and <qex>impounded</qex> as a stray,<br/
 The king of Scots.</q> <rj><qau>Shak.</qau></rj><br/
@@ -14020,7 +14020,7 @@ extemporaneously.</def><br/
 <p><sn>2.</sn> <def>To bring about, arrange, do, or make, immediately or
 on short notice, without previous preparation and with no known
 precedent as a guide.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Charles attempted to <qex>improvise</qex> a peace.</q>
 <rj><qau>Motley.</qau></rj><br/
@@ -14173,7 +14173,7 @@ not + <ets>pudens</ets> ashamed, modest, p. pr. of <ets>pudere</ets> to
 feel shame: cf. F. <ets>impudent</ets>.]</ety> <sn>1.</sn> <def>Behaving
 boldly, with contempt or disregard for propriety in behavior toward
 others; unblushingly forward; impertinent; saucy.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>More than <qex>impudent</qex> sauciness.</q>
 <rj><qau>Shak.</qau></rj><br/
@@ -14298,7 +14298,7 @@ influence of appetite or passion; propension; incitement; <as>as, a man
 of good <ex>impulses</ex>; passion often gives a violent
 <ex>impulse</ex> to the will; to buy something on
 <ex>impulse</ex>.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>These were my natural <qex>impulses</qex> for the undertaking.</q>
 <rj><qau>Dryden.</qau></rj></p>
@@ -14874,7 +14874,7 @@ corners; twists and turns.</cd> <sd>(b)</sd> <cd>the peculiarities or
 technicalities (of a subject); intricacies; details; -- used with
 <ptcl>of</ptcl>; <as>as, he knew the <ex>ins and outs</ex> of the
 Washington power scene</as>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>All the <qex>ins and outs</qex> of this neighborhood.</q>
 <rj><qau>D. Jerrold.</qau></rj><br/
@@ -14981,7 +14981,7 @@ judgment, calculation, etc.</as></def> <note>The term
 to the truth, but not exactly, or has some basis for belief; however, it
 is sometimes used as a gentle euphemism for <sig>wrong</sig> even if the
 error is flagrant.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The expression is plainly <qex>inaccurate</qex>.</q> <rj><qau>Bp.
 Hurd.</qau></rj></p>
@@ -15019,7 +15019,7 @@ inertness.</def> <rj><au>Berkeley.</au></rj><br/
 boiling will <ex>inactivate</ex> most enzymes; acetylation of the
 antibiotic <ex>inactivated</ex> it</as>.</def><br/
 <syn><b>Syn. --</b> deactivate.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ To <ex>inactivate</ex> an enzyme or chemical usually
 renders it permanently inactive; to <ex>inactivate</ex> a machine (as by
@@ -15866,7 +15866,7 @@ the United States is inaugurated, the 20th of January in every year next
 after a year divisible by four. Prior to the adoption of the twentieth
 amendment to the Constitution of the United States (ratified February 6,
 1933) the date was the 4th of March.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Inaugurator</ent><br/
 <hw>In*au"gu*ra`tor</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One who
@@ -16170,7 +16170,7 @@ lamp</altname>, and <altname>glowlamp</altname>. This is one of the two
 most common sources of electric light, the other being the
 <contr>fluorescent light</contr>, <contr>fluorescent lamp</contr> or
 <contr>fluorescent bulb</contr>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Incanescent</ent><br/
 <hw>In`ca*nes"cent</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -17107,7 +17107,7 @@ degrees wherein marriage is prohibited by law;</def>
 <specif>broadly,</specif> <def>sexual relations between closely related
 persons, usually taken as first cousins or closer.</def>
 <rj><au>Shak.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Spiritual incest</b></col>. <fld>(Eccl. Law)</fld>
 <sd>(a)</sd> <cd>The crime of cohabitation committed between persons who
@@ -17368,7 +17368,7 @@ Montagu.</au> -- <def2><pos>n.</pos> <def>An inchoative verb. See
 of a battle in the Korean War (1950), in which United Nations forces
 made an amphibious landing at Inchon, a harbor on the west coast of
 Korea.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Inchpin</ent><br/
 <hw>Inch"pin</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Written also
@@ -17674,14 +17674,14 @@ manner.</def><br/
 substance;</def> <specif>specifically:</specif> <fld>(Med.)</fld>
 <def>the cutting action made during surgery to gain access to the body
 parts under the skin.</def> <rj><au>Milton.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>That which is produced by incising; the separation
 of the parts of any substance made by a cutting or pointed instrument; a
 cut; a gash;</def> <specif>specifically</specif> <fld>(Med.)</fld>
 <def>the cut in the skin made during surgery to gain access to the
 interior of the body.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>Separation or solution of viscid matter by
 medicines.</def> <mark>[Obs.]</mark><br/
@@ -18479,7 +18479,7 @@ forced.</def><br/
 <p><sn>2.</sn> <fld>(Physics)</fld> <def>Not capable of being reduced to
 the form of a liquid by pressure; -- said of any gas above its
 <er>critical temperature</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Physics)</fld> <def>That can note be confined in,
 or excluded from, vessels, like ordinary fluids, gases, etc.; -- said of
@@ -19225,7 +19225,7 @@ religious belief is an <ex>incompetent</ex> witness in a court of law or
 equity; <ex>incompetent</ex> evidence; a mentally defective person is
 <ex>incompetent</ex> to care for himself and requires a legal
 guardian.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Richard III. had a resolution, out of hatred to his brethren, to
 disable their issues, upon false and <qex>incompetent</qex> pretexts,
@@ -20533,7 +20533,7 @@ As it might come to seem the same in show.</q>
 
 <p><sn>2.</sn> <def>Formed into a corporation and registered with a
 government body as such; made a legal entity.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Incorporation</ent><br/
 <hw>In*cor`po*ra"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -21527,7 +21527,7 @@ period which elapses between exposure to the causes of an infectious
 disease and the attack resulting from it; the time during which an
 infective agent must grow in the body before producing overt symptoms of
 disease.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Incubative</ent><br/
 <hw>In"cu*ba*tive</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Of or pertaining
@@ -21547,14 +21547,14 @@ incubators have no provision for maintaining a special atmosphere, while
 in others, especially for anaerobic organisms and tissue culture, the
 moisture level and composition of the gases are also
 controlled.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Med.)</fld> <def>An apparatus consisting of
 enclosed chamber, for maintaining prematurely born babies in a favorable
 environment until able to thrive under normal conditions. The
 temperature and level of oxygen in the atmosphere may be
 controlled.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Incubatory</ent><br/
 <hw>In*cu"ba*to*ry</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Serving for
@@ -22225,7 +22225,7 @@ compound, <chform>C7H6N2</chform>, analogous to indole, having a benzene
 ring fused to a pyrazole ring; called also <altname>indazol</altname>
 and <altname>benzopyrazole</altname>. It can be produced from a diazo
 derivative of cinnamic acid.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Inde</ent><br/
 <hw>Inde</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Azure-colored; of a
@@ -23196,7 +23196,7 @@ to be cut or notched; to indent.</def> <rj><au>Heywood.</au></rj><br/
 <hw>indentured</hw> <pos>adj.</pos> <def>Bound by contract to work for
 another for a specified period of time.</def><br/
 <syn><b>Syn. --</b> apprenticed, articled, bound.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Independence</ent><br/
 <hw>In`de*pend"ence</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Cf. F.
@@ -23536,7 +23536,7 @@ devirginate.</def> <mark>[Obs.]</mark> <rj><au>Chapman.</au></rj><br/
 <p><sn>1.</sn> <def>That which points out; that which shows, indicates,
 manifests, or discloses; <as>as, the increasing unemployment rate is an
 <ex>index</ex> of how much the economy has slowed</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Tastes are the <qex>indexes</qex> of the different qualities of
 plants.</q> <rj><qau>Arbuthnot.</qau></rj><br/
@@ -23555,7 +23555,7 @@ and the like, in a book, usually giving the page on which a particular
 word or topic may be found; -- usually alphabetical in arrangement, and
 printed at the end of the volume. Typically found only in non-fiction
 books.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>A prologue indicating what follows.</def>
 <mark>[Obs.]</mark> <rj><au>Shak.</au></rj><br/
@@ -23860,12 +23860,12 @@ primitive variety of <spn>Zea Mays</spn> having variegated kernels on
 each cob, in distinction from the more commonly used <contr>yellow
 corn</contr>; it is often used as decoration at Thanksgiving time. See
 <er>Corn</er>, and <er>Maize</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ In modern American usage, the word <ex>corn</ex> when
 unmodified usually refers to yellow corn, and <ex>Indian corn</ex>
 refers to the variegated variety.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Indianeer</ent><br/
 <hw>In`di*an*eer"</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Naut.)</fld>
@@ -23901,7 +23901,7 @@ acids, enzymes, etc., it breaks down into sugar and indigo. It is the
 source of <cnvto>natural indigo</cnvto>. Chemically it is the
 3-glucoside of indole,
 <chname>H-indol-3-yl-<beta/-D-glucopyranoside</chname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Physiol. Chem.)</fld> <def>An indigo-forming
 substance, found in urine, and other animal fluids, and convertible into
@@ -23946,7 +23946,7 @@ From what point blows the weather.</q> <rj><qau>Cowper.</qau></rj><br/
 to point to as the proper remedies; <as>as, great prostration of
 strength <ex>indicates</ex> the use of stimulants</as>. Opposite of
 <ant>contraindicate</ant>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Mach.)</fld> <def>To investigate the condition or
 power of, as of steam engine, by means of an indicator.</def></p>
@@ -25587,7 +25587,7 @@ characteristic spectrum of two indigo blue lines; hence, its name. In
 appearance it resembles zinc, being white or lead gray, soft, malleable
 and easily fusible, but in its chemical relation it resembles aluminium
 or gallium (valence +3). Symbol In. Atomic weight, 114.82.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><-- p. 754 --></p>
 
@@ -25745,7 +25745,7 @@ the state of being individualized; individuation.</def><br/
 properties; to invest with individuality; to give distinctive character
 to; to make distinctive; to enable differentiation from others of
 similar type; -- of properties of things.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The peculiarities which <qex>individualize</qex> and distinguish
 the humor of Addison.</q> <rj><qau>N. Drake.</qau></rj><br/
@@ -26100,7 +26100,7 @@ putrefaction, and by fusion with caustic potash, and is present in human
 excrement, as well as in the intestinal canal of some herbivora. It is
 produced in rich growth media by the intestinal bacterium
 <spn>Escherichia coli</spn>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>indoleacetic acid</ent><br/
 <hw>in"dole*a*cet"ic ac"id</hw> <pr>(<icr/n"d<omac/l)</pr>,
@@ -26293,7 +26293,7 @@ in appearance, and obtained by the action of phenol on certain
 nitrogenous derivatives of quinone. Simple indophenol proper, the parent
 compound of the dye series, is a quinonimine derivative with the formula
 <chform>C12H9NO2</chform>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Indorsable</ent><br/
 <hw>In*dors"a*ble</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Capable of being
@@ -26549,7 +26549,7 @@ to ruin your reputation.</q> <rj><qau>Dryden.</qau></rj><br/
 <p><sn>4.</sn> <def>To bring on; to effect; to cause; <as>as, a fever
 <ex>induced</ex> by fatigue or exposure; anaphylactic shock
 <ex>induced</ex> by exposure to a allergen</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Sour things <qex>induces</qex> a contraction in the nerves.</q>
 <rj><qau>Bacon.</qau></rj><br/
@@ -27454,7 +27454,7 @@ heart.</def><br/
 suffix, indicating that those substances of whose names it is a part are
 <xex>basic</xex>, in their nature, i.e. contain a basic nitrogen
 group.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ All organic bases, and basic substances (especially
 nitrogenous substances), are systematically written with the termination
@@ -27468,14 +27468,14 @@ gelat<xex>in</xex>, amygdal<xex>in</xex>, etc. This rule has no
 application to those numerous commercial or popular names with the
 termination <xex>-ine</xex>; as, gasol<xex>ine</xex>,
 vasel<xex>ine</xex>, etc.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Organ. Chem.)</fld> <def>A suffix, formerly used to
 indicate <sig>hydrocarbons of the second degree of unsaturation</sig>;
 i. e., members of the acetyline series; <as>as, <ex>hexine</ex>,
 <ex>heptine</ex>, etc.,</as> but now superseded by the ending
 <altname>-yne</altname>, as in prop<xex>yne</xex>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Inearth</ent><br/
 <hw>In*earth"</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To inter.</def>
@@ -27652,7 +27652,7 @@ impracticable.</def> <mark>[R.]</mark> <rj><au>Bp. Hall.</au></rj><br/
 effect; ineffectual; futile; inefficient; useless; <as>as, an
 <ex>ineffective</ex> appeal; an <ex>ineffective</ex> herbal
 remedy</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The word of God, without the spirit, [is] a dead and
 <qex>ineffective</qex> letter.</q> <rj><qau>Jer. Taylor.</qau></rj><br/
@@ -27789,7 +27789,7 @@ efficient; not producing the effect intended or desired, or achieving
 the effect by unnecessary and excessive expenditure of resources;
 inefficacious; <as>as, <ex>inefficient</ex> means or measures;
 <ex>inefficient</ex> methods are too expensive</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Incapable of, or indisposed to, effective action;
 habitually slack or remiss; effecting little or nothing; <as>as,
@@ -28280,7 +28280,7 @@ in motion, and in the same straight line or direction, unless acted on
 by some external force; -- sometimes called <altname>vis
 inerti<ae/</altname>. The <ex>inertia</ex> of a body is proportional to
 its mass.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Inertness; indisposition to motion, exertion, or
 action; lack of energy; sluggishness.</def><br/
@@ -28391,7 +28391,7 @@ Brooke.</au></rj><br/
 
 <p><sn>2.</sn> <def>Not essential; not required to achieve a given
 purpose; unessential; unnecessary.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Inestimable</ent><br/
 <hw>In*es"ti*ma*ble</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -28943,7 +28943,7 @@ Of circuit <qex>inexpressible</qex> they stood.</q>
 <def>Breeches; trousers; ; underwear generally, especially women's; --
 now usually referred to as <altname>unmentionables</altname>.</def>
 <mark>[Colloq. or Slang]</mark> <rj><au>Ld. Lytton.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Inexpressibly</ent><br/
 <hw>In`ex*press"i*bly</hw>, <pos>adv.</pos> <def>In an inexpressible
@@ -29425,7 +29425,7 @@ poliomyelitis</altname>, <altname>poliomyelitis</altname> and
 and by the end of the twentieth century had been almost completely
 eradicated in developed countries by a widespread campaign of
 immunization.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Infantine</ent><br/
 <hw>In"fan*tine</hw> <pr>(?; 277)</pr>, <pos>a.</pos> <ety>[Cf. F.
@@ -30190,7 +30190,7 @@ not, and <er>Fertile</er>.]</ety> <def>Not fertile; not productive;
 barren; sterile; unable to propagate its kind; <as>as, an
 <ex>infertile</ex> soil</as>; an <ex>infertile</ex> hybrid; -- of living
 things and of soil or land.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Infertilely</ent><br/
 <hw>In*fer"tile*ly</hw>, <pos>adv.</pos> <def>In an infertile
@@ -30315,7 +30315,7 @@ See <er>Fidelity</er>.]</ety> <def>Not holding the faith; -- applied by
 Christians to one who does not believe in the inspiration of the
 Scriptures, and the supernatural origin of Christianity; used by Muslims
 to refer to those who do not believe in Islam.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The <qex>infidel</qex> writer is a great enemy to society.</q>
 <rj><qau>V. Knox.</qau></rj><br/
@@ -30325,7 +30325,7 @@ to refer to those who do not believe in Islam.</def><br/
 <hw>In"fi*del</hw>, <pos>n.</pos> <def>One who does not believe in the
 prevailing religious faith; a heathen; a freethinker; -- used especially
 by Christians and Muslims.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ <xex>Infidel</xex> is used by English writers to
 translate the equivalent word used Muslims in speaking of Christians and
@@ -30465,7 +30465,7 @@ sometimes used reflexively.</def> <rj><au>J. S. Mill.</au></rj><br/
 <p><sn>1.</sn> <def>The act or process of infiltrating, as of water into
 a porous substance, of a fluid into the cells of an organ or part of the
 body, or of persons into a hostile organization.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The substance which has entered the pores or
 cavities of a body.</def> <rj><au>Addison.</au></rj><br/
@@ -31055,7 +31055,7 @@ obstruction of the blood current, and growth of morbid tissue. It is
 manifested outwardly by redness and swelling, attended with tenderness,
 heat and pain. It may be caused by exposure to any number of injurious
 agents.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>Violent excitement; heat; passion; animosity;
 turbulence; <as>as, an <ex>inflammation</ex> of the mind, of the body
@@ -31185,7 +31185,7 @@ level of prices, usually caused by overissue of currency, and resulting
 in a reduced value of the currency. It is contrasted with
 <contr>deflation</contr>, and is when it occurs to a very high degree is
 called <er>hyperinflation</er>.</def> <mark>[U.S.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Inflationist</ent><br/
 <hw>In*fla"tion*ist</hw>, <pos>n.</pos> <def>One who favors an increased
@@ -31631,7 +31631,7 @@ caused by several forms of <causedby>RNA virus</causedby> which mutate
 readily and thereby render vaccines prepared against older forms
 ineffective, often requiring a new form of vaccine for each new
 outbreak.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Influx</ent><br/
 <hw>In"flux`</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -31868,7 +31868,7 @@ advice, whether communicated by others or obtained by personal study and
 investigation; any datum that reduces uncertainty about the state of any
 part of the world; intelligence; knowledge derived from reading,
 observation, or instruction.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Larger opportunities of <qex>information</qex>.</q>
 <rj><qau>Rogers.</qau></rj><br/
@@ -32224,7 +32224,7 @@ at its red end; -- said of rays having a longer wavelength (and thus
 less refrangible) than the extreme red rays, specifically those
 electromagnetic waves having a wavelength of between 700 nanometers and
 1 millimeter.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>relating to, using, or producing infrared
 radiation.</def><br/
@@ -32753,7 +32753,7 @@ minute size. Formerly, the term was applied to any microbe found in
 infusions of decaying organic material, but the term is now applied more
 specifically to one of the classes of the phylum
 <phylum>Ciliophora</phylum>, of ciliated protozoans.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <note><p><hand/ (From 1913 dictionary): They are found in all seas,
 lakes, ponds, and streams, as well as in infusions of organic matter
@@ -32784,7 +32784,7 @@ also called <altname>diatomaceous earth</altname>,
 <altname>kieselguhr</altname>, and <altname>diatomite</altname>. It is
 used in polishing powder, and in the manufacture of
 dynamite.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Infusorian</ent><br/
 <hw>In`fu*so"ri*an</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
@@ -32904,7 +32904,7 @@ reduplication; reiteration.</def> <rj><au>De Quincey.</au></rj><br/
 <p><ent>Ingena</ent><br/
 \'d8<hw>In*ge"na</hw> <pr>(<icr/n*g<emac/"n<adot/)</pr>, <pos>n.</pos>
 <fld>(Zool.)</fld> <def>The gorilla.</def> <mark>[Archaic]</mark> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ingender</ent><br/
 <hw>In*gen"der</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>See
@@ -33736,7 +33736,7 @@ attitudes, especially one that produces feelings of camaraderie,
 exclusivity, community, and solidarity.</def><br/
 <syn><b>Syn. --</b> clique, coterie, ingroup, inner circle, pack,
 camp.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Ingrowing</ent><br/
 <hw>In"grow`ing</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Growing or
@@ -33747,11 +33747,11 @@ appearing to grow into some other substance.</def><br/
 <hw>In"grown`</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Having grown or
 appearing to grow into some other substance, especially a fingernail or
 toenail growing into the adjacent flesh.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Ingrown toenail</b></col>, <cd>a toenail whose edges have
 becoming imbedded in the adjacent flesh.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ingrowth</ent><br/
 <hw>In"growth`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A growth or
@@ -34019,7 +34019,7 @@ inhabitant.</def> <mark>[R.]</mark> <rj><au>Derham.</au></rj><br/
 <hw>In*hal"ant</hw> <pr>(?)</pr>, <pos>n.</pos> <def>An apparatus also
 called an <altname>inhaler</altname> (which see); also, that which is to
 be inhaled, especially a medicine taken by inhalation.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Inhalation</ent><br/
 <hw>In`ha*la"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Cf. F.
@@ -34063,7 +34063,7 @@ substance, such as ether or chloroform, or an aerosol mist of a
 solution, for medicinal purposes; <as>as, he alway carried his
 <ex>inhaler</ex> around in his pocket in case he had asthmatic
 attack</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>A contrivance to filter, as air, in order to protect
 the lungs from inhaling damp or cold air, noxious gases, dust, etc.;
@@ -34207,7 +34207,7 @@ derive or acquire from ancestors, as mental or physical qualities,
 genes, or genetic traits; <as>as, he <ex>inherits</ex> a strong
 constitution, a tendency to disease, etc.; to <ex>inherit</ex>
 hemophilia</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Prince Harry is valiant; for the cold blood he did naturally
 <qex>inherit</qex> of his father he hath . . . manured . . . with good
@@ -35143,7 +35143,7 @@ humor into a tense situation.</def><br/
 conveniently injected; -- used of drug preparations, such as sterile
 lyophilize medicine in a serum-capped vial. Opposite of
 <ant>uninjectable</ant>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Requiring injection for administration; -- of drugs,
 especially those not active by oral administration. Opposite of
@@ -35186,7 +35186,7 @@ liquid fuel into the combustion chamber at an appropriate point in the
 piston cycle; in contrast to <contr>carburetion</contr>, in which an
 air-fuel mixture is drawn in by the downward stroke of the
 piston.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Injector</ent><br/
 <hw>In*ject"or</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>One
@@ -35349,7 +35349,7 @@ split </stype>; <stype>disabled, hors de combat, out of action </stype>;
 mutilated </stype>] <see>Also See: <er>broken</er>, <er>damaged</er>,
 <er>damaged</er>, <er>impaired</er>, <er>unsound</er>,
 <er>wronged</er>.</see><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>subjected to an injustice.</def><br/
 <syn><b>Syn. --</b> aggrieved.</syn><br/
@@ -36215,7 +36215,7 @@ a complete game;</as> -- often in the <pluf>pl.</pluf></def>
 <specif>Hence:</specif> <def>The turn or time of a person, or a party,
 in power; <as>as, the Whigs went out, and the Democrats had their
 <ex>innings</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <pluf>pl.</pluf> <def>Lands recovered from the sea.</def>
 <rj><au>Ainsworth.</au></rj><br/
@@ -36239,7 +36239,7 @@ incumbency.</def> <mark>[Obs.]</mark> <rj><au>Derham.</au></rj><br/
 <hw>Inn"keep`er</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One who keeps an
 inn; the proprietor or manager of an inn or hotel.</def><br/
 <syn><b>Syn. --</b> innholder.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Innocence</ent><br/
 <hw>In"no*cence</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.
@@ -36738,7 +36738,7 @@ person) by inserting infectious matter in the skin or flesh, especially
 as a means of inducing immunological resistance to that or related
 diseases; <as>as, to <ex>inoculate</ex> a person with the virus of
 smallpox, rabies, etc.</as> See <er>Vaccinate</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>Fig.: To introduce into the mind; -- used especially
 of harmful ideas or principles; to imbue; <as>as, to <ex>inoculate</ex>
@@ -36770,7 +36770,7 @@ inserting buds.</def><br/
 communicating a disease to a person in health, by inserting contagious
 matter in his skin or flesh, usually for the purpose of inducing
 immunity to the disease.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The use was formerly limited to the intentional
 communication of the smallpox, but is now extended to include any
@@ -36779,7 +36779,7 @@ of rabies by Pasteur. The organisms inoculated are usually an
 attentuated form of the disease-causing organism, which may multiply
 harmlessly in the body of the host, but induce immunity to the more
 virulent forms of the organism.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>Fig.: The communication of principles, especially
 false principles, to the mind.</def><br/
@@ -37147,7 +37147,7 @@ plants is the hexaphosphate of inositol, from which inositol may be
 manufactured; phytin is the calcium-magnesium salt of phytic acid. It is
 also a component of <partof>phosphatidylinositol</partof>.</def>
 <au>MI11</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Inoxidizable</ent><br/
 <hw>In*ox"idi`za*ble</hw> <pr>(?)</pr>, <pos>a.</pos> <fld>(Chem.)</fld>
@@ -38710,7 +38710,7 @@ writings.</as></def><br/
 passage in a composition, or a narrow strip of embroidered lace, muslin,
 or cambric; <as>as, there were numerous <ex>insertions</ex> and
 corrections to the first draft</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <fld>(Anat.)</fld> <def>The point or part by which a
 muscle or tendon is attached to the part to be moved; -- in
@@ -38927,7 +38927,7 @@ stock in publicly owned corporations based on the private information.
 The definition of <ex>insider</ex> for the purpose of securities law has
 changed in the late 29th century to become more inclusive, whereas it
 initially was applied only to officers of a corporation.</note><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Insidiate</ent><br/
 <hw>In*sid"i*ate</hw> <pr>(?)</pr>, <pos>v. t.</pos> <ety>[L.
@@ -39441,7 +39441,7 @@ pressure.</syn><br/
 
 <p><sn>2.</sn> <def>the quality of not being ignorable.</def><br/
 <syn><b>Syn. --</b> imperativeness, insistence.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Insistent</ent><br/
 <hw>In*sist"ent</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -40162,7 +40162,7 @@ supernatural influence; to fill with what animates, enlivens, or exalts;
 to communicate inspiration to; <as>as, to <ex>inspire</ex> a child with
 sentiments of virtue; to <ex>inspire</ex> a person to do extraordinary
 feats</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Erato, thy poet's mind <qex>inspire</qex>,<br/
 And fill his soul with thy celestial fire.</q>
@@ -40340,7 +40340,7 @@ Thou wast <qex>installed</qex> in that high degree.</q>
 <ex>installation</ex> of the air conditioner took half an
 hour</as>.</def><br/
 <syn><b>Syn. --</b> installing, setting up.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <specif>Hence:</specif> <def>the act of installing (a
 person) or giving possession of an office, rank, or order, with the
@@ -40359,7 +40359,7 @@ practical working, as in electric lighting, transmission of power, etc.;
 <as>as, our <ex>installation</ex> in Baton Rouge can produce ten
 thousand gallons a day; we should move our drying <ex>installation</ex>
 from building A to building B</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <fld>(Mil.)</fld> <def>The whole of a military base,
 post, camp, outpost, etc., constructed and operated for support of
@@ -40400,7 +40400,7 @@ portion of a debt payed back in any one payment; <as>as, the next
 <ex>installment</ex> is payment by parts at different times, the amounts
 and times being often definitely stipulated.</def>
 <rj><au>Bouvier.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>a part of a broadcast serial.</def>
 <wns>[wns=1]</wns><br/
@@ -40451,7 +40451,7 @@ into the form of a law, in the first <qex>instance</qex>.</q>
 illustrative case; something cited in proof or exemplification; a case
 occurring; an example; <as>as, we could find no <ex>instance</ex> of
 poisoning in the town within the past year</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Most remarkable <qex>instances</qex> of suffering.</q>
 <rj><qau>Atterbury.</qau></rj><br/
@@ -40560,7 +40560,7 @@ indicate the current month; as, the tenth of July
 <p><sn>1.</sn> <def>A point in time; a moment; a portion of time too
 short to be estimated; also, any particular moment; <as>as, the
 situation may change in an <ex>instant</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>There is scarce an <qex>instant</qex> between their flourishing
 and their not being.</q> <rj><qau>Hooker.</qau></rj><br/
@@ -41450,7 +41450,7 @@ contract, process, as a deed, contract, writ, etc.</def>
 <p><sn>4.</sn> <def>One who, or that which, is made a means, or is
 caused to serve a purpose; a medium, means, or agent; <as>as, their army
 was primarily an <ex>instrument</ex> of oppression</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Or useful serving man and <qex>instrument</qex>,<br/
 To any sovereign state.</q> <rj><qau>Shak.</qau></rj><br/
@@ -41933,7 +41933,7 @@ separated.</def><br/
 either electrical or thermal conduction; <as>as, fiberglass is used as
 thermal <ex>insulation</ex> in the walls and roofs of
 houses</as>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Insulator</ent><br/
 <hw>In"su*la`tor</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>One
@@ -41943,7 +41943,7 @@ who, or that which, insulates.</def><br/
 <p><sn>2.</sn> <fld>(Elec. & Thermotics)</fld> <def>A substance or
 object that insulates; a nonconductor; <as>as, polyurethane foam is a
 popular thermal <ex>insulator</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Insulite</ent><br/
 <hw>In"su*lite</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Elec.)</fld>
@@ -42233,7 +42233,7 @@ insurance; an insurer; an underwriter.</def> <mark>[Obs.]</mark>
 <hw>In*sur"ant</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The person insured,
 called also the <altname>insured</altname>.</def>
 <rj><au>Champness.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Insure</ent><br/
 <hw>In"sure</hw> <pr>(?)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p.
@@ -42702,7 +42702,7 @@ nonsegregated, unsegregated</stype>; <stype>interracial</stype>;
 <stype>mainstreamed</stype>] <see>Also See: <er>integrative</er>,
 <er>joint</er>, <er>united</er>.</see> Antonym:
 <ant>segregated</ant>.<br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>Resembling a living organism in organization or
 development.</def> [Narrower terms: <stype>organic</stype> (vs.
@@ -42712,13 +42712,13 @@ inorganic)]<br/
 
 <p><sn>5.</sn> <def>combined. Opposite of
 <ant>uncombined</ant>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>6.</sn> <def>having constituent parts mixed to form a single
 unit. Opposite of <ant>unmixed</ant>.</def> [Narrower terms:
 <stype>blended[2]</stype>]<br/
 <syn><b>Syn. --</b> amalgamated, intermingled, mixed.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>integrating</ent><br/
 <hw>integrating</hw> <pos>n.</pos> <def>the action of incorporating a
@@ -43195,7 +43195,7 @@ intelligent manner; with intelligence.</def><br/
 <hw>intelligentsia</hw> <pos>n.</pos> <def>an educated and
 intellectual{2} elite; intellectuals, collectively or considered as a
 class.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Intelligibility</ent><br/
 <hw>In*tel`li*gi*bil"i*ty</hw> <pr>(?)</pr>, <ety>[Cf. F.
@@ -45300,7 +45300,7 @@ to be; cf. LL. <ets>interesse</ets> usury. See
 <p><sn>1.</sn> <def>Excitement of feeling, whether pleasant or painful,
 accompanying special attention to some object; concern; a desire to
 learn more about a topic or engage often in an activity.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ <xex>Interest</xex> expresses mental excitement of
 various kinds and degrees. It may be intellectual, or sympathetic and
@@ -45434,7 +45434,7 @@ an <ex>interfacial</ex> angle</as>.</def><br/
 religious faiths; <as>as, an <ex>interfaith</ex> marriage;
 <ex>interfaith</ex> good will</as>.</def><br/
 <syn><b>Syn. --</b> interdenominational.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Interfascicular</ent><br/
 <hw>In`ter*fas*cic"u*lar</hw> <pr>(?)</pr>, <pos>a.</pos>
@@ -45462,13 +45462,13 @@ n.</pos> <conjf>Interfering</conjf>.]</vmorph> <ety>[OF.
 -- usually used with <ptcl>with</ptcl>; <as>as, <ex>interfering</ex>
 claims, or commands; workers in a crowded shop may <ex>interfere</ex>
 with each other's activity</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>To enter into, or take a part in, the concerns of
 others; to intermeddle; to interpose; -- used with <ptcl>in</ptcl> or
 <ptcl>with</ptcl>; <as>as, to <ex>interfere</ex> with the way I raise my
 children</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>To <qex>interfere</qex> with party disputes.</q>
 <rj><qau>Swift.</qau></rj><br/
@@ -45554,7 +45554,7 @@ interference.</def><br/
 displacements by means of the interference of two beams of light; --
 formerly also called also <altname>refractometer</altname>, but that
 word now has a different meaning.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Interflow</ent><br/
 <hw>In`ter*flow"</hw> <pr>(?)</pr>, <pos>v. i.</pos> <def>To flow
@@ -46667,7 +46667,7 @@ migration; interchange of dwelling place by migration.</def>
 boundless; endless; wearisomely protracted; <as>as,
 <ex>interminable</ex> space or duration; <ex>interminable</ex>
 sufferings; an <ex>interminable</ex> sermon</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>That wild <qex>interminable</qex> waste of waves.</q>
 <rj><qau>Grainger.</qau></rj></p>
@@ -46982,7 +46982,7 @@ one who has recently received the Doctorate and is practising under
 supervision of experienced physicians, as a continuation of the training
 process; a house physician; also called <altname>houseman</altname> in
 Britain.</def> <altsp>[Also spelled <asp>interne</asp>.]</altsp><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A person working as an apprentice to gain experience
 in an occupation; sometimes the position is paid a salary, and other
@@ -47208,7 +47208,7 @@ or advocates the doctrines of, the International.</def><br/
 <hw>internationalistic</hw> <pos>adj.</pos> <def>favoring cooperation
 among nations; -- of people and policies.</def><br/
 <syn><b>Syn. --</b> internationalist.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>internationality</ent><br/
 <hw>internationality</hw> <pos>n.</pos> <def>quality of being
@@ -47605,7 +47605,7 @@ together.</cd></cs><br/
 or process of penetrating between or within other substances; mutual
 penetration; also, the result of a process of interpenetration.</def>
 <rj><au>Milman.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Interpenetrative</ent><br/
 <hw>In`ter*pen"e*tra*tive</hw> <pr>(?)</pr>, <pos>a.</pos>
@@ -47647,7 +47647,7 @@ between or among; <as>as, to <ex>interplace</ex> a name</as>.</def>
 <hw>In`ter*plan"et*a*ry</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Between
 planets; <as>as, <ex>interplanetary</ex> spaces; <ex>interplanetary</ex>
 travel</as>.</def> <rj><au>Boyle.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Interplay</ent><br/
 <hw>In`ter*play`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Mutual action or
@@ -47739,7 +47739,7 @@ as of a series, according to the law of the series; to introduce, as a
 number or quantity, in a partial series, according to the law of that
 part of the series; to estimate a value at a point intermediate between
 points of knwon value. Compare <contr>extrapolate</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Interpolated</ent><br/
 <hw>In*ter"po*la`ted</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn>
@@ -48200,7 +48200,7 @@ the sentence with which it is connected is a question. It is used to
 express doubt, or to mark a query. Usually called a <altname>question
 mark</altname>; called also <altname>interrogation
 point</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ In works printed in the Spanish language this mark is
 not only placed at the end of an interrogative sentence, but is also
@@ -48986,7 +48986,7 @@ others; especially, of one or more states with the affairs of another;
 unwelcome by the state being intervened in, but some cases of mediation
 between states may be called <ex>intervention</ex>. Opposed to
 <contr>nonintervention</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Let us decide our quarrels at home, without the
 <qex>intervention</qex>, of any foreign power.</q> <rj><qau>Sir W.
@@ -49976,7 +49976,7 @@ stem.</def><br/
 cells, and in the protoplasm of some vegetable cells;
 <ex>intracellular</ex> enzymes</as>. Contrasted with
 <contr>extracellular</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Intracolic</ent><br/
 <hw>In`tra*col"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <fld>(Anat.)</fld>
@@ -50198,7 +50198,7 @@ transitu</ex></as>.</def><br/
 <hw>In`trans*mis"si*ble</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Not
 capable of being transmitted; <as>as, an <ex>intransmissable</ex>
 illness</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Intransmutability</ent><br/
 <hw>In`trans*mu`ta*bil"i*ty</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The
@@ -50275,7 +50275,7 @@ tropics.</def><br/
 <hw>In`tra*u"ter*ine</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Within the
 uterus or womb; <as>as, <ex>intrauterine</ex> hemorrhage; an
 <ex>intrauterine</ex> device</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>intrauterine device</ent><br/
 <hw>in`tra*u"ter*ine de*vice"</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A
@@ -50868,7 +50868,7 @@ insertion.</def><br/
 <p><sn>2.</sn> <specif>Specifically;</specif> <fld>(Zool.)</fld>
 <def>The insertion of the male copulatory organ into the female in the
 process of coitus.</def> <rj><au>South.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Four populations [of the vlei rat] varied in a number of
 parameters of copulatory behavior, such as latency to first mount,
@@ -51071,7 +51071,7 @@ own sensory and perceptual experiences. Contrasted with
 one's own feelings. Contrasted with
 <contr>extroverted</contr>.</def><br/
 <syn><b>Syn. --</b> introvert, introvertive.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>introvertish</ent><br/
 <hw>introvertish</hw> <pos>adj.</pos> <def>somewhat
@@ -51083,7 +51083,7 @@ introverted.</def><br/
 <hw>introvertive</hw> <pos>adj.</pos> <def>same as <er>introverted</er>,
 2.</def><br/
 <syn><b>Syn. --</b> introvert, introverted.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Intrude</ent><br/
 <hw>In*trude"</hw> <pr>(?)</pr>, <pos>v. i.</pos> <ety>[L.
@@ -51508,7 +51508,7 @@ and sugar, and replaces starch as the reserve food in Compositae. Called
 also <altname>dahlin</altname>, <altname>helenin</altname>,
 <altname>alantin</altname>, <altname>alant starch</altname>,
 etc.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Inuloid</ent><br/
 <hw>In"u*loid</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[<ets>Inul</ets>in +
@@ -51784,7 +51784,7 @@ assailant; an encroacher; an intruder.</def><br/
 <hw>invading</hw> <pos>adj.</pos> <def>same as
 <er>invasive</er>{1}.</def><br/
 <syn><b>Syn. --</b> incursive, invasive.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Invaginate</ent><br/
 <hw>In*vag"i*nate</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To insert as
@@ -51815,7 +51815,7 @@ to form a cavity; also, the cavity thus formed.</def><br/
 Embryology)</fld> <def>The inward movement of one part of the wall of a
 blastula, to form a gastrula; the process of gastrulation, in which
 layers of the ovum are differentiated.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ In <stype>embolic invagination</stype>, one half of the
 blastosphere is pushed in towards the other half, producing an embryonic
@@ -51900,7 +51900,7 @@ force.</def><br/
 <hw>invalidating</hw> <pos>adj.</pos> <def>tending to invalidate or
 prove false.</def><br/
 <syn><b>Syn. --</b> disconfirming.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Invalidation</ent><br/
 <hw>In*val`i*da"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The act of
@@ -52265,7 +52265,7 @@ printing.</as></def><br/
 construction; a device; <as>as, this fable was the <ex>invention</ex> of
 Esop; that falsehood was her own <ex>invention</ex>; she patented five
 <ex>inventions</ex>.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>We entered by the drawbridge, which has an <qex>invention</qex> to
 let one fall if not premonished.</q> <rj><qau>Evelyn.</qau></rj><br/
@@ -52322,7 +52322,7 @@ genius</as>.</def> <au>Dryden.</au> --
 <ets>inventeur</ets>.]</ety> <def>One who invents or finds out something
 new; a contriver; especially, one who invents mechanical devices, new
 drugs, new processes, or other useful objects or procedures.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Inventorial</ent><br/
 <hw>In`ven*to"ri*al</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Of or
@@ -53337,7 +53337,7 @@ view; out of sight;</def> <sd>(c)</sd> <def>Not perceptible due to lack
 of light;</def> <sd>(d)</sd> <def>Too small or too distant to be
 perceived; <as>as, people on the ground <ex>invisible</ex> at cruising
 altitude</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>To us <qex>invisible</qex>, or dimly seen<br/
 In these thy lowest works.</q> <rj><qau>Milton.</qau></rj><br/
@@ -54232,7 +54232,7 @@ and one of hydrogen.</cd></cs><br/
 binary compound of iodine, or one which may be regarded as binary, in
 which iodine has a valence of -1; <as>as, potassium
 <ex>iodide</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>iodinate</ent><br/
 <hw>iodinate</hw> <pos>v.</pos> <fld>(Chem.)</fld> <def>to cause to
@@ -54415,7 +54415,7 @@ a bright blue color and vitreous luster; cordierite. It is remarkable
 for its dichroism, and is also called <altname>dichroite</altname>. A
 variety called <stype>Caribbean iolite</stype> has a lighter blue
 color.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Io moth</ent><br/
 <hw>I"o moth`</hw> <pr>(?; 115)</pr>. <fld>(Zool.)</fld> <def>A large
@@ -54596,7 +54596,7 @@ p.</pos> <conjf>Ionized</conjf> <pr>(?)</pr>; <pos>p. pr. & vb. n.</pos>
 Chemistry)</fld> <def>To convert (an atom or molecule) into ions, e. g.
 by dissolving in water, by reaction with acid or alkali, or by
 interaction with ionizing radiation. See <er>ionization</er>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>ionized</ent><br/
 <hw>ionized</hw> <pos>adj.</pos> <def>converted totally or partly into
@@ -54631,7 +54631,7 @@ miles to about 250 miles above the earth's surface, but the height shows
 daily and seasonal variation, and the composition of the particles in
 the ionosphere is also affected by events such as solar
 flares.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Ioqua shell</ent><br/
 <hw>I"o*qua shell`</hw> <pr>(?)</pr>. <ety>[From the native name.]</ety>
@@ -54652,7 +54652,7 @@ corresponding with the English <it>i</it>.</def><br/
 <p><sn>2.</sn> <ety>[from iota being the smallest letter in the Greek
 alphabet.]</ety> <def>A very small quantity or degree; a jot; a
 particle.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>They never depart an <qex>iota</qex> from the authentic formulas
 of tyranny and usurpation.</q> <rj><qau>Burke.</qau></rj><br/
@@ -54807,7 +54807,7 @@ choleric.</def> <ldquo/<xex>Iracund</xex> people.<rdquo/
 <hw>I`ran"</hw> <pr>(<emac/`r<aum/n")</pr>, <pos>n.</pos> <ety>[Mod.
 Persian <ets>Ir<amac/n</ets>. Cf. <er>Aryan</er>.]</ety> <def>The native
 name of Persia, the name adopted by the modern nation of Iran.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Irani</ent><br/
 <hw>Irani</hw> <pos>n.</pos> <def>a native or inhabitant of
@@ -55027,7 +55027,7 @@ but harder, more brittle, and with a higher melting temperature
 (2410<deg/ C, versus platinum 1772<deg/ C). With the exception of
 osmium, it is the heaviest substance known, its specific gravity being
 22.4. Symbol Ir. Atomic weight 192.22.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ Iridium usually occurs as a native alloy with osmium
 (<xex>iridosmine</xex> or <xex>osmiridium</xex>), which may occur alone
@@ -55128,7 +55128,7 @@ aperture of a lens; it consists of a number of movable thin curved
 plates fastened at regular intervals around the inside of a ring, the
 positions of which are simultaneously adjusted by a single knob on the
 outside of the lens. It is used in cameras and microscopes.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Irised</ent><br/
 <hw>I"rised</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[See
@@ -55165,7 +55165,7 @@ their descendants.</def><br/
 <p><sn>2.</sn> <def>The language of the Irish; also called
 <altname>Irish Gaelic</altname> or the
 <altname>Hiberno-Celtic</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>An old game resembling backgammon.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -55500,7 +55500,7 @@ settle a dispute.</cd></cs><br/
 Sideroxylon</spn>, used largely by carpenters and shipbuilders; --
 called also <altname>ironwood</altname>. Also applied to other
 Australian eucalyptuses with a hard, solid bark</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ironbound</ent><br/
 <hw>I"ron*bound`</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn> <def>Bound
@@ -55534,7 +55534,7 @@ above water covered and protected by iron or steel usually in large
 plates closely joined and made sufficiently thick and strong to resist
 heavy shot. Modern naval vessels are made of steel throughout, and this
 term is only used in historical contexts.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ironclad</ent><br/
 <hw>I"ron*clad`</hw>, <pos>a.</pos> <sn>1.</sn> <def>having an outer
@@ -55828,7 +55828,7 @@ sword cuts; also, a species of <gen>Galeopsis</gen>.</def><br/
 <as>as, <ex>irony</ex> chains; <ex>irony</ex> particles</as>; -- In this
 sense <altname>iron</altname> is the more common term.</def>
 <mark>[R.]</mark> <rj><au>Woodward.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Resembling iron in taste, hardness, or other
 physical property.</def><br/
@@ -55977,7 +55977,7 @@ shine.</def><br/
 <p><sn>1.</sn> <def>Act of irradiating, or state of being irradiated;
 <as>as, <ex>irradiation</ex> of foods with X-rays can preserve their
 freshness by killing the bacteria that cause spoilage </as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Illumination; irradiance; brilliancy.</def>
 <rj><au>Sir W. Scott.</au></rj><br/
@@ -56015,7 +56015,7 @@ t.</pos> <def>To root deeply.</def> <mark>[R.]</mark><br/
 clearly contrary to reason; easily disproved by reasoning; absurd; -- of
 assertions and beliefs.</def> <specif>Hence, of actions:</specif>
 <def>foolish; unreasonable.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>It seemed utterly <qex>irrational</qex> any longer to maintain
 it.</q> <rj><qau>I. Taylor.</qau></rj><br/
@@ -56756,7 +56756,7 @@ separable into component parts.</def><br/
 <cd>nebul<ae/ of a cloudlike appearance, which have not yet been
 resolved by the telescope into stars, and are often distant galaxies.
 See <er>galaxy</er>{2}.</cd></cs> <rj><au>Sir W. Herschel.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Irresolvableness</ent><br/
 <hw>Ir`re*solv"a*ble*ness</hw>, <pos>n.</pos> <def>The quality or state
@@ -56955,7 +56955,7 @@ state or quality of being irreversible; irreversibleness.</def><br/
 being made to run backward; <as>as, an <ex>irreversible</ex> engine; an
 <ex>irreversible</ex> process; an <ex>irreversible</ex>
 reaction</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Incapable of being reversed, recalled, repealed, or
 annulled; <as>as, an <ex>irreversible</ex> sentence or
@@ -57303,12 +57303,12 @@ annoyance.</def><br/
 <syn><b>Syn. --</b> annoying, galling, chafing, nettlesome, pesky,
 pestiferous, pestilent, plaguy, plaguey, teasing, vexatious,
 vexing.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>causing irritation of living tissue; -- used of
 physical stimuli.</def><br/
 <syn><b>Syn. --</b> irritant, irritative.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>causing pain or physical discomfort; <as>as, an
 <ex>irritating</ex> burr under his stocking</as>.</def><br/
@@ -58401,7 +58401,7 @@ cf. <er>Insulate</er>.]</ety><br/
 or alone; to insulate; to separate from others; <as>as, to
 <ex>isolate</ex> an infected person from others; to <ex>isolate</ex> the
 troublemakers in a classroom</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Short <qex>isolated</qex> sentences were the mode in which ancient
 wisdom delighted to convey its precepts.</q> <rj><qau>Bp.
@@ -58416,7 +58416,7 @@ Warburton.</qau></rj><br/
 all foreign substances; to make pure; to obtain in a free state; <as>as,
 to <ex>isolate</ex> the desired product from a reaction
 mixture</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <fld>(Microbiol.)</fld> <def>To obtain a culture of a
 microorganism in pure form (from a complex mixture); <as>as, to
@@ -58508,7 +58508,7 @@ series</as>.</def><br/
 which is isomeric with another body or compound; a compound having the
 same chemical composition as another compound; a member of an isomeric
 series.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ An isomer may be a <altname>structural isomer</altname>,
 in which some of the atoms are bonded to different atoms (as in
@@ -58527,7 +58527,7 @@ homologous or corresponding part or segment.</def><br/
 
 <p><sn>2.</sn> <fld>(Chem.)</fld> <def>same as <er>Isomer</er>.</def>
 <mark>[archaic]</mark> <br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>isomeric</ent><br/
 <hw>i`so*mer"ic</hw> <pr>(<imac/`s<osl/*m<ecr/r"<icr/k)</pr>,
@@ -58579,7 +58579,7 @@ different, as in their action on polarized light, as dextro- and
 l<ae/vo-tartaric acids, or the sugars galactose and glucose. In such
 compounds there is usually at least one unsymmetrical carbon atom and
 typically more than one. See <er>Unsymmetrical</er>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Isomeromorphism</ent><br/
 <hw>I`so*mer`o*mor"phism</hw> <pr>(?)</pr>, <pos>n.</pos>
@@ -58833,7 +58833,7 @@ hydrocarbon (<chform>C5H8</chform>), obtained by the distillation of
 caoutchouc or gutta-percha, and used to make synthetic rubber by
 polymerization. In organic chemistry, it is viewed conceptually as the
 building block of the terpene series of hydrocarbons.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Isopycnic</ent><br/
 <hw>I`so*pyc"nic</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[<ets>Iso-</ets>
@@ -59218,7 +59218,7 @@ The <qex>issue</qex> of the exploit.</q> <rj><qau>Shak.</qau></rj><br/
 parties take affirmative and negative positions; a presentation of
 alternatives between which to choose or decide; a point of contention; a
 matter in controversy.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>10.</sn> <fld>(Law)</fld> <def>In pleading, a single material
 point of law or fact depending in the suit, which, being affirmed on the
@@ -59775,7 +59775,7 @@ nitr<ex>ous</ex> acid, etc.</as></def><br/
 part of the Kamchatka peninsula; called also
 <altname>Kamchadal</altname> and
 <altname>Kamtschadal</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The language of the Itelmen people.</def><br/
 [<source>PJC</source>]</p>
@@ -59793,7 +59793,7 @@ part of the Kamchatka peninsula; called also
 <p><sn>1.</sn> <def>An article; a separate particular in an account;
 <as>as, the <ex>items</ex> in a bill; he picked up four <ex>items</ex>
 at the drug store</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A hint; an innuendo.</def> <mark>[Obs.]</mark><br/
 [<source>1913 Webster</source>]</p>
@@ -59834,7 +59834,7 @@ considered by their class.</def><br/
 items, or by particulars; to list each item in a collection under
 discussion; <as>as, to <ex>itemize</ex> the cost of a
 railroad</as>.</def> <mark>[Local, U. S.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Iter</ent><br/
 \'d8<hw>I"ter</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L. See

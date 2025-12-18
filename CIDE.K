@@ -77,7 +77,7 @@ to Abraham when he was constructing the Kaaba, by the Angel Gabriel. The
 Kaaba itself predates Mohammed, having been a pantheon which contained
 Arab idols, which were destroyed by Mohammed.</def> <altsp>[Written also
 <asp>caaba</asp>, <asp>kaabeh</asp> and <asp>kaabah</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Kaama</ent><br/
 <hw>Kaa"ma</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld> <def>The
@@ -219,7 +219,7 @@ parts, shoulders, and sides of the head, golden yellow, and the top of
 the head and upper part of the back brown. Called also
 <altname>proboscis monkey</altname>. It is now an endangered
 species.</def> <altsp>[Written also <asp>kaha</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Kail</ent><br/
 <hw>Kail</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <fld>(Bot.)</fld>
@@ -639,7 +639,7 @@ older spelling <ets>Kamtschatka</ets> for Kamchatka.]</ety>
 <fld>(Ethnol.)</fld> <def>An aboriginal tribe inhabiting the southern
 part of the Kamchatka peninsula; called also
 <altname>Kamchadals</altname> and <altname>Itelmen</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Kan</ent><br/
 <hw>Kan</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To know; to ken.</def>
@@ -2059,7 +2059,7 @@ receive the end of the strap.</def><br/
 is a good <ex>keeper</ex></as>.</def> <specif>Hence:</specif>
 <def>Anything perishable that remains in good condition longer than
 usual.</def> <rj><au> Downing.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <def>An iron bar that is placed on the poles of a
 horseshoe magnet, and held in place there by the magnetic force, to
@@ -2110,7 +2110,7 @@ cattle have good <ex>keeping</ex></as>.</def><br/
 these subjects are in <ex>keeping</ex> with each other; his levity is
 not in <ex>keeping</ex> with the seriousness of the
 occasion</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <fld>(Paint.)</fld> <def>Harmony or correspondence
 between the different parts of a work of art; <as>as, the foreground of
@@ -2741,7 +2741,7 @@ composition varies, but it usually has a high percentage of cystine,
 which stabilizes and insolubilizes the protein by forming intrachain
 linkages. A softer form of keratin is present in the epidermis and
 whalebone. Called also <altname>epidermose</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Keratitis</ent><br/
 \'d8<hw>Ker`a*ti"tis</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL., fr. Gr.
@@ -3091,7 +3091,7 @@ petroleum. It consists chiefly of several hydrocarbons of the methane
 series, having from 10 to 16 carbon atoms in each molecule, and having a
 higher boiling point (175 - 325<deg/ C) than gasoline or the petroleum
 ethers, and a lower boiling point than the oils.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Kerse</ent><br/
 <ent>Kers</ent><br/
@@ -3405,7 +3405,7 @@ organ, an accordion, a computer keyboard, or of a typewriter.</as> The
 keys may operate parts of the instrument by a mechanical action, as on a
 piano, or by closing an electrical circuit, as on a computer keyboard.
 See also senses 12 and 13.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>A position or condition which affords entrance,
 control, pr possession, etc.; <as>as, the <ex>key</ex> of a line of
@@ -3642,7 +3642,7 @@ through government spending. Keynes's book <ldquo/The General Theory of
 Employment, Interest, and Money<rdquo/ (Macmillan, 1936) had a strong
 influence on views of the government's role in the economy through the
 1970's.</def> <wns>[wns=1]</wns><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A believer in the theories of
 Keynesianism.</def><br/
@@ -3655,7 +3655,7 @@ and politico-economic policies of British economist <person>John Maynard
 especially in reference to their advocacy of governmental action to
 maintain low unemployment through government spending. See
 <er>Keynes</er>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Keynote</ent><br/
 <hw>Key"note`</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -3917,7 +3917,7 @@ recesses of carved stonework to intensify the shadows.</def></p>
 <p><cs><col><b>To put the kibosh on</b></col>, <cd>to dispose of; to
 squelch; to terminate; put an end to; to do for.</cd>
 <mark>[Slang]</mark></cs><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Kiby</ent><br/
 <hw>Kib"y</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Affected with
@@ -3966,7 +3966,7 @@ bucket</b></col>, <cd>to lose one's life; to die.</cd> <mark>[Colloq. &
 Low]</mark> -- <col><b>To kick oneself</b></col>, <cd>to experience
 strong regret; <as>as, he <ex>kicked himself</ex> for not investing in
 the stock market in 1995</as>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Kick</ent><br/
 <hw>Kick</hw>, <pos>v. i.</pos> <sn>1.</sn> <def>To thrust out the foot
@@ -4110,7 +4110,7 @@ starting time, offset.</syn><br/
 the football from the center of the field to start a football game or to
 resume it after a score; <as>as, they <ex>kicked off</ex> at two
 o'clock</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>kick off</ent><br/
 <hw>kick` off"</hw> <pos>v. t.</pos> <def>to begin; to commence; <as>as,
@@ -4377,7 +4377,7 @@ periodically discharged.</note><br/
 
 <p><sn>2.</sn> <def>Habit; disposition; sort; kind; <as>as, a man of a
 different <ex>kidney</ex></as>.</def> <rj><au>Shak.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>There are in later times other decrees, made by popes of another
 <qex>kidney</qex>.</q> <rj><qau>Barrow.</qau></rj><br/
@@ -4424,7 +4424,7 @@ stop the flow of blood from wounds; lady's-fingers.</cd></cs></p>
 kidney; reniform; <as>as, a <ex>kidney-shaped</ex> leaf; a
 <ex>kidney-shaped</ex> swimming pool</as>.</def>
 <rj><au>Gray.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Kidneywort</ent><br/
 <hw>Kid"ney*wort`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Bot.)</fld>
@@ -4579,7 +4579,7 @@ chances; to <ex>kill</ex> the sale of a book.</as></def> <ldquo/To
 <as>as, in seamen's language, a shower of rain <ex>kills</ex> the wind;
 new sound insultation <ex>killed</ex> the loud noises from
 outside</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Be comforted, good madam; the great rage,<br/
 You see, is <qex>killed</qex> in him.</q> <rj><qau>Shak.</qau></rj><br/
@@ -4899,7 +4899,7 @@ castle, cause, Prov. E. <ets>kilter</ets> tool, instrument. Cf.
 U. S. Used chiefly in the phrase <ecol><b>out of kilter</b></ecol>,
 meaning out of order or irregular in some manner.</def> <altsp>[Also
 spelled <asp>kelter</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Kilting</ent><br/
 <hw>Kilt"ing</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Dressmaking)</fld>
@@ -4940,7 +4940,7 @@ with a broad sash called an <er>obi</er>, having a large bow in the
 back. At present (1998), most Japanese wear it only at home or on
 ceremonial occasions, western-style clothing being more common in the
 workplace.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A similar gown worn as a dressing gown by women of
 Western nations.</def><br/
@@ -5603,7 +5603,7 @@ machine and phonograph in which sounds appropriate to the scene are
 automatically uttered by the latter instrument. It has been superseded
 by recording techniques allowing the sounds to be recorded directly on
 the motion-picture film.</def> <mark>[obsolescent]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>kinetophone</ent><br/
 <hw>ki*ne"to*phone</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[See
@@ -5612,7 +5612,7 @@ kinetoscope and a phonograph synchronized so as to reproduce a scene and
 its accompanying sounds. It has been superseded by recording techniques
 allowing the sounds to be recorded directly on the motion-picture
 film.</def> <mark>[obsolescent]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Kinetoscope</ent><br/
 <hw>Ki*ne"to*scope</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Originally a
@@ -6011,7 +6011,7 @@ leading or ruling characteristics; a principal division; a department;
 division of life into five <ex>kingdoms</ex> is widely used for
 classification.</def> <ldquo/The animal and vegetable
 <xex>kingdoms</xex>.<rdquo/ <rj><qau>Locke.</qau></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Animal kingdom</b></col>. <cd>See under
 <er>Animal</er>.</cd> -- <col><b>Kingdom of God</b></col>. <sd>(a)</sd>
@@ -6838,13 +6838,13 @@ box which may be carried conveniently; a working outfit, as of a
 workman, a soldier, and the like; <as>as, a plumber's <ex>kit</ex>; a
 doctor's <ex>kit</ex>; a cosmetic <ex>kit</ex>; a first-aid
 <ex>kit</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>6.</sn> <def>A group of separate parts, things, or individuals;
 -- used with <xex>whole</xex>, and generally contemptuously; <as>as, the
 whole <ex>kit</ex> of them; the whole <ex>kit</ex> and
 kaboodle</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>kitambilla</ent><br/
 <hw>kitambilla</hw> <pos>n.</pos> <sn>1.</sn> <def>A small shrubby spiny
@@ -7187,7 +7187,7 @@ also, a pet name or calling name for the cat.</def><br/
 the expenses of the table;</def> <specif>by extension,</specif> <def>any
 pool of money aggregated from small contributions.</def> <rj><au>R. F.
 Foster.</au></rj><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Kittysol</ent><br/
 <hw>Kit*ty*sol"</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Sp.
@@ -7289,7 +7289,7 @@ of soft absorbent tissue paper (usually two or more thin layers) used as
 a disposable handkerchief; -- still a current trademark, but often used
 generically.</def> <mark>[Trademark]</mark> <br/
 <syn><b>Syn. --</b> tissue.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Kleptomania</ent><br/
 <hw>Klep`to*ma"ni*a</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -7410,7 +7410,7 @@ toy; a plaything; a knickknack.</def><br/
 specific task; skill; aptitude; facility; dexterity; -- often used with
 <ptcl>for</ptcl>; <as>as, a <ex>knack</ex> for playing the
 guitar</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The fellow . . . has not the <qex>knack</qex> with his shears.</q>
 <rj><qau>B. Jonson.</qau></rj><br/
@@ -7577,7 +7577,7 @@ case of canvas, leather, nylon, or other sturdy fabric, fitted with
 straps, for carrying on the back the food, clothing, or other supplies
 for a soldier or a traveler; <as>as, to hike up the mountain with lunch
 in a <ex>knapsack</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>And each one fills his <qex>knapsack</qex> or his scrip<br/
 With some rare thing that on the field is found.</q>
@@ -8046,7 +8046,7 @@ death signal; a passing bell;</def> <specif>hence,</specif>
 <mark>(figuratively)</mark>, <def>a warning or harbinger of, or a sound
 indicating, the passing away of anything; -- also called <altname>death
 knell</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The dead man's <qex>knell</qex><br/
 Is there scarce asked for who.</q> <rj><qau>Shak.</qau></rj><br/
@@ -8141,7 +8141,7 @@ knickerbockers.</syn><br/
 <hw>Knick"knack`</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[See
 <er>Knack</er>.]</ety> <def>A trifle or toy; a bawble; a gewgaw; a
 tchotchke.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Knickknackatory</ent><br/
 <hw>Knick"knack`a*to*ry</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A
@@ -8477,7 +8477,7 @@ Templars</plw> <pr>(<?/)</pr>.</plu> <def>See <er>Commandery</er>,
 Jewish Cookery)</fld> <def>A fried, or sometimes baked, turnover made
 from a round or square sheet of dough containing a filling, usually of
 meat or potatoes.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Knit</ent><br/
 <hw>Knit</hw> <pr>(n<icr/t)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. &
@@ -8900,7 +8900,7 @@ knock down</ex> an assailant</as>.</def><br/
 <p><sn>2.</sn> <def>To assign to a bidder at an auction, by a blow or
 knock of the auctioneer's hammer; to sell at an auction; <as>as, the
 vase was <ex>knocked down</ex> at two thousand dollars</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>To take apart; to disassemble; <as>as, to <ex>knock
 down</ex> a rifle for cleaning</as>.</def><br/
@@ -8959,7 +8959,7 @@ metaphorically of fierce contests; <as>as, a
 competition for the browser market</as>.</def><br/
 <syn><b>Syn. --</b> ferocious, fierce, knockdown-dragout,
 tearing.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>knocked-out</ent><br/
 <hw>knocked-out</hw> <pos>adj.</pos> <def>damaged; -- not used of
@@ -9734,7 +9734,7 @@ superior knowledge on many subjects; a wiseacre; a know-all; -- usually
 ironical.</def> <mark>[Colloq. & pejorative]</mark> <note>the use of
 this term implies that the speaker disapproves of this behavior, and may
 think that it is unjustified</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Knowleche</ent><br/
 <hw>Knowl"eche</hw> <pr>(?)</pr>, <pos>n. & v.</pos> <mark>[Obs.]</mark>
@@ -10083,7 +10083,7 @@ female carries her young on the back of her neck. Called also
 <altname>native bear</altname>, and <altname>native sloth</altname>. The
 <ex>koala</ex> lives almost all of its life in trees, moves sluggishly
 like a sloth, and eats eucalyptus leaves almost exclusively.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Koba</ent><br/
 <ent>Kob</ent><br/
@@ -10137,7 +10137,7 @@ negatives is made upon a continuous roll of sensitized film; --
 originally a trademark name of the Eastman Kodak Company, but from early
 1900's through the 1930's it was popularly applied to almost any hand
 camera.</def> <mark>[Trademark]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A photograph taken with a kodak.</def><br/
 [<source>Webster 1913 Suppl.</source>]</p>
@@ -10180,7 +10180,7 @@ comprising the American mountain mint, synonymous with
 <gen>Pycnanthemum</gen>.</def><br/
 <syn><b>Syn. --</b> Pycnanthemum, genus <gen>Pycnanthemum</gen>, genus
 <gen>Koellia</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Koff</ent><br/
 <hw>Koff</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[D.
@@ -10922,7 +10922,7 @@ breech-loading steel cannon manufactured at the works of Friedrich
 are made up of several concentric cylinders; those of a smaller size are
 forged solid.</def> <mark>[obsolescent]</mark>
 <rj><au>Knight.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Kruppize</ent><br/
 <hw>Krupp"ize</hw> <pr>(?)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. &
@@ -11028,7 +11028,7 @@ with the goal of continuing segregation. The signature activity of the
 Klan was the burning of a cross, either at rallies of Klansmen, or on
 the property of African-Americans which they hoped to
 intimidate.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Kulan</ent><br/
 <hw>Ku"lan</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld> <def>See
@@ -11106,7 +11106,7 @@ half-life of 4-5 seconds, isotope 259 with a half-life of 3-4 seconds,
 and isotope 258 with a shorter half-life.</def><br/
 <syn><b>Syn. --</b> rutherfordium, Rf, Ku, unnilquadium, Unq, element
 104, atomic number 104.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>kurchi</ent><br/
 <ent>kurchee</ent><br/
@@ -11125,7 +11125,7 @@ referred to as Kurdistan, spread over an area including adjoining parts
 of Turkey, Iran, Iraq, Armenia, Azerbaijan, and Syria. The people of
 this region speak Kurdish and are mostly Moslem.</def> <altsp>[Written
 also <asp>Koord</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Kurdish</ent><br/
 <hw>Kurd"ish</hw>, <pos>prop. a.</pos> <def>Of or pertaining to the

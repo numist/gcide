@@ -787,7 +787,7 @@ k<adot/`b<osl/`sh<ocir/N")</pr>, <pos>n.</pos> <ety>[F.]</ety>
 <fld>(Jewelry)</fld> <def>A stone of convex form, highly polished, but
 not faceted; also, the style of cutting itself. Such stones are said to
 be cut <xex>en cabochon</xex>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>cabochon</ent><br/
 \'d8<hw>ca`bo`chon"</hw> <pr>(k<acr/`b<ucr/*sh<aum/n"; Fr.
@@ -812,7 +812,7 @@ family.</syn><br/
 the phrase <col><b>the whole caboodle</b></col> or <col><b>the whole kit
 and caboodle</b></col>.</def> <mark>[Slang, U.S.]</mark>
 <rj><au>Bartlett.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Caboose</ent><br/
 <hw>Ca*boose"</hw> <pr>(k<adot/*b<oomac/s")</pr>, <pos>n.</pos>
@@ -829,7 +829,7 @@ house on deck, where the cooking is done; -- commonly called the
 construction trains as travelling quarters for brakemen, workmen, etc.;
 a tool car. It usually is the last car of the train.</def> <mark>[U.
 S.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cabotage</ent><br/
 <hw>Cab"o*tage</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.
@@ -1447,7 +1447,7 @@ am<ets>ine</ets>.]</ety> <fld>(Chem.)</fld> <def>A sirupy, nontoxic
 ptomaine, <chform>H2N.(CH2)5.NH2</chform> (chemically
 <altname>pentamethylene diamine</altname>), formed in putrefaction of
 flesh, etc.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Cadaverous</ent><br/
 <hw>Ca*dav"er*ous</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -1866,7 +1866,7 @@ called <ex>Cadmean</ex> letters.</def><br/
 victors as much as the vanquished; probably referring to the battle in
 which the soldiers who sprang from the dragon's teeth sown by Cadmus
 slew each other. Similar to a <er>Pyhrric victory</er>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cadmia</ent><br/
 <hw>Cad"mi*a</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L. <ets>cadmia</ets>
@@ -2419,7 +2419,7 @@ to imply that the joint effort is unethical, shady, questionable, or
 illegal; <as>as, a shill in <ex>cahoots</ex> with a pickpocket, to serve
 as a distraction</as>.</def> <mark>[Slang, southwestern U. S.]</mark>
 <rj><au>Bartlett.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Caimacam</ent><br/
 \'d8<hw>Cai`ma*cam"</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Turk.]</ety>
@@ -2484,7 +2484,7 @@ capital <isa>city</isa> of <country>Egypt</country>. It is the largest
 city in Africa. Population (2000) = 7,010,000.</def><br/
 <syn><b>Syn. --</b> El Qahira, Egyptian capital, capital of
 Egypt.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cairngormstone</ent><br/
 <ent>cairngorm</ent><br/
@@ -2545,7 +2545,7 @@ divers. It is also called <altname>the bends</altname> and
 by a slow return to normal pressure, or by using a breathing mixture of
 oxygen combined with a gas having low solubility in water, such as
 helium.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Caitiff</ent><br/
 <hw>Cai"tiff</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[OE.
@@ -2643,7 +2643,7 @@ words used in cajoling; flattery.</def> <ldquo/Infamous
 <er>Acadian</er>.]</ety> <fld>(Ethnol.)</fld> <def>In Louisiana, a
 person reputed to be Acadian French descent. Also used attributively, as
 in <ex>Cajun</ex> cooking.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Cajuput</ent><br/
 <hw>Caj"u*put</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Of Malayan origin;
@@ -3279,7 +3279,7 @@ vitamin that prevents rickets. It is an unsaturated alcohol
 oils. It is used as a dietary supplement in milk.</def><br/
 <syn><b>Syn. --</b> vitamin D, ergocalciferol, cholecarciferol,
 D.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>calciferous</ent><br/
 <hw>cal*cif"er*ous</hw> <pr>(k<acr/l*s<icr/f"<etil/r*<ucr/s)</pr>,
@@ -3506,7 +3506,7 @@ the incandescence of a stick or ball of lime in the flame of a
 combination of oxygen and hydrogen gases, or of oxygen and coal gas; --
 called also <altname>Drummond light</altname> and <altname>lime
 light</altname>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Calcivorous</ent><br/
 <hw>Cal*civ"o*rous</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -5619,7 +5619,7 @@ supposed to give rise to heat in the animal body by oxidation.</def><br/
 or developed by some mechanical or chemical process, as friction,
 chemical combination, combustion, etc. For combustion processes, a
 <styp><er>bomb calorimeter</er></styp> may be used.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Engineering)</fld> <def>An apparatus for measuring
 the proportion of unevaporated water contained in steam.</def><br/
@@ -6592,7 +6592,7 @@ akin to F. <ets>cam<eacute/e</ets>, <ets>cama<ium/eu</ets>, Sp.
 <ets>camafeo</ets>, LL. <ets>camaeus</ets>, <ets>camahutus</ets>; of
 unknown origin.]</ety> <def>A carving in relief, esp. one on a small
 scale used as a jewel for personal adornment, or like.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ Most cameos are carved in a material which has layers of
 different colors, such stones as the onyx and sardonyx, and various
@@ -6980,7 +6980,7 @@ convincing voters to vote for the candidate. It usually consists of one
 or more methods of contacting voters including advertising, distribution
 or mailing of printed leaflets or letters; speeches, interviews with
 news media, and door-to-door visits with potential voters.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <specif>Hence:</specif> <def>Any coordinated effort to
 contact potential supporters or customers and solicit their support or
@@ -7253,7 +7253,7 @@ from <gen>Dryobalanops</gen> is dextrorotatory; the levoratatory form is
 obtainable from other species of plants, and the racemic mixture may be
 obtained by reduction of camphor. It is used in perfumery, and for
 manufacture of its esters. See <er>Borneol</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The name <xex>camphor</xex> is also applied to a number
 of bodies of similar appearance and properties, as <stype>cedar
@@ -7626,7 +7626,7 @@ the spruce grouse <spn>Canachites canadensis</spn>.</def><br/
 America, bordering the United States on the north. It is a federation
 which includes English-speaking provinces and the French-speaking
 Province of Quebec.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Canada balsam</b></col>. <cd>See under
 <er>Balsam</er>.</cd> -- <col><b>Canada goose</b></col>.
@@ -8691,7 +8691,7 @@ working in the required shape. Other types may consist primarily of
 chocolate or a sweetened gelatin. The term may be applied to a single
 piece of such confection or to the substance of which it is
 composed.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Cocaine.</def> <mark>[slang]</mark><br/
 [<source>PJC</source>]</p>
@@ -9208,7 +9208,7 @@ family.</syn><br/
 and narcotic effects of hasheesh are due to this resin; the active
 ingredient is tetrahydrocannabinol, THC. See <cref>Cannabis
 Indica</cref>, below.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cannabine</ent><br/
 <hw>Can"na*bine</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -9240,7 +9240,7 @@ controlled substance, and posession and sale are illegal in most states
 of the United States. Once classified as a narcotic, the plant is now
 more commonly referred to in the category of euphoric or hallucinogenic
 agents.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cannaceae</ent><br/
 <hw>Cannaceae</hw> <pos>prop. n.</pos> <def>A natural family of plants
@@ -9259,7 +9259,7 @@ Called also <altname>battle of Cannae</altname>.</def><br/
 with <contr>live</contr>; -- used of sound or video broadcasts.</def>
 <br/
 <syn><b>Syn. --</b> filmed, taped, tape-recorded.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Sealed in a can or jar.</def><br/
 <syn><b>Syn. --</b> tinned.</syn><br/
@@ -9718,7 +9718,7 @@ k<acr/n"y<ucr/n)</pr>, <pos>n.</pos> <ety>[Sp., a tube or hollow, fr.
 <er>Cane</er>.]</ety> <def>A deep gorge, ravine, or gulch, between high
 and steep banks, worn by water courses.</def> <mark>[Mexico & Western U.
 S.]</mark> <altsp>[Also spelled <asp>canyon</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Canon bit</ent><br/
 <hw>Can"on bit`</hw> <pr>(?)</pr>. <ety>[F. <ets>canon</ets>, fr. L.
@@ -11132,7 +11132,7 @@ being capable; capability; adequateness; competency.</def><br/
 <hw>capaciate</hw> <pos>v. i.</pos> <fld>(Biol.)</fld> <def>to become
 active so as to be able to penetrate an ovum; -- of sperm, in the female
 reproduction system.</def> <-- ##?? check --><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Capacify</ent><br/
 <hw>Ca*pac"i*fy</hw> <pr>(k<adot/*p<acr/s"<icr/*f<imac/)</pr>, <pos>v.
@@ -11210,7 +11210,7 @@ electrical charge, consisting of two conducting plates separated by a
 nonconducting (dielectric) medium; it is characterized by its
 capacitance.</def><br/
 <syn><b>Syn. --</b> condenser, electrical condenser.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Capacity</ent><br/
 <hw>Ca*pac"i*ty</hw> <pr>(k<adot/*p<acr/s"<icr/*t<ycr/)</pr>,
@@ -11582,7 +11582,7 @@ warm climates.</def> <au>RHUD</au><br/
 <hw>Cap"ful</hw> <pr>(?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
 <er>Capfuls</er> <pr>(<?/)</pr></plu>. <def>As much as will fill a
 cap.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>A capful of wind</b></col> <fld>(Naut.)</fld>, <cd>a
 light puff of wind.</cd></cs><br/
@@ -11872,7 +11872,7 @@ accumulating anything to replace it.</cd></cs><br/
 <hw>capitalisation</hw> <pos>n.</pos> <sn>1.</sn> <def>same as
 <er>capitalization</er>.</def><br/
 <syn><b>Syn. --</b> capitalization.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>capitalism</ent><br/
 <hw>cap"i*tal*is`m</hw> <pr>(k<acr/p"<icr/*t<ait/l*<icr/z`m)</pr>,
@@ -11882,7 +11882,7 @@ production, distribution, and exchange of goods and wealth; contrasted
 with <contr>socialism</contr> or especially <contr>communism</contr>, in
 which the state has the predominant role in the economy.</def><br/
 <syn><b>Syn. --</b> capitalist economy.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Capitalist</ent><br/
 <hw>Cap"i*tal*ist</hw> <pr>(k<acr/p"<icr/*t<ait/l*<icr/st)</pr>,
@@ -12414,7 +12414,7 @@ F. <ets>capr<eacute/ol<eacute/</ets>.]</ety> <fld>(Bot.)</fld>
 <hw>Capreolus</hw> <pos>n.</pos> <def>a genus of deer including the roe
 deer (<spn>Capreolus capreolus</spn>).</def><br/
 <syn><b>Syn. --</b> genus <gen>Capreolus</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Capri</ent><br/
 <hw>Ca"pri</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Wine produced on the
@@ -12600,7 +12600,7 @@ the goatsuckers (<fam>Caprimulgidae</fam>), frogmouths, and the oilbird
 <stype>chuck-will's-widow</stype> (<spn>Caprimulgus
 carolinensis</spn>).</def><br/
 <syn><b>Syn. --</b> genus <gen>Caprimulgus</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Caprine</ent><br/
 <hw>Cap"rine</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -12849,7 +12849,7 @@ each kidney. It is also called the <altname>adrenal gland</altname>,
 <altname>glandula suprarenalis</altname>, <altname>suprarenal
 gland</altname>, <altname>epinephros</altname>, <altname>atrabiliary
 capsule</altname>, and <altname>adrenal capsule</altname>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Capsulitis</ent><br/
 \'d8<hw>Cap`su*li"tis</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL.; E.
@@ -14258,7 +14258,7 @@ under the influence of light, and hence has been called
 called also <altname>carbon oxychloride</altname>. It is used in
 chemical synthesis, and was also used as a poison gas in World War
 I.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Carborundum</ent><br/
 <hw>Car`bo*run"dum</hw> <pr>(k<aum/r`b<osl/*r<ucr/n"d<ucr/m)</pr>,
@@ -14276,7 +14276,7 @@ It is harder than emery, and is used as an abrasive.</def><br/
 <mhw>{ <hw>carborundum cloth</hw> <it>or</it> <hw>carborundum paper</hw>
 }</mhw>. <def>Cloth or paper covered with powdered carborundum; -- a
 form of <isa>sandpaper</isa>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Carbostyril</ent><br/
 <hw>Car`bo*sty"ril</hw> <pr>(?)</pr>, <pos>n.</pos>
@@ -14450,7 +14450,7 @@ gaseous compounds of carbon and hydrogen, some of with make up
 illuminating gas.</cd> -- <col><b>Light carbureted hydrogen</b></col>,
 <cd>methane (<chform>CH4</chform>), also called <altname>marsh
 gas</altname>, and <altname>fire damp</altname>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Carburettor</ent><br/
 <ent>Carburetor</ent><br/
@@ -14637,7 +14637,7 @@ for <ex>carcinogens</ex> in the drinking water</as>.</def><br/
 <ex>carcinogenic</ex> action of certain chemicals or of ionizing
 radiation</as>.</def> -- <wordforms><wf>car`cin*o*gen*ic"i*ty</wf>,
 <pos>n.</pos></wordforms><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>carcinoid</ent><br/
 <hw>carcinoid</hw> <ety>[From Gr. <grk>karki`nos</grk>, a crab +
@@ -14671,7 +14671,7 @@ or to certain non-malignant forms. It is contrasted with
 <contr>sarcoma</contr>, a malignant form of cancer arising from
 connective tissue. See <er>Cancer</er>.</def> <rj><au>Dunglison.</au>
 <au>Stedman.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Carcinomatous</ent><br/
 <hw>Car`ci*nom"a*tous</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Of or
@@ -15081,7 +15081,7 @@ staple issues in soft sheets, or in slender rolls called
 activity, especially the curve or tracing made by a cardiograph.
 Sometimes used synonymously with
 <altname>electrocardiogram</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>cardiography</ent><br/
 <hw>car`di*og"ra*phy</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -15154,7 +15154,7 @@ or mechanical equipment. It is often referred to by the acronym
 fr. Gr. <grk>kardi`a</grk> heart + <ets>sclerosis</ets>.]</ety>
 <def>Induration of the heart, caused by development of fibrous tissue in
 the cardiac muscle.</def> <mark>[Obsolescent]</mark> <br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Cardiospermum</ent><br/
 <hw>Car"di*o*sper`mum</hw> <pos>prop. n.</pos> <def>A genus of
@@ -15225,7 +15225,7 @@ brambling and the chaffinches). The siskins and goldfinches have
 migrated as far south as the southern end of South America.</def> <au>T.
 M. Shortt.</au><br/
 <syn><b>Syn. --</b> subfamily <fam>Carduelinae</fam>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Carduelis</ent><br/
 <hw>Carduelis</hw> <pos>n.</pos> <def>the type genus of a subfamily
@@ -15236,7 +15236,7 @@ goldfinch, <spn>Cardulis tristis</spn>, and the European goldfinch,
 as the common northern cardinal (<spn>Carduelis cardinalis</spn>, also
 called the <cref>cardinal bird</cref>).</def><br/
 <syn><b>Syn. --</b> genus <gen>Carduelis</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Carduus</ent><br/
 <hw>Carduus</hw> <pos>n.</pos> <def>a genus of annual or perennial Old
@@ -15437,7 +15437,7 @@ slaphappy.</syn><br/
 <p><sn>4.</sn> <def>same as <er>unconcerned</er>. Opposite of
 <ant>concerned</ant>.</def><br/
 <syn><b>Syn. --</b> blithe.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Careful</ent><br/
 <hw>Care"ful</hw> <pr>(k<acir/r"f<usdot/l)</pr>, <pos>a.</pos> <ety>[AS.
@@ -15707,7 +15707,7 @@ cristata</spn>, formerly <spn>Dicholophus cristatus</spn>) which preys
 upon snakes, etc.; it is also called the <altname>seriema</altname>, but
 that latter name is also applied to another South American bird. See
 <er>Seriema</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cariama</ent><br/
 <hw>Cariama</hw> <pos>prop. n.</pos> <def>The type genus of the
@@ -16662,7 +16662,7 @@ to warble.</def><br/
 window on the inner side, to sit in for study. The word was used as late
 as the 16th century. The term <er>carrel</er>, of the same has largely
 superseded its use.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>A bay window may thus be called a <qex>carol</qex>.</q>
 <rj><qau>Parker.</qau></rj><br/
@@ -17838,7 +17838,7 @@ the cart before the horse</b></col>, <it>or</it> <col><b>To set the cart
 before the horse</b></col></mcol>, <cd>to invert the order of related
 facts or ideas, as by putting an effect for a cause; to do things in an
 improper order.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cart</ent><br/
 <hw>Cart</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -18279,7 +18279,7 @@ through one or more revolutions, by first touching the hands and then
 the feet to the ground, in rapid succession so as to mimic the rolling
 of a wheel; in the course of this feat, the person performing it is
 alternately upright and upside-down.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>a silver dollar; a dollar made of silver.</def>
 <mark>[Colloq.]</mark> <br/
@@ -18463,7 +18463,7 @@ the guests</as>.</def><br/
 design carved into the surface.</def> [Narrower terms:
 <stype>sliced</stype>]<br/
 <syn><b>Syn. --</b> carven.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Carvel</ent><br/
 <hw>Car"vel</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Contr. fr.
@@ -18979,7 +18979,7 @@ naked flooring.</def><br/
 records of cases are kept and which are a source of information for
 subsequent work. Such books are often used as supplements to texts in
 law schools.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>cased</ent><br/
 <hw>cased</hw> <pos>adj.</pos> <sn>1.</sn> <def>covered or protected
@@ -19155,7 +19155,7 @@ was the only current coin made by the chinese government. It is a thin
 circular disk of a very base alloy of copper, with a square hole in the
 center. 1,000 to 1,400 <xex>cash</xex> were equivalent to a
 dollar.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>cashable</ent><br/
 <hw>cashable</hw> <pos>adj.</pos> <def>able to be converted into ready
@@ -19327,7 +19327,7 @@ house, fr. L. <ets>casa</ets> cottage. Cf. <er>Cassing</er>.]</ety>
 <p><sn>2.</sn> <def>A building or room used for meetings, or public
 amusements, for dancing, etc., sometimes having gambling tables or
 devices.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>A game at cards. See <er>Cassino</er>.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -19554,7 +19554,7 @@ plastic, which holds a reel of magnetic tape for tape players or tape
 recorders or video cassette recorders. The term may refer, as for tape
 cassettes, to the integrated case plus tape, or sometimes only to the
 case itself separate from the contents.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Cassia</ent><br/
 <hw>Cas"sia</hw> <pr>(k<acr/sh"<adot/)</pr>, <pos>n.</pos> <ety>[L.
@@ -20951,7 +20951,7 @@ the bay lynx (<spn>Lynx rufus</spn>). The larger felines, such as the
 lion, tiger, leopard, and cougar, are often referred to as
 <ex>cats</ex>, and sometimes as <it>big cats</it>. See <er>Wild
 cat</er>, and <er>Tiger cat</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The domestic cat includes many varieties named from
 their place of origin or from some peculiarity; as, the <stype>Angora
@@ -21460,7 +21460,7 @@ decomposition the agent is apparently left unchanged; <as>as, the
 acid; or <ex>catalysis</ex> in the action of enzymes (as diastase, or
 ptyalin) on starch</as>.</def> <sd>(b)</sd> <def>The catalytic
 force.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>catalyst</ent><br/
 <hw>catalyst</hw> <pos>n.</pos> <sn>1.</sn> <fld>(Chem.)</fld> <def>a
@@ -21477,7 +21477,7 @@ the country</as>.</def> <note>A <ex>catalyst</ex> is never the main
 cause of an event, but may serve to hasten events for which the
 underlying causes are present prior to the appearance or occurrence of
 the <ex>catalyst</ex>.</note><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>something or someone that causes events to happen
 with itself being changed.</def><br/
@@ -22273,7 +22273,7 @@ practice of instructing by questions and answers.</def><br/
 <altname>cyanidol</altname>, and <altname>catechuin</altname>. It is a
 <isa>flavonoid</isa> found generally in higher woody plants, and is used
 in dyeing and tanning.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Catechisation</ent><br/
 <hw>Cat`e*chi*sa"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[LL.
@@ -22369,7 +22369,7 @@ epinephrine and norepinephrine that are produced in the medulla of the
 adrenal gland. They function as neurotransmitters in the sympathetic
 nervous system. Also, any structurally related chemical substance,
 whether natural or synthetic.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Catechu</ent><br/
 <hw>Cat"e*chu</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[See
@@ -23186,7 +23186,7 @@ conspirator; resembling Catiline's conspiracy.</def><br/
 positively charged atom, radical, or molecule, which in electrolysis
 migrates to the cathode; a positive <isa>ion</isa>; -- opposed to
 <contr>anion</contr>.</def> <rj><au>Faraday.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>cationic</ent><br/
 <hw>cationic</hw> <pos>adj.</pos> <fld>(Chem.)</fld> <def>of or
@@ -23213,7 +23213,7 @@ a catkin.</def><br/
 <p><ent>Catlike</ent><br/
 <hw>Cat"like`</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Like a cat;
 stealthy; noiseless.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Catling</ent><br/
 <hw>Cat"ling</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[<ets>Cat</ets> +
@@ -23268,7 +23268,7 @@ a handle; -- formerly used to flog offenders on the bare back; -- called
 also the <altname>cat</altname>. It was used in the British Navy to
 maintain discipline on board sailing ships.</def><br/
 <syn><b>Syn. --</b> cat.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Catoptron</ent><br/
 <ent>Catopter</ent><br/
@@ -23497,14 +23497,14 @@ skewed, slanted.</syn><br/
 projecting from a stage into the seating area of a theater; it is used,
 <it>e. g.</it> by models displaying clothes on it at a fashion show.
 Called also <altname>runway</altname>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A narrow walkway high in the air to allow workers
 access to parts of a structure otherwise difficult to reach. Catwalks
 are located, e.g. above a stage in a theater, between parts of a
 building, along the side of a bridge, on the outside of a railroad car,
 on the outside of a large storage tank, etc.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Caucasia</ent><br/
 <hw>Caucasia</hw> <pos>n.</pos> <fld>(Geog.)</fld> <def>a large
@@ -23701,7 +23701,7 @@ omentum. See <er>Omentum</er>.</def><br/
 <p><sn>3.</sn> <def>A part of the amnion, one of the membranes
 enveloping the fetus, which sometimes is round the head of a child at
 its birth; -- called also a <altname>veil</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>It is deemed lucky to be with a <qex>caul</qex> or membrane over
 the face. This <qex>caul</qex> is esteemed an infallible preservative
@@ -24464,7 +24464,7 @@ surrounding parts.</def><br/
 <p><ent>Cavalier</ent><br/
 <hw>Cav`a*lier"</hw>, <pos>a.</pos> <def>offhand; unceremonious; gay;
 easy; frank. Opposed to <ant>serious</ant>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The plodding, persevering scupulous accuracy of the one, and the
 easy, <qex>cavalier</qex>, verbal fluency of the other, form a complete
@@ -25049,7 +25049,7 @@ player</er>, an electronic device containing a laser. The term is also
 used generically to refer to the medium as a data storage
 medium.</def><br/
 <syn><b>Syn. --</b> compact disc, compact disk.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a <er>compact disk player</er>.</def>
 <mark>[informal]</mark><br/
@@ -25461,7 +25461,7 @@ woody vines and shrubs native chiefly to Asia and Australia, bearing
 yellow to orange capsules which open to expose red-coated seeds. See
 also <er>bittersweet{3b}</er>.</def><br/
 <syn><b>Syn. --</b> genus <gen>Celastrus</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Celature</ent><br/
 <hw>Cel"a*ture</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -25888,7 +25888,7 @@ produced in sheets and rolls, which is impervious to moisture and germs,
 and which is used to wrap candy, cigarettes, and a wide variety of other
 products for distribution and retail sale; <as>as, a pack of cigarettes
 in a <ex>cellophane</ex> wrapper</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cellular</ent><br/
 <hw>Cel"lu*lar</hw> <pr>(s<ecr/l"<ucr/*l<etil/r; 135)</pr>,
@@ -26109,7 +26109,7 @@ element of the rare-earth group, accompanying lutecium and scandium in
 the gadolinite earths. It is now considered identical to
 <er>Lutetium</er>. The proposed symbol was <it>Ct</it> (no period), but
 this name and symbol are no longer used.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>celtuce</ent><br/
 <hw>celtuce</hw> <pos>n.</pos> <sn>1.</sn> <def>a type of lettuce
@@ -27418,7 +27418,7 @@ the pellet. A centrifuge designed to run at very high speeds and thus
 generate very high centrifugal force is called an
 <stype>ultracentrifuge</stype>.</note><br/
 <syn><b>Syn. --</b> extractor, separator.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>centrifuge</ent><br/
 <hw>centrifuge</hw> <pos>v. t.</pos> <fr>1</fr> <def>to drive out; to
@@ -29347,7 +29347,7 @@ check</as>. Opposite of <ant>uncertified</ant>.</def> [Narrower terms:
 <p><sn>2.</sn> <def>legally insane according to clinical
 criteria.</def><br/
 <syn><b>Syn. --</b> certifiable.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>holding appropriate documentation and officially on
 record as qualified to perform a specified function or practice a
@@ -30166,7 +30166,7 @@ America; it uses two slow steps followed by three quick small steps,
 with swaying movements of the hips, and has many variations of movements
 based on that rhythm.</def><br/
 <syn><b>Syn. --</b> cha-cha.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>cha-cha-cha</ent><br/
 <hw>cha-cha-cha</hw> <pos>n.</pos> <def>same as
@@ -31013,7 +31013,7 @@ meetings of an organization; -- same as <altname>chair{3}</altname> or
 <altname>chairman{1}</altname>, but used to achieve a sex-neutral
 register.</def><br/
 <syn><b>Syn. --</b> president, chairman, chairwoman, chair.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>chairwoman</ent><br/
 <hw>chairwoman</hw> <pos>n.</pos> <def>a female officer who presides at
@@ -31897,7 +31897,7 @@ compressed laterally, giving it a high back. It is remarkable for its
 ability to change the color of its skin to blend with its
 surroundings.</def> <altsp>[Also sometimes spelled
 <asp>chamaeleon</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ Its color changes more or less with the color of the
 objects about it, or with its temper when disturbed. In a cool, dark
@@ -33470,7 +33470,7 @@ eastward to Texas; -- called also <altname>road runner</altname>,
 <altname>ground cuckoo</altname>, <altname>churea</altname>, and
 <altname>snake killer</altname>. It is the state bird of <state>New
 Mexico</state>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>chapatti</ent><br/
 <ent>chapati</ent><br/
@@ -34981,7 +34981,7 @@ wheedling; empiricism.</def><br/
 <xex>Big Dipper</xex>, in the constellation <xex>Ursa Major</xex>, or
 <xex>Great Bear</xex>. See <er>Ursa major</er>, under
 <er>Ursa</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The name is sometimes also applied to the
 Constellation.</note><br/
@@ -35156,7 +35156,7 @@ please greatly; to be fascinating.</def><br/
 <hw>charmed</hw> <pos>adj.</pos> <sn>1.</sn> <def>same as
 <er>captivated</er>.</def><br/
 <syn><b>Syn. --</b> captivated.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>filled with wonder and delight.</def><br/
 <syn><b>Syn. --</b> beguiled, captivated, delighted, enthralled,
@@ -35541,7 +35541,7 @@ days.</def><br/
 internet IPO's were shunned by investors made <ex>chary</ex> by the poor
 performance of the first wave of companies that went
 public</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>His rising reputation made him more <qex>chary</qex> of his
 fame.</q> <rj><qau>Jeffrey.</qau></rj><br/
@@ -35550,7 +35550,7 @@ fame.</q> <rj><qau>Jeffrey.</qau></rj><br/
 <p><sn>2.</sn> <def>Saving; frugal; sparing; not spendthrift; -- often
 used with <ptcl>of</ptcl>; <as>as, <ex>chary</ex> of his
 praise</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>Fastidious; picky; choosy.</def><br/
 [<source>PJC</source>]</p>
@@ -35653,7 +35653,7 @@ the vessel pursued.</cd> -- <col><b>cut to the chase</b></col>
 the scene to the most exciting part, where someone is being chased. It
 is used metaphorically to mean <ldquo/get to the main
 point<rdquo/.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Chase</ent><br/
 <hw>Chase</hw>, <pos>n.</pos> <ety>[F. <ets>ch<aacute/se</ets>, fr. L.
@@ -35838,7 +35838,7 @@ carriage</er>.]</def><br/
 <p><sn>2.</sn> <def>The under part of an automobile or other motor
 vehicle, consisting of the frame (on which the body is mounted) with the
 wheels and machinery.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Chast</ent><br/
 <hw>Chast</hw> <pr>(ch<amac/st)</pr>, <pos>v. t.</pos> <def>to
@@ -36152,7 +36152,7 @@ the middle ages is <xex>ch<acir/teau-fort</xex>.</note><br/
 <p><ent>Chateaubriand</ent><br/
 <hw>Chateaubriand</hw> <pos>n.</pos> <def>a double-thick center cut of
 beef tenderloin, broiled and served with a sauce and potatoes.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>\'d8Chateau en Espagne</b></col> <pr>(<?/)</pr>
 <ety>[F.]</ety>, <cd>a castle in Spain, that is, a castle in the air,
@@ -36904,7 +36904,7 @@ check; to put in check.</def><br/
 to hinder; to repress; to curb.</def> <specif>Hence,</specif> <fld>(Ice
 Hockey)</fld> <def>To obstruct the motion of an opposing player by
 contacting him with one's body.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>So many clogs to <qex>check</qex> and retard the headlong course
 of violence and oppression.</q> <rj><qau>Burke.</qau></rj><br/
@@ -36917,7 +36917,7 @@ order to secure accuracy.</def> <specif>Hence,</specif> <def>To compare
 with an original or with some standard, to insure correctness; <as>as,
 to <ex>check</ex> an account; to <ex>check</ex> with a supervisor about
 procedures</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>To chide, rebuke, or reprove.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -37726,7 +37726,7 @@ piece of healthy tissue taken from some neighboring part.</def><br/
 <hw>chei*rop"ter</hw> <pr>(k<isl/*r<ocr/p"t<etil/r)</pr>, <pos>n.</pos>
 <fld>(Zool.)</fld> <def>One of the Chiroptera; -- an older spelling of
 <er>chiropter</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cheiroptera</ent><br/
 \'d8<hw>Chei*rop"te*ra</hw> <pr>(k<isl/*r<ocr/p"t<esl/*r<adot/)</pr>,
@@ -37737,7 +37737,7 @@ including the bats, having four toes of each of the anterior limbs
 elongated and connected by a web, so that they can be used like wings in
 flying. See <er>Chiroptera</er> and <er>Bat</er>.</def>
 <mark>[archaic]</mark> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cheiropterous</ent><br/
 <hw>Chei*rop"ter*ous</hw> <pr>(?)</pr>, <pos>a.</pos> <fld>(Zool.)</fld>
@@ -37835,7 +37835,7 @@ ions and retard clotting.</note><br/
 metal from a solution by means of a chelate;</def> as <fld>(Med.)</fld>
 <def>the treatment of lead or mercury poisoning by adding a chelating
 agent to the blood.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>the process of forming a ring by forming one or more
 hydrogen bonds.</def><br/
@@ -38224,7 +38224,7 @@ chemotherapy; having properties beneficial for chemotherapy.</def><br/
 <hw>chemotherapy</hw> <pos>n.</pos> <def>the use of chemical agents to
 treat or control disease (or mental illness); -- also used especially in
 reference to the use of chemicals to treat cancer.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Chemung period</ent><br/
 <hw>Che*mung" pe"ri*od</hw> <pr>(?)</pr>, <fld>(Geol.)</fld> <def>A
@@ -39288,7 +39288,7 @@ a bowl of baked clay.</def><br/
 <er>Chic</er>, <pos>n.</pos>]</ety> <def>Original and in good taste or
 form; stylish; in current fashion, fashionable.</def>
 <mark>[Colloq.]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Chica</ent><br/
 \'d8<hw>Chi"ca</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Sp.]</ety> <def>A
@@ -40804,7 +40804,7 @@ intelligent of non-human animals, and when full grown, it is from three
 to four feet high. A variant called the <er>pygmy chimpanzee</er>, or
 <er>bonobo</er>, has been recently recognized as a separate
 species.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Chin</ent><br/
 <hw>Chin</hw> <pr>(ch<icr/n)</pr>, <pos>n.</pos> <ety>[AS.
@@ -43391,7 +43391,7 @@ boiling in water into a gelatinous body called chondrin.</def><br/
 odorless, formed from cartilaginous tissue by long-continued action of
 boiling water. It is similar to gelatin, and is a large ingredient of
 commercial gelatin. See also <er>chondroitin sulfate</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Chondrite</ent><br/
 <hw>Chon"drite</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -44093,7 +44093,7 @@ the muscles or limbs.</def><br/
 dancing by signs, as music is represented by notes; -- also called
 <altname>choreography</altname>.</def> <rj><au>Craig.</au></rj>
 <mark>[Archaic]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Choreic</ent><br/
 <hw>Cho*re"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Of the nature of, or
@@ -44105,7 +44105,7 @@ pertaining to, chorea; convulsive.</def><br/
 dance + <ets>-graphy</ets>.]</ety> <sn>1.</sn> <def>The art of
 representing dancing by signs, as music is represented by notes; -- also
 called <altname>choregraphy</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>the art of composing dances for individuals or
 groups, including the planning of the movements and steps; also, the
@@ -45496,7 +45496,7 @@ color + <ets>photograph</ets>.]</ety> <def>A picture made by any of the
 processes for reproducing photographs in colors; a color
 photograph.</def> -- <wordforms><wf>Chro`mo*pho`to*graph"ic</wf>
 <pr>(#)</pr>, <pos>a.</pos></wordforms><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Chromophotography</ent><br/
 <hw>Chro`mo*pho*tog"ra*phy</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -47721,7 +47721,7 @@ called also <altname>scorpioid cyme</altname>.</def> --
 comprising the water ouzels, also called dippers, which dive under water
 in flowing streams.</def><br/
 <syn><b>Syn. --</b> family <fam>Cinclidae</fam>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cinclus</ent><br/
 <hw>Cinclus</hw> <pos>n.</pos> <def>the type genus of the bird family
@@ -47729,7 +47729,7 @@ in flowing streams.</def><br/
 aquaticus</spn> of Europe and <spn>Cinclus mexicanus</spn> of western
 North America.</def><br/
 <syn><b>Syn. --</b> genus <gen>Cinclus</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cincture</ent><br/
 <hw>Cinc"ture</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -47801,7 +47801,7 @@ feet long and wound on a spool, used in a movie camera.</def><br/
 motion pictures; <as>as, this story would be good <ex>cinema</ex></as>;
 -- often used in the phrase <altname>the cinema</altname>.</def><br/
 <syn><b>Syn. --</b> the film.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a theater where motion pictures are shown.</def><br/
 <syn><b>Syn. --</b> movie theater, movie theatre, movie house, picture
@@ -51780,7 +51780,7 @@ noisy; bawling; loud; turbulent.</def> <ldquo/My young ones were
 <hw>clamourous</hw> <pos>adj.</pos> <def>same as
 <er>clamorous</er>.</def><br/
 <syn><b>Syn. --</b> blatant, clamant, clamorous, vociferous.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Clamp</ent><br/
 <hw>Clamp</hw> <pr>(kl<acr/mp)</pr>, <pos>n.</pos> <ety>[Cf. LG. & D.
@@ -52286,7 +52286,7 @@ scold.</def><br/
 
 <p><sn>2.</sn> <def>A trick or device to gain applause, especially
 pretentious but empty rhetoric; humbug.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Claptrap</ent><br/
 <hw>Clap"trap`</hw>, <pos>a.</pos> <def>Contrived for the purpose of
@@ -52899,7 +52899,7 @@ to classification; admitting of classification.</def> <ldquo/A
 <hw>classified</hw> <pos>adj.</pos> <sn>1.</sn> <def>arranged into
 classes or categories; <as>as, <ant>unclassified</ant></as>.</def><br/
 <syn><b>Syn. --</b> categorized.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>assigned to a class of documents withheld from
 general circulation; -- of information or documents. Opposite of
@@ -53723,7 +53723,7 @@ neatness of person or dress.</def><br/
 moral reproach; especially, abstaining from unlawful sexual intercourse
 and excessive drunkenness.</def><br/
 <syn><b>Syn. --</b> chaste.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cleanly</ent><br/
 <hw>Clean"ly</hw> <pr>(?)</pr>, <pos>a.</pos>
@@ -56382,7 +56382,7 @@ the practice by making the result of clipping evident. Many coins
 continued to be made with milled edges even after the practice of
 clipping was rendered pointless by use of non-precious metals in
 coinage.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q><qex>clipping</qex> by Englishmen is robbing the honest man who
 receives clipped money.</q> <rj><qau>Locke.</qau></rj><br/
@@ -56614,7 +56614,7 @@ seconds. Clocks are not adapted, like the watch, to be carried on the
 person. Specialized clocks, such as <stype>atomic clocks</stype>, may be
 constructed on different principles, and may have a very high precision
 for use in scientific observations.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A watch, esp. one that strikes.</def>
 <mark>[Obs.]</mark> <rj><au>Walton.</au></rj><br/
@@ -57188,7 +57188,7 @@ solution of sodium hypochlorite (<chform>NaOCl</chform>). Other similar
 solutions of sodium hypochlorite are sometimes referred to as
 <ex>clorox</ex>.</def> <mark>[trademark]</mark><br/
 <syn><b>Syn. --</b> bleach.</syn>
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Close</ent><br/
 <hw>Close</hw> <pr>(kl<omac/z)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp.
@@ -57779,7 +57779,7 @@ photograph or other recorded image taken at close range, or using a
 telephoto lens so as to appear to have been taken at close range; --
 used especially of images of faces in which the face fills all or most
 of the photograph.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><-- p. 268 --></p>
 
@@ -58150,7 +58150,7 @@ clothing.</def><br/
 <hw>Clothes"pin`</hw> <pr>(? <or/ ?)</pr>, <pos>n.</pos> <def>A forked
 piece of wood or plastic, or a small device with a spring clamp, used
 for fastening clothes on a line.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Clothespress</ent><br/
 <hw>Clothes"press`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A receptacle
@@ -58421,7 +58421,7 @@ resting on the top or head; reaching to the clouds; <as>as,
 <hw>cloud-cuckoo-land</hw> <pos>n.</pos> <def>an imaginary place where
 fantasy and illusion predominate; it is a place where you say people are
 when they seem optimistically out of touch with reality.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cloudily</ent><br/
 <hw>Cloud"i*ly</hw> <pr>(?)</pr>, <pos>adv.</pos> <def>In a cloudy
@@ -58479,7 +58479,7 @@ cloud.</def> <rj><au>R. Browning.</au></rj><br/
 <def>a state of extreme or perfect happiness; used especially in the
 phrase <ecol><b>on cloud nine</b></ecol>.</def><br/
 <syn><b>Syn. --</b> bliss, blissfulness, seventh-heaven.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cloudy</ent><br/
 <hw>Cloud"y</hw> <pr>(kloud"<ucr/)</pr>, <pos>a.</pos>
@@ -58753,7 +58753,7 @@ and which allows moving from one road to another without left-hand
 turns. One road passes over the other, and the exit from one highway and
 entrance into the second highway proceeds from the right-hand lane in
 all directions.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>cloveroot</ent><br/
 <hw>cloveroot</hw> <pos>n.</pos> <def>a hairy Eurasian plant (<spn>Geum
@@ -59768,7 +59768,7 @@ used instead of the full name, especially with reference to fire
 extinguishers using this gas for fire suppression; <as>as, a
 <ex>CO2</ex> extinguisher</as>.</def><br/
 <syn><b>Syn. --</b> carbon dioxide, carbonic acid gas.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>CO2 extinguisher</ent><br/
 <hw>CO2 extinguisher</hw> <pr>(s<emac/"<osl/*t<oomac/`
@@ -59912,7 +59912,7 @@ coachman.</def> <mark>[Obs.]</mark><br/
 <fld>(Baseball)</fld>, <def>one of the side at the bat posted near first
 or third base to direct a base runner; also called a
 <altname>coach</altname>; as, third base <ex>coach</ex>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Coachfellow</ent><br/
 <hw>Coach"fel`low</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One of a pair of
@@ -61603,7 +61603,7 @@ but is nevertheless one of the most widespread illegal drugs of abuse.
 It is used in several forms, including small pellets of free base,
 called <stype>crack</stype>. Most of the cocaine illegally used in the
 U.S. is imported.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cocainism</ent><br/
 <hw>Co*ca"in*ism</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Med.)</fld>
@@ -61629,7 +61629,7 @@ and skin characterized by excessive sputum and nodules.</def><br/
 of infectious diseases caused by protozoan parasites (coccidia) of the
 order <ord>Coccidia</ord>, which infect the intestines of birds, dogs,
 and other vertebrates.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>coccidium</ent><br/
 <hw>coccidium</hw> <pos>n.</pos>; <plu><it>pl.</it> <plw>coccidia</plw>
@@ -61638,7 +61638,7 @@ order <ord>Coccidia</ord>, parasitic on the digestive epithelium of
 vertebrates and higher invertebrates. It is the causative agent of
 <causes>coccidiosis</causes>, which can be a problem in poultry
 rearing.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cocciferous</ent><br/
 <hw>Coc*cif"er*ous</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -62138,7 +62138,7 @@ cristatus</spn>), the sulphur-crested (<spn>Cacatua galerita</spn> or
 cockatoo</stype> or <stype>great black cockatoo</stype> of Australia is
 <spn>Probosciger aterrimus</spn> (formerly <spn>Microglossus
 aterrimus</spn>).</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><-- p. 273 --></p>
 
@@ -62496,7 +62496,7 @@ effeminate person; a spoilt child.</def> <ldquo/A young heir or
 <p><sn>2.</sn> <def>A native or resident of the city of London,
 especially one living in the East End district; -- sometimes used
 contemptuously.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>A <qex>cockney</qex> in a rural village was stared at as much as
 if he had entered a kraal of Hottentots.</q>
@@ -62592,7 +62592,7 @@ Those most commonly infesting houses in Europe and North America are
 beetle</stype>, and the <stype>Croton bug</stype> (<spn>Blatta
 Germanica</spn>, formerly <spn>Ectobia Germanica</spn>), also called the
 <stype>German cockroach</stype>.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cockscomb</ent><br/
 <hw>Cocks"comb`</hw> <pr>(k<ocr/ks"k<omac/m`)</pr>, <pos>n.</pos>
@@ -63087,7 +63087,7 @@ arrangements of three bases in RNA; thus some of the amino acids are
 represented by more than one codon. Several codons do not represent
 amino acids, but cause termination of the synthesis of a growing amnio
 acid chain.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note>The genetic code is represented by the following table: <tt>The
 Genetic Code<br/
@@ -63366,7 +63366,7 @@ students; -- of a school.</def><br/
 educating together, of different sexes or races; -- now used almost
 exclusively in reference to the education males and females
 together.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p>-- <wordforms><wf>Co*ed`u*ca"tion*al</wf> <pr>(<?/)</pr>,
 <pos>a.</pos></wordforms><br/
@@ -63950,7 +63950,7 @@ coffee, a decoction of berries. Cf. <er>Caf<eacute/</er>.]</ety>
 (pyrenes) obtained from the drupes of a small evergreen tree of the
 genus <gen>Coffea</gen>, growing in Abyssinia, Arabia, Persia, and other
 warm regions of Asia and Africa, and also in tropical America.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The coffee tree.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -64011,7 +64011,7 @@ buckthorn</altname>.</def><br/
 <def>a cake or sweet bread usually glazed after baking, and having added
 nuts and fruits; it is often served with coffee.</def><br/
 <syn><b>Syn. --</b> coffee cake.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Coffeehouse</ent><br/
 <hw>Cof"fee*house`</hw> <pr>(k<add/"f<esl/*hous`)</pr>, <pos>n.</pos>
@@ -65905,7 +65905,7 @@ indifferent.</def></p>
 for the welfare of others; indifference to the suffering of
 others.</def><br/
 <syn><b>Syn. --</b> heartlessness, hardheartedness.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Coldish</ent><br/
 <hw>Cold"ish</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Somewhat cold; cool;
@@ -66418,7 +66418,7 @@ sternum.</def><br/
 <hw>collard</hw> <pos>n.</pos> <sn>1.</sn> <def>a variety of kale
 (<spn>Brassica oleracea</spn>) having smooth leaves; a type of
 <isa>colewort</isa>. It is grown in the southern U. S.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>collard greens</ent><br/
 <hw>col"lard greens</hw> <pr>(k<ocr/l"l<etil/rd z)</pr>, <pos>n.
@@ -66426,7 +66426,7 @@ pl.</pos> <ety>[Corrupted fr. <ets>colewort</ets>.]</ety> <sn>1.</sn>
 <def>Same as <er>collards</er>{1}.</def> <mark>[Colloq. Southern U.
 S.]</mark><br/
 <syn><b>Syn. -- </b>collards.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>collards</ent><br/
 <hw>col"lards</hw> <pr>(k<ocr/l"l<etil/rdz)</pr>, <pos>n. pl.</pos>
@@ -66436,7 +66436,7 @@ cabbage, used as <ldquo/greens<rdquo/; esp. the leaves of a kind of kale
 purpose, the collard or colewort.</def> <mark>[Colloq. Southern U.
 S.]</mark><br/
 <syn><b>Syn. -- </b>collard greens.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A kind of kale (<spn>Brassica oleracea</spn>
 <varn>acephala</varn>) cultivated in the southern United States as a
@@ -66590,7 +66590,7 @@ security.</cd> -- <col><b>collateral damage</b></col>, <fld>(Mil.)</fld>
 <cd>damage caused by a military operation, such as a bombing, to objects
 or persons not themselves the intended target of the
 attack.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Collateral</ent><br/
 <hw>Col*lat"er*al</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>A
@@ -67035,7 +67035,7 @@ state.</def> <note>[Narrower terms: <stype>socialistic (vs.
 capitalistic), socialist</stype>; <stype>communistic</stype>]</note><br/
 <syn><b>Syn. --</b> collective, collectivised,
 state-controlled.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Collector</ent><br/
 <hw>Col*lect"or</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[LL.
@@ -67282,7 +67282,7 @@ of collisions of higher energy than would be possible with a single beam
 produced by the same device.</def><br/
 <syn><b>Syn. --</b> particle collider; colliding-beam accelerator;
 colliding-beam machine.</syn>
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Collidine</ent><br/
 <hw>Col"li*dine</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -67303,7 +67303,7 @@ production of collisions of higher energy than would be possible with a
 single beam produced by the same device.</note><br/
 <syn><b>Syn. --</b> particle collider; colliding-beam accelerator;
 collider.</syn>
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Collie</ent><br/
 <hw>Col"lie</hw> <pr>(k<ocr/l"l<ycr/)</pr>, <pos>n.</pos> <ety>[Gael.
@@ -68145,7 +68145,7 @@ over another nation, territory, or people, maintaining the colony in a
 state of dependence, its inhabitants not having the same full rights as
 those of the colonial power. The controlling power is typically extended
 thus by military force or the threat of force.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>the political or ideological system of beliefs
 advocating or justifying colonial control of one nation over another
@@ -68798,7 +68798,7 @@ terms: <stype>blanched, etiolate, etiolated, whitened</stype>;
 dulled, grayed</stype>; <stype>dirty</stype>; <stype>dull, sober,
 somber, subfusc</stype>]</note> <ant>colored</ant><br/
 <syn><b>Syn. --</b> colorless, uncolored, uncoloured.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Colorman</ent><br/
 <hw>Col"or*man</hw> <pr>(?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
@@ -68894,7 +68894,7 @@ emulsion.</def><br/
 <p><ent>colourful</ent><br/
 <hw>colourful</hw> <pos>adj.</pos> <def>same as <er>colorful</er>.</def>
 <mark>[Brit.]</mark><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>colouring</ent><br/
 <hw>colouring</hw> <pos>n.</pos> <def>same as <er>coloring</er>.</def>
@@ -69015,7 +69015,7 @@ case, and reloads ready for another shot. Called also <altname>Browning
 pistol</altname>, <altname>Colt-Browning pistol</altname>,
 <altname>automatic pistol</altname> and
 <altname>automatic</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Colt revolver</ent><br/
 <hw>Colt revolver</hw>. <fld>(Firearms)</fld> <def>A revolver made
@@ -73603,7 +73603,7 @@ commonplace; commonness.</def><br/
 use of everyone. It usually has comfortable chairs for reading or
 conversation, and some provision for obtaining refreshments.</def><br/
 <syn><b>Syn. --</b> .</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Commons</ent><br/
 <hw>Com"mons</hw> <pr>(?)</pr>, <pos>n. pl.</pos>, <sn>1.</sn> <def>The
@@ -74185,7 +74185,7 @@ discipline; <as>as, the Presbyterian <ex>communion</ex></as>.</def><br/
 the Lord's supper; the act of partaking of the sacrament; <as>as, to go
 to <ex>communion</ex>; to partake of the <ex>communion</ex></as>; called
 also <altname>Holy Communion</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Close communion</b></col>. <cd>See under <er>Close</er>,
 <pos>a.</pos></cd> -- <col><b>Communion elements</b></col>, <cd>the
@@ -74419,7 +74419,7 @@ the same direction. It may be attached to the end of the spindle of an
 electric motor, where a <part>brush</part> is in contact sequentially
 with the parts of the spindle that conduct current to the different
 windings of the motor.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Commute</ent><br/
 <hw>Com*mute"</hw> <pr>(k<ocr/m*m<umac/t")</pr>, <pos>v. t.</pos>
@@ -74601,7 +74601,7 @@ referred to by its abbreviation <abbr>CD</abbr>. It is a type of
 for recordings of music as well as of data for computer
 applications.</def><br/
 <syn><b>Syn. --</b> CD.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>compact disk player</ent><br/
 <mhw><hw>com"pact disk` play"er</hw></mhw> <pr>(k<ocr/m"p<acr/kt
@@ -76084,7 +76084,7 @@ power or capacity to take cognizance of a cause; <as>as, the
 <p><sn>5.</sn> <def>the quality of being adequately or well qualified
 physically and intellectually, especially possession of the skill and
 knowledge required (for a task).</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Competent</ent><br/
 <hw>Com"pe*tent</hw> <pr>(k<ocr/m"p<esl/*t<eit/nt; 94)</pr>,
@@ -76280,7 +76280,7 @@ one who makes books by compilation.</def><br/
 decodes instructions written in a higher-level computer language to
 produce an assembly-language program or an executable program in machine
 language.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Compinge</ent><br/
 <hw>Com*pinge"</hw> <pr>(?)</pr>, <pos>v. t.</pos> <ety>[L.
@@ -76758,7 +76758,7 @@ complete.</def><br/
 <hw>completing</hw> <pos>adj.</pos> <def>serving to complete.</def><br/
 <syn><b>Syn. --</b> complemental, complementary, supplemental,
 supplementary.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Completion</ent><br/
 <hw>Com*ple"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -77961,7 +77961,7 @@ materials, such as glass, porcelain, or silver.</def><br/
 <pos>n.</pos>; <plu>pl. <plw>Compotiers</plw> <pr>(<it>F.</it>
 ty<amac/")</pr></plu>. <ety>[F.]</ety> <def>A dish for holding compotes,
 fruit, etc.; a compote dish, or compote{2}.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Compound</ent><br/
 \'d8<hw>Com"pound</hw> <pr>(k<ocr/m"pound)</pr>, <pos>n.</pos>
@@ -78730,7 +78730,7 @@ jaw.]</ety> <fld>(Zool.)</fld> <def>A genus of carnivorous Dinosauria
 found in the Jurassic formation with a slender body, and remarkable for
 having several birdlike features. It reached a length of 30 inches when
 adult.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Compt</ent><br/
 <hw>Compt</hw> <pr>(kount, <it>formerly</it> k<ocr/mt; 215)</pr>,
@@ -78781,7 +78781,7 @@ usage.</q> <rj><qau>Shak.</qau></rj><br/
 <ets>compter</ets> to count + <ets>-graph</ets>.]</ety> <def>A machine
 for adding numbers and making a printed record of the sum. An older term
 for an <er>adding machine</er>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Comptometer</ent><br/
 <hw>Comp*tom"e*ter</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[See
@@ -79019,7 +79019,7 @@ account.</syn><br/
 <p><ent>computational</ent><br/
 <hw>computational</hw> <pos>adj.</pos> <sn>1.</sn> <def>of or pertaining
 to computation (definition 3).</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>accomplished by a computer{2} or computation{3};
 <as>as, <ex>computational</ex> linguistics; <ex>computational</ex>
@@ -79074,7 +79074,7 @@ computer</stype>, and <stype>pari-mutuel machine, totalizer, totaliser,
 totalizator, totalisator</stype>.</note><br/
 <syn><b>Syn. --</b> data processor, electronic computer, information
 processing system.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Computers)</fld> <def>same as <er>digital
 computer</er>.</def><br/
@@ -79110,7 +79110,7 @@ corresponding electronic version stored or executed on the computer. See
 serious bug that caused the computer to crash
 frequently.</as>.</def><br/
 <syn><b>Syn. --</b> program, program, computer programme.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Computist</ent><br/
 <hw>Com"pu*tist</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A
@@ -79593,7 +79593,7 @@ prayed concession at our feet.</q> <rj><qau>Burke.</qau></rj><br/
 <ant>unacknowledged</ant>.</def><br/
 <syn><b>Syn. --</b> admitted(prenominal), avowed(prenominal),
 confessed(prenominal), self-confessed(prenominal).</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>conceding</ent><br/
 <hw>conceding</hw> <pos>adj.</pos> <def>signifying a concession.</def>
@@ -79982,7 +79982,7 @@ study</as>.</def><br/
 
 <p><sn>7.</sn> <def>characterized by mental concentration.</def><br/
 <syn><b>Syn. --</b> intent.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Concentration</ent><br/
 <hw>Con`cen*tra"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Cf. F.
@@ -82565,7 +82565,7 @@ ideas</as>.</def><br/
 texts; <as>as, a <ex>condensed</ex> book</as>. Opposite of
 <ant>unabridged</ant>.</def><br/
 <syn><b>Syn. --</b> abridged.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>reduced to a stronger or more concentrated form;
 <as>as, <ex>condensed</ex> milk</as>. Opposite of
@@ -83214,7 +83214,7 @@ west coast of the United States. By 1982 only 21 to 24 individuals could
 be identified in the wild. A breeding program was instituted, and by
 1996 over 50 birds were alive in captivity. As of 1997, fewer than ten
 of the bred birds had been reintroduced into the wild.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>A gold coin of Chile, bearing the figure of a
 condor, and equal to twenty pesos. It contains 10.98356 grams of gold,
@@ -84697,13 +84697,13 @@ suffering persecution for religious faith.</def><br/
 <singw>-fetto</singw> <pr>(<?/)</pr></sing>. <ety>[It. Cf.
 <er>Comfit</er>.]</ety> <sn>1.</sn> <def>Bonbons; sweetmeats;
 confections.</def> <mark>[archaic]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <ety>[originally, plaster or paper imitations of, or
 substitutes for, bonbons (<ets>confetti{1}</ets>).]</ety> <def>small
 bits or streamers of brightly colored paper, thrown in celebration by
 carnival revelers, at weddings, etc.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Confidante</ent><br/
 <ent>Confidant</ent><br/
@@ -84877,7 +84877,7 @@ having a claim to be paid before other debts.</cd>
 <hw>confidentiality</hw> <pos>n.</pos> <def>the state or attribute of
 being secret; privacy; <as>as, you must respect the
 <ex>confidentiality</ex> of your client's communications</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>discretion in keeping secret information.</def><br/
 [<source>WordNet 1.5</source>]</p>
@@ -86675,7 +86675,7 @@ deformity; a <ex>congenital</ex> liar</as>. See <er>Connate</er> and
 <er>native</er>.</def><br/
 <syn><b>Syn. --</b> connate; native; inborn; inherited;
 hereditary.</syn>
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Congenitally</ent><br/
 <hw>Con*gen"i*tal*ly</hw>, <pos>adv.</pos> <def>In a congenital
@@ -87018,7 +87018,7 @@ found in the southern United States. See <er>Amphiuma</er>.</def><br/
 <def>Black tea, of higher grade (finer leaf and less dusty) than the
 present bohea. Also called <altname><cref>English breakfast
 tea</cref></altname>. See <er>Tea</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Of black teas, the great mass is called <qex>Congou</qex>, or the
 <ldquo/well worked<rdquo/, a name which took the place of the
@@ -87392,7 +87392,7 @@ sulphide.</def><br/
 <p><ent>Congreve rocket</ent><br/
 <hw>Con"greve rock"et</hw> <pr>(?)</pr>. <def>See <er>congreve</er> and
 cf. <er>Rocket</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Congrue</ent><br/
 <hw>Con"grue"</hw> <pr>(?)</pr>, <pos>v. i.</pos> <ety>[L.
@@ -88001,7 +88001,7 @@ compound or of the double bonds thus arranged.</def> <note>Conjugated
 double bonds have chemical and electronic properties different from
 those of isolated double bonds.</note><br/
 <syn><b>Syn. --</b> conjugate.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Conjugation</ent><br/
 <hw>Con`ju*ga"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -91315,7 +91315,7 @@ an electrical, electronic, or mechanical device or system, from which
 the operator may observe the state of the system as indicated by gauges
 or on some form of <er>display{n3}</er>, and may direct or control the
 action of the system.</def><br/
-[<source>GG</source> <source>+PJC</source>]</p>
+[<source>GG</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>the desklike controlling unit of an organ containing
 the keyboard, pedals, stops, etc. by means of which the organ is
@@ -92250,13 +92250,13 @@ to the value 1.71 x 10<exp>-6</exp> ohm-cm for pure copper and 7.8 x
 10<exp>-6</exp> ohm-cm for pure nickel. It is similar to the alloy
 Eureka, which has a <rho/ = 47 x 10<exp>-6</exp> ohm-cm. <au>Handbook of
 Ch. 61</au>.</note><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Constantia</ent><br/
 <hw>Con*stan"ti*a</hw> <pr>(? <or/ <?/)</pr>, <pos>n.</pos> <def>A
 superior wine, white and red, from <etsep>Constantia</etsep>, in South
 Africa.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Constantinople</ent><br/
 <hw>Constantinople</hw> <pos>prop. n.</pos> <def>the former capital of
@@ -93938,7 +93938,7 @@ evil associates; their <xex>contagion</xex> of bad example, the
 proximity or contact. On the other hand, we speak of
 <xex>infection</xex> by bad principles, etc., when we consider anything
 as diffused by some hidden influence.</usage><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Contagious disease</ent><br/
 <hw>Con*ta"gious dis*ease"</hw>. <fld>(Med.)</fld> <def>A disease
@@ -94159,7 +94159,7 @@ especially radioactive contamination.</def> <ant>clean</ant><br/
 <p><sn>2.</sn> <def>causing moral or behavioral degradation.</def>
 <illu><ex>the contaminating</ex> influence of violent movies</illu><br/
 <syn><b>Syn. --</b> corrupting.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Contamination</ent><br/
 <hw>Con*tam`i*na"tion</hw>
@@ -96135,7 +96135,7 @@ inspiration.</q> <rj><qau>Burke.</qau></rj><br/
 <pos>n.</pos> <def>One who makes or practices contortions;</def>
 <specif>especially,</specif> <def>a gymnast who is able to twist the
 limbs into positions impossible for normal people to achieve.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Contortive</ent><br/
 <hw>Con*tor"tive</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Expressing
@@ -96847,7 +96847,7 @@ tenor of the case would seem to require; especially, to indicate that a
 particular method of treatment should not be used; <as>as, penicillin is
 <ex>contraindicated</ex> in patients who have shown
 hypersensitivity</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q><qex>Contraindicating</qex> symptoms must be observed.</q>
 <rj><qau>Harvey.</qau></rj><br/
@@ -100035,7 +100035,7 @@ Opposite of <ant>unconvincing</ant>.</def> <note>[Narrower terms:
 <stype>disenchanting, disillusioning</stype>]</note> <see>[Also See:
 <er>persuasive</er>.]</see><br/
 <syn><b>Syn. --</b> cogent, potent.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>convincing</ent><br/
 <hw>convincing</hw> <pos>n.</pos> <def>a successful
@@ -100587,7 +100587,7 @@ directions and receipts for cooking; a cookery book.</def>
 cooled down; -- often used of food remaining from a previous
 day.</def><br/
 <syn><b>Syn. --</b> warmed-over, reheated.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cookee</ent><br/
 <hw>Cook*ee"</hw> <pr>(k<oocr/k*<emac/")</pr>, <pos>n.</pos><def>A
@@ -100650,7 +100650,7 @@ wood- or coal-burning kitchen stove.</def><br/
 <hw>cookware</hw> <pos>n.</pos> <def>cooking utensils, such as pots,
 pans, or baking dishes made of heat-resistant material.</def><br/
 <syn><b>Syn. --</b> cooking utensil.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cooky</ent><br/
 <hw>Cook"y</hw> <pr>(?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
@@ -101297,7 +101297,7 @@ the aesthetic sense; <as>as, The curtains and walls were color
 development plan</as>.</def><br/
 <syn><b>Syn. --</b> coordinated, concerted, interconnected,
 unified.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>co-ordinating</ent><br/
 <ent>coordinating</ent><br/
@@ -101437,7 +101437,7 @@ lacquers, and in cleaning oil paintings. -- called also <altname>balsam
 of copaiba</altname>, <altname>copaiba balsam</altname>, <altname>balsam
 capivi</altname>, and <altname>Jesuits' resin</altname>.</def>
 <altsp>[Written also <asp>capivi</asp>.]</altsp><br/
-[<source>1913 Webster</source> + <source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Copal</ent><br/
 <hw>Co"pal</hw> <pr>(k<omac/"p<ait/l; 277)</pr>, <ety>[Sp., fr. Mexican
@@ -102427,7 +102427,7 @@ penmanship; used in teaching penmanship.</def><br/
 producing manifold copies of a writing or drawing; -- made obsolete by
 later developments in copying technology; see
 <er>xerography</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The writing or drawing is made with aniline ink on
 paper, and a reverse copy transfered by pressure to a slab of gelatin
@@ -102500,7 +102500,7 @@ on certain conditions. The term was extended in stages, and in 1997 the
 term of a copyright was life plus 50 years for individuals retaining
 their copyright, or 75 years for works created for hire. Further
 extension is still (1998) being discussed.</note>
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>International copyright</b></col>, <cd>an author's right
 in his productions as secured by treaty between nations.</cd></cs><br/
@@ -103597,7 +103597,7 @@ Fatal to him who bears, to all who ever bore.</q>
 <p><sn>3.</sn> <def>The most important part of a thing; the essence;
 <as>as, the <ex>core</ex> of a subject</as>; -- also used attributively,
 <as>as the <ex>core</ex> curriculum at a college</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <fld>(Founding)</fld> <def>The portion of a mold which
 shapes the interior of a cylinder, tube, or other hollow casting, or
@@ -103619,7 +103619,7 @@ metal, forming the central part of an electromagnet, such as those upon
 which the conductor of an armature, a transformer, or an induction coil
 is wound.</def> <note>The presence of the iron intensifies the magnetic
 field created by a a current passing through the windings.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>8.</sn> <fld>(mining)</fld> <def>a sample of earth or rock
 extracted from underground by a drilling device in such a manner that
@@ -104174,7 +104174,7 @@ used for food, as wheat, rye, barley, maize, oats.</def><br/
 <p><note><hand/ In Scotland, <ex>corn</ex> is generally restricted to
 <xex>oats</xex>, in the United States, to maize, or <stype>Indian
 corn</stype> (see sense 3), and in England to wheat.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>a tall cereal plant (<spn>Zea mays</spn>) bearing
 its seeds as large kernels in multiple rows on the surface of a hard
@@ -104192,7 +104192,7 @@ the ear and eaten directly, or may be stripped from the ear and cooked
 subsequently. The term <stype>Indian corn</stype> is often used to refer
 to a primitive type of corn having kernels of varied color borne on the
 same cob; it is used for decoration, especially in the fall.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>The plants which produce corn, when growing in the
 field; the stalks and ears, or the stalks, ears, and seeds, after
@@ -104287,7 +104287,7 @@ including the genera <gen>Aucuba</gen>; <gen>Cornus</gen>;
 <gen>Helwingia</gen>.</def><br/
 <syn><b>Syn. --</b> family <fam>Cornaceae</fam>, dogwood
 family.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cornage</ent><br/
 <hw>Cor"nage</hw> <pr>(k?r"n?j)</pr>, <pos>n.</pos> <ety>[OF.,,
@@ -106479,7 +106479,7 @@ the compartments open.</def> <mark>[Eng.]</mark><br/
 <singw>corrigendum</singw></sing>. <def>a list of printing errors in a
 book along with their corrections; <as>as, an insert with addenda and
 <ex>corrigenda</ex></as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Corrigendum</ent><br/
 \'d8<hw>Cor`ri*gen"dum</hw> <pr>(k?r`r?-j?n"d?m)</pr>, <pos>n.</pos>;
@@ -107406,7 +107406,7 @@ cortex and the hypothalamus.</def><br/
 <hw>corticoid</hw> <pos>n.</pos> <def>a steroid compound produced by the
 adrenal cortex, or a synthetic analog of such a compound.</def><br/
 <syn><b>Syn. --</b> corticosteroid.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Corticose</ent><br/
 <hw>Cor"ti*cose`</hw> <pr>(-k?s`)</pr>, <pos>a.</pos> <ety>[L.
@@ -107457,7 +107457,7 @@ k<ocir/r*t<emac/"n<adot/)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
 <plw>cortinae</plw> <pr>(k<ocir/r*t<emac/"n<emac/)</pr>.</plu>
 <fld>(Biology)</fld> <def>a cobwebby remnant of the partial veil which
 in some mature mushrooms hang from the edges of the cap.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cortinaria</ent><br/
 <hw>Cortinaria</hw> <pos>n.</pos> <def>a large genus of rusty-spored
@@ -107498,7 +107498,7 @@ variety; the <stype>oriental ruby</stype>, or red sapphire; the
 <stype>oriental amethyst</stype>, or purple sapphire; and
 <stype>adamantine spar</stype>, the hair-brown variety. It is the
 hardest substance found native, next to the diamond.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The name <ex>corundum</ex> is sometimes restricted to
 the non-transparent or coarser kinds. <stype>Emery</stype> is a
@@ -107630,7 +107630,7 @@ insects including the dobsonflies.</def><br/
 <gen>Corydalis</gen>, with beautiful compound foliage and spurred
 tubular flowers.</def><-- of the poppy family or fumitory family??
 dictionaries disagree! --><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Corydalus</ent><br/
 <hw>Corydalus</hw> <pos>prop. n.</pos> <def>The type genus of the
@@ -107639,7 +107639,7 @@ cornutus</spn>), whose aquatic larva, the <stype>hellgrammite</stype>,
 is used as bait in fishing.</def><br/
 <syn><b>Syn. --</b> genus <gen>Corydalus</gen>, genus
 Corydalis.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Corylaceae</ent><br/
 <hw>Corylaceae</hw> <pos>prop. n.</pos> <def>A natural family of shrubs
@@ -108090,11 +108090,11 @@ laws of motion, and the order and course of nature.</def> <sd>(b)</sd>
 origin and structure of the universe, including the evolution of its
 present observable structure, using the methods of observational
 astronomy as well as mathematical physics.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a treatise dealing with the original and structure
 of the universe.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cosmometry</ent><br/
 <hw>Cos*mom"e*try</hw> <pr>(k?z-m?m"?-tr?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -108949,7 +108949,7 @@ skirts.</def></p>
 
 <p><sn>4.</sn> <def>A formal ball, especially one at which debutantes
 are first presented to society.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cotinga</ent><br/
 \'d8<hw>Co*tin"ga</hw> <pr>(k<osl/*t<esl/<nsm/"g<adot/)</pr>,
@@ -109274,7 +109274,7 @@ It grows to a length of about 4 feet. The name refers to the whiteness
 of the lips and inside of the mouth.</def><br/
 <syn><b>Syn. --</b> water moccasin, cottonmouth moccasin,
 <spn>Agkistrodon piscivorus</spn>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cottonous</ent><br/
 <hw>Cot"ton*ous</hw> <pr>(-?s)</pr>, <pos>a.</pos> <def>Resembling
@@ -112078,7 +112078,7 @@ a reserve city.</def> <mark>[Colloq., U. S.]</mark><br/
 <hw>Coun"try club</hw>. <def>A club usually located in the suburbs or
 vicinity of a city or town and devoted mainly to outdoor sports, and
 usually having an attached golf course.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Country cousin</ent><br/
 <hw>Coun"try cousin</hw>. <def>A relative from the country visiting the
@@ -112221,7 +112221,7 @@ parts of a county; <as>as, a <ex>countywide</ex> war on drugs;
 <def>A sudden stroke delivered with promptness and force; -- used also
 in various ways to convey the idea of an unexpected, clever, and
 successful tactic or stratagem.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A single roll of the wheel at roulette, or a deal at
 rouge et noir.</def> <mark>[Cant]</mark><br/
@@ -113353,7 +113353,7 @@ As he had it of God's grace.</q> <rj><qau>Gower.</qau></rj><br/
 
 <p><ent>covariance</ent><br/
 <hw>covariance</hw> <pos>n.</pos> <def>a statistical measure of the relationship of two variables, formed by multiplying the difference of each variable from its mean, both variables being measured at the same time, and averaging all such products.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Covariant</ent><br/
 <hw>Co*va"ri*ant</hw> <pr>(k?-v?"r?-<ait/nt)</pr>, <pos>n.</pos> <fld>(Higher Alg.)</fld> <def>A function involving the coefficients and the variables of a quantic, and such that when the quantic is lineally transformed the same function of the new variables and coefficients shall be equal to the old function multiplied by a factor. An invariant is a like function involving only the coefficients of the quantic.</def><br/
@@ -113792,7 +113792,7 @@ radio of television; <as>as, they accused the paper of biased
 <hw>coverall</hw> <pos>n.</pos> <def>a loose-fitting one-piece garment
 that is worn over other clothing, especially one with trouser-like pants
 legs.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Coverchief</ent><br/
 <hw>Cov"er*chief</hw> <pr>(ch<emac/f)</pr>, <pos>n.</pos> <ety>[See
@@ -115113,7 +115113,7 @@ snug, sheltered, from <ets>cos</ets> a hollow, a crevice.]</ety><br/
 <er>Cozy</er>,<pos>a.</pos>]</ety> <def>A wadded covering, often
 decorative, for a teakettle or other vessel to keep the contents hot.
 Also called <altname>tea cozy</altname></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>CPA</ent><br/
 <hw>CPA</hw> <pos>n.</pos> <def>a certified public accountant; an
@@ -115144,7 +115144,7 @@ one CPU, but some computers may have more than one CPU.</def>
 <mark>[acronym]</mark><br/
 <syn><b>Syn. --</b> central processing unit, CPU, C.P.U., central
 processor, processor.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><-- p. 338 --></p>
 
@@ -115568,13 +115568,13 @@ he is a <ex>crackajack</ex> at tennis</as>.</def>
 
 <p><sn>2.</sn> <def>A preparation of popped corn, candied and pressed
 into small cakes.</def> <mark>[U. S.]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Crackajack</ent><br/
 <hw>Crack"a*jack`</hw>, <pos>a.</pos> <altsp>[Now usually spelled
 <asp>crackerjack</asp>.]</altsp> <def>Of marked ability or
 excellence.</def> <mark>[Slang]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Crack-brained</ent><br/
 <ent>crackbrained</ent><br/
@@ -115583,7 +115583,7 @@ excellence.</def> <mark>[Slang]</mark><br/
 intellect; whimsical; extremely foolish; crazy; <as>as,
 <ex>crackbrained</ex> notions</as>.</def> <rj><au>Pope.</au></rj><br/
 <syn><b>Syn. --</b> idiotic.</syn><br/
-[<source>1913 Webster</source> + <source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cracked</ent><br/
 <hw>Cracked</hw> <pr>(kr<acr/kt)</pr>, <pos>a.</pos> <sn>1.</sn>
@@ -115649,12 +115649,12 @@ canadensis</spn>.</syn><br/
 ability or excellence, esp. in some sport; <as>as, he is a
 <ex>crackajack</ex> at tennis</as>.</def> <mark>[Slang]</mark><br/
 <syn><b>Syn. --</b> jimdandy, jimhickey.</syn><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A preparation of popped corn, candied and pressed
 into small cakes. The name Cracker Jack(TM) is now a trademark for a
 similar confection.</def> <mark>[U. S.]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>something excellent of its kind.</def><br/
 <syn><b>Syn. --</b> jimdandy, jimhickey.</syn><br/
@@ -115664,7 +115664,7 @@ similar confection.</def> <mark>[U. S.]</mark><br/
 <hw>Crack"er*jack`</hw>, <pos>a.</pos> <altsp>[also spelled
 <asp>crackajack</asp>.]</altsp> <def>Of marked ability or
 excellence.</def> <mark>[Slang]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>crackers</ent><br/
 <hw>crackers</hw> <pos>adj.</pos> <def>crazy.</def> <mark>[informal or
@@ -117068,7 +117068,7 @@ strewments.</q> <rj><qau>Shak.</qau></rj><br/
 game of craps, a first throw of the dice in which the total is two,
 three, or twelve, in which case the caster loses. Also called
 <altname>craps</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>same as <er>excrement</er> and <er>feces</er>.</def>
 <mark>[vulgar]</mark><br/
@@ -117235,7 +117235,7 @@ game of craps, thereby losing that turn.</def><br/
 <hw>Craps</hw> <pr>(kr<acr/ps)</pr>, <pos>n.</pos> <def>A gambling game
 with dice. It is one of the more popular games in casinos.</def>
 <mark>[Local, U.S.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Crap shooting</ent><br/
 <hw>Crap shooting</hw>. <def>Same as <er>Craps</er>.</def><br/
@@ -118087,7 +118087,7 @@ sound, or the act of making such a sound.</def><br/
 use; in poor condition.</def><br/
 <syn><b>Syn. --</b> decrepit, flea-bitten, run-down, rundown,
 woebegone.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>producing a rasping or grating sound under some
 circumstance; <as>as, they were alerted by the <ex>creaky</ex> stairs;
@@ -118098,7 +118098,7 @@ my <ex>creaky</ex> kitchen door needs oiling</as>.</def><br/
 <p><sn>3.</sn> <def>aching when flexed; -- of body parts; <as>as, my
 <ex>creaky</ex> old joints</as>.</def><br/
 <syn><b>Syn. --</b> arthritic, rheumatic, rheumatoid.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cream</ent><br/
 <hw>Cream</hw> <pr>(kr<emac/m)</pr>, <pos>n.</pos> <ety>[F.
@@ -118624,7 +118624,7 @@ etc.</def><br/
 <p><cs><col><b>Creature comforts</b></col>, <cd>those objects, as food,
 drink, and shelter, which minister to the comfort of the
 body.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Creatureless</ent><br/
 <hw>Crea"ture*less</hw>, <pos>a.</pos> <def>Without created beings;
@@ -120353,7 +120353,7 @@ formations</as>. See <er>Chalk</er>.</def><br/
 the period of time following the Jurassic and preceding the Tertiary,
 generally given as from 144 million years b. p. to 65 million years b.
 p.. Also called <hw>Cre*tac"ic</hw>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Cretaceous acid</b></col>, <cd>an old name for carbonic
 acid.</cd> -- <col><b>Cretaceous formation</b></col> <fld>(Geol.)</fld>,
@@ -120364,7 +120364,7 @@ green sand, etc., formed in the Cretaceous period; -- called also the
 <fld>(Geol.)</fld>, <cd>the time in the latter part of the Mesozoic age
 during which the Cretaceous formation was deposited, and at the end of
 which the dinosaurs died out. See <er>Cretaceous</er>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cretaceously</ent><br/
 <hw>Cre*ta"ceous*ly</hw>, <pos>adv.</pos> <def>In a chalky manner; as
@@ -122452,7 +122452,7 @@ Croatia.</def><br/
 <hw>Croatia</hw> <pos>n.</pos> <def>a Slavic-speaking country on the
 Adriatic, part of the Balkan region. It was formerly part of
 Yugoslavia.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Croatian</ent><br/
 <hw>Cro*a"tian</hw> <pr>(kr?-?"sh<it>a</it>n)</pr>, <pos>a.</pos>
@@ -122880,7 +122880,7 @@ dealer in saffron.</def> <mark>[Obs.]</mark>
 human-like hominids of the Upper Paleolithic in Europe, considered of
 the same species as modern humans (<spn>Homo sapiens</spn>). Their
 skeletal remains were found mostly in southern France.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a member of the Cro-Magnon race.</def><br/
 [<source>PJC</source>]</p>
@@ -123442,7 +123442,7 @@ fr. <ets>croquer</ets> to crunch.]</ety> <fld>(Cookery)</fld> <def>A
 ball of minced meat, fowl, rice, vegetables, or other ingredients, often
 in a thick white sauce, highly seasoned, breaded, and fried; <as>as, a
 dish of crab <ex>croquettes</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Crore</ent><br/
 <hw>Crore</hw> <pr>(kr<omac/r)</pr>, <pos>n.</pos> <ety>[Hind.
@@ -123975,7 +123975,7 @@ things; a hybrid.</def><br/
 cake marked with a cross of icing, and intended to be eaten on Good
 Friday; also, called <altname><er>hot cross bun</er></altname>, even
 when not hot.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cross-buttock</ent><br/
 <hw>Cross"-but`tock</hw>, <pos>n.</pos> <fld>(Wrestling)</fld> <def>A
@@ -124252,7 +124252,7 @@ breeds.</def><br/
 paved walk across a street, or a set of marks across the street pavement
 indicating that this is a designated location for pedestrians to
 cross.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>6.</sn> <def>Contradiction; thwarting; obstruction.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -124735,7 +124735,7 @@ the human torso between the two legs; also, the corresponding part
 between the legs of a pair of pants, which is in contact with the crotch
 of the wearer; <as>as, pants with a tight <ex>crotch</ex> have become
 very popular</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Naut.)</fld> <def>A stanchion or post of wood or
 iron, with two arms for supporting a boom, spare yards, etc.; -- called
@@ -124874,7 +124874,7 @@ small, active, winged species of cockroach (<spn>Ectobia
 Germanica</spn>), the water bug. It is common aboard ships, and in
 houses in cities, esp. in those with hot-water pipes; -- called also the
 <altname>German cockroach</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Crotonic</ent><br/
 <hw>Cro*ton"ic</hw> <pr>(kr?-t?n"?k)</pr>, <pos>a.</pos> <def>Of or
@@ -125987,7 +125987,7 @@ fluxes.</def><br/
 <hw>cru"ci*fer</hw> <pr>(-f?r)</pr>, <pos>n.</pos> <ety>[See
 <er>Cruciferous</er>.]</ety> <fld>(Bot.)</fld> <def>Any plant of the
 family <fam>Crucifer<ae/</fam>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cruciferae</ent><br/
 <hw>Cruciferae</hw> <pos>n.</pos> <def>a natural family of plants with
@@ -126342,7 +126342,7 @@ or water for the service of the altar.</def><br/
 <mhw><hw>cruet-stand</hw>, <hw>cruet stand</hw></mhw> <pos>n.</pos>
 <def>a frame for holding cruets; a caster; a stand for cruets together
 with the cruets containing various condiments.</def><br/
-[<source>1913 Webster</source> + <source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cruise</ent><br/
 <hw>Cruise</hw> <pr>(kr<udd/s)</pr>, <pos>n.</pos> <def>See
@@ -126935,7 +126935,7 @@ a permanently wrinkled appearance; -- of fabrics; <as>as,
 <p><sn>3.</sn> <def>brought low in condition or status by confusion,
 humiliation, or severe disappointment.</def><br/
 <syn><b>Syn. --</b> broken, humbled, humiliated, low.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>broken or pounded into small fragments; used of e.g.
 ore or stone.</def> <illu>paved with <ex>crushed</ex>
@@ -127681,7 +127681,7 @@ writings</as>.</def><br/
 <p><ent>Cryptically</ent><br/
 <hw>Cryp"tic*al*ly</hw>, <pos>adv.</pos> <def>Secretly; occultly; in a
 manner so as to hide or obscure meaning.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Cryptidine</ent><br/
 <hw>Cryp"ti*dine</hw> <pr>(kr?p"t?-d?n; 104)</pr>, <pos>n.</pos>
@@ -127848,7 +127848,7 @@ characters or in cipher, or with sympathetic ink.</def><br/
 <ets>cryptographie</ets>.]</ety> <sn>1.</sn> <def>The act or art of
 writing in code or secret characters; also, secret characters, codes or
 ciphers, or messages written in a secret code.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The science which studies methods for encoding
 messages so that they can be read only by a person who knows the secret
@@ -128085,7 +128085,7 @@ form crystals, or to assume the crystalline form.</def><br/
 crystal; to take on a crystalline form, through the action of
 crystallogenic or cohesive attraction; to precipitate from a solution in
 the form of crystals.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>crystallized</ent><br/
 <hw>crystallized</hw> <pos>adj.</pos> <sn>1.</sn> <def>smoothly coated
@@ -128245,7 +128245,7 @@ rows of paddles. They are commonly called the <altname>comb
 jellies</altname>, because the separate paddles somewhat resemble combs.
 This phylum was formerly classified as a subdivision (class) within the
 <phylum>C<oe/lenterata</phylum>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ctenophore</ent><br/
 <hw>Cten"o*phore</hw> <pr>(t?n"?-f?r)</pr>, <pos>n.</pos>
@@ -128361,7 +128361,7 @@ ship.</def><br/
 stall.]</ety> <def>A snug or confined or secluded place; a small room or
 a snug space within a room.</def><br/
 <syn><b>Syn. --</b> snuggery, snug.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>cubbyhole</ent><br/
 <hw>cubbyhole</hw> <pos>n.</pos> <def>a small compartment.</def><br/
@@ -129409,7 +129409,7 @@ mosquitoes, see <er>Anopheles</er>, above). The yellow-fever mosquito is
 now placed in another genus, <gen>Stegomyia</gen>.</def> <note>This
 genus formerly (ca. 1900) included the gnat as well as the
 mosquito.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Culicid</ent><br/
 <hw>Cu"li*cid</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -130041,7 +130041,7 @@ conditions.</def> <sd>(b)</sd> <def>The collection of organisms
 resulting from such a cultivation.</def> <note>The growth of cells
 obtained from multicellular animals or plants in artificial media is
 called <stype>tissue culture</stype>.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The word is used adjectively with the above senses in
 many phrases, such as: <xex>culture medium</xex>, any one of the various
@@ -130063,7 +130063,7 @@ made to develop, either for purposes of study or as a means of modifying
 their virulence. If the fluid is gelled by, for example, the use of
 agar, it then is called, depending on the vessel in which the gelled
 medium is contained, a plate, a slant, or a stab.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Culture</ent><br/
 <hw>Cul"ture</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -131230,7 +131230,7 @@ That like nor peace nor war?</q> <rj><qau>Shak.</qau></rj><br/
 flavored with the peel from the sour orange, and sometimes with cinnamon
 and mace; -- first made at the island of <etsep>Cura<cced/cao</etsep> in
 the Netherlands Antilles near <country>Venezuela</country>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Curacy</ent><br/
 <hw>Cu"ra*cy</hw> <pr>(k?"r?-s?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
@@ -131891,7 +131891,7 @@ drained and dried.</cd></cs><br/
 <plw>Curios</plw> <pr>(-<?/z)</pr>.</plu> <ety>[Abbreviation of
 <ets>curiosity</ets>.]</ety> <def>Any curiosity{3} or article of virtu;
 any object esteemed for its unusual nature.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The busy world, which does not hunt poets as collectors hunt for
 <xex>curios</xex>.</q> <rj><qau>F. Harrison.</qau></rj><br/
@@ -132388,7 +132388,7 @@ yellow flowers.</cd></cs><br/
 <def>any of several bluish black fruit-eating birds of Australia of the
 genus <gen>Strepera</gen> having a bell-like call.</def><br/
 <syn><b>Syn. --</b> bell magpie.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Currency</ent><br/
 <hw>Cur"ren*cy</hw> <pr>(k?r"r?n-c?)</pr>, <pos>n.</pos>;
@@ -133269,7 +133269,7 @@ shape; having a slender waist with prominent breasts and hips.</def>
 <mark>[chiefly dialect]</mark><br/
 <syn><b>Syn. --</b> bosomy, buxom, full-bosomed, sonsie, sonsy,
 voluptuous.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Curvant</ent><br/
 <ent>Curval</ent><br/
@@ -133619,7 +133619,7 @@ under <er>Dead-stroke</er>.</cd></cs><br/
 <sn>1.</sn> <def>furnished with a cushion or other device to reduce
 hardness.</def><br/
 <syn><b>Syn. --</b> cushiony, padded.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>having the severity reduced; having the unpleasant
 effects mitigated.</def><br/
@@ -134312,7 +134312,7 @@ to solve it by prompt, arbitrary action, rather than by skill or
 patience.</cd> -- <col><b>To cut lots</b></col>, <cd>to determine lots
 by cuttings cards; to draw lots.</cd> -- <col><b>To cut off</b></col>.
 <sd>(a)</sd> <cd>To sever; to separate.</cd><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>I would to God, . . . <br/
 The king had <qex>cut off</qex> my brother's.</q>
@@ -134370,7 +134370,7 @@ government by the roots.<rdquo/ <au>Locke.</au> <sd>(c)</sd> <cd>To
 afflict; to discourage; to demoralize; <as>as, the death of his friend
 <ex>cut</ex> him <ex>up</ex> terribly</as>.</cd> <mark>[Colloq.]</mark>
 <au>Thackeray.</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p></cs>
+[<source>1913 Webster</source> + <source>PJC</source>]</p></cs>
 
 <p><ent>Cut</ent><br/
 <hw>Cut</hw> <pr>(k<ucr/t)</pr>, <pos>v. i.</pos> <sn>1.</sn> <def>To do
@@ -134576,7 +134576,7 @@ or rate; a reduction in the amount of an activity or the funding for an
 activity; <as>as, <ex>cutbacks</ex> in government research funding
 increased unemployment among scientists; the recession caused a
 <ex>cutback</ex> in auto production</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a return to an earlier scene or story line in a
 novel, movie, etc.</def><br/
@@ -135970,7 +135970,7 @@ cyclothymia.</def><br/
 imparts energies of several million electron-volts to rapidly moving
 particles; it is used in investigations in nuclear physics and particle
 physics.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Cycnoches</ent><br/
 <hw>Cycnoches</hw> <pos>n.</pos> <def>a genus of epiphytic or
@@ -137256,7 +137256,7 @@ Czechoslovakia. Since the dissolution of Czechoslovakia into the Czech
 republic and Slovakia in January 1993, this term no longer refers to any
 current country.</def><br/
 <syn><b>Syn. --</b> Czechoslovak, Czech.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Of, pertaining to, or characteristic of the
 inhabitants of Czechoslovakia or the Czech Republic; <as>as, the
@@ -137271,7 +137271,7 @@ Czech republic and Slovakia in January 1993, this term no longer refers
 to a citizen of any current country. The natives of the former
 Czechoslovakia are now Czechs or Slovaks.</def><br/
 <syn><b>Syn. --</b> Chechoslovak, Czech.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Czechs</ent><br/
 <hw>Czechs</hw> <pr>(ch<ecr/ks)</pr>, <pos>prop. n. pl.</pos>;

@@ -670,7 +670,7 @@ a consequence for having failed or having done something wrong; to
 willingly experience an unpleasant situation out of a sense of duty or
 obligation; <as>as, as soon as he broke the window with the football,
 Billy knew he would have to <ex>face the music</ex></as>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Face</ent><br/
 <hw>Face</hw>, <pos>v. i.</pos> <sn>1.</sn> <def>To carry a false
@@ -831,7 +831,7 @@ intervening persons; involving direct communication between persons in
 each other's presence; -- of conversation or confrontation; <as>as,
 <ex>face-to-face</ex> negotiations</as>.</def><br/
 <syn><b>Syn. --</b> person-to-person.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>having the front parts facing each other.</def><br/
 [<source>PJC</source>]</p>
@@ -985,7 +985,7 @@ the times call for.</q> <rj><qau>I. Taylor.</qau></rj><br/
 <hw>facilitated</hw> <pos>adj.</pos> <def>freed from difficulty or
 impediment. Contrasted with <ant>delayed</ant>.</def><br/
 <syn><b>Syn. --</b> expedited.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Facilitation</ent><br/
 <hw>Fa*cil`i*ta"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The act of
@@ -1395,7 +1395,7 @@ which, when multiplied together, form a product.</def><br/
 <p><sn>4.</sn> <def>One of the elements, circumstances, or influences
 which contribute to produce a result; a constituent; a contributory
 cause.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The materal and dynamical <qex>factors</qex> of nutrition.</q>
 <rj><qau>H. Spencer.</qau></rj><br/
@@ -1442,7 +1442,7 @@ and its several factors take the name of <xex>factorials</xex>.</def>
 unity up to any given number; <as>thus, 5 <ex>factorial</ex> is the
 product of 5 times four times three times two times one, or
 120</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Factoring</ent><br/
 <hw>Fac"tor*ing</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Math.)</fld>
@@ -2035,7 +2035,7 @@ homosexual; -- always used disparagingly and considered offensive.</def>
 <mark>[Slang, disparaging]</mark> <br/
 <syn><b>Syn. --</b> fagot, fag, fairy, pansy, queer, poof, poove,
 pouf.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a bundle of sticks and branches bound together; --
 same as <er>fagot{1}</er>.</def><br/
@@ -2048,7 +2048,7 @@ buckwheat family, including the buckwheat <spn>Fagopyrum
 esculentum</spn>; in some classifications included in the genus
 <gen>Polygonum</gen>.</def><br/
 <syn><b>Syn. --</b> genus <gen>Fagopyrum</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>fagot</ent><br/
 <hw>fag"ot</hw> <pr>(f<acr/g"<ucr/t)</pr> <pos>n.</pos> <ety>[F., prob.
@@ -2158,7 +2158,7 @@ England.</note><br/
 original place of manufacture.]</ety> <def>Glazed earthenware; esp., a
 fine variety that which is decorated with colorful designs in an opaque
 glaze.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Fail</ent><br/
 <hw>Fail</hw> <pr>(f<amac/l)</pr> <pos>v. i.</pos> <vmorph>[<pos>imp. &
@@ -2777,13 +2777,13 @@ in the movie "Meet Me In St. Louis", 1944)</qau></rj><br/
 <hw>fair and square</hw> <pos>adv.</pos> <def>justly; honestly;
 equitably; impartially. Opposite of <ant>unfairly</ant>.</def>
 <mark>[Colloq.]</mark><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>fair-and-square</ent><br/
 <hw>fair-and-square</hw> <pos>adj.</pos> <def>fair and honest; just.
 Opposite of <ant>unfair</ant>.</def> <mark>[Colloq.]</mark><br/
 <syn><b>Syn. --</b> honest.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fair catch</ent><br/
 <hw>Fair catch</hw>. <fld>(Football)</fld> <def>A catch made by a player
@@ -2812,7 +2812,7 @@ promising; <as>as, the <ex>fair-haired</ex> boy of the literary
 set</as>.</def> <mark>[prenominal]</mark> <mark>[informal]</mark><br/
 <syn><b>Syn. --</b> blue-eyed(prenominal), white-haired(prenominal),
 white-headed.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fairhood</ent><br/
 <hw>Fair"hood</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Fairness;
@@ -3106,7 +3106,7 @@ science, politics, or religion; especially <fld>(Theol.)</fld>, a system
 of religious belief of any kind; <as>as, the Jewish or Muslim
 <ex>faith</ex>; the Christian <ex>faith</ex></as>; also, the creed or
 belief of a Christian society or church.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Which to believe of her,<br/
 Must be a <qex>faith</qex> that reason without miracle<br/
@@ -5061,12 +5061,12 @@ book, or a science</as>.</def><br/
 <hw>familiarized</hw> <pos>adj.</pos> <def>having become
 familiar.</def><br/
 <syn><b>Syn. --</b> adjusted, acquainted.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>familiarizing</ent><br/
 <hw>familiarizing</hw> <pos>adj.</pos> <def>serving to
 familiarize.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Familiarly</ent><br/
 <hw>Fa"mil"iar*ly</hw>, <pos>adv.</pos> <def>In a familiar
@@ -6840,7 +6840,7 @@ heterogeneous ingredients.</q> <rj><qau>Hawthorne.</qau></rj><br/
 <p><sn>2.</sn> <def>Studiously sought; not easily or naturally deduced
 or introduced; forced; strained; hence, implausible or
 improbable.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>far-flung</ent><br/
 <hw>far-flung</hw> <pos>adj.</pos> <def>widely spread or distributed;
@@ -7054,7 +7054,7 @@ land.</def><br/
 practiced; land actually under cultivation or capable of supporting
 crops.</def><br/
 <syn><b>Syn. --</b> farming area.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Farmost</ent><br/
 <hw>Far"most`</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Most distant;
@@ -8076,7 +8076,7 @@ thrown with maximum velocity.</def><br/
 dash to get a shot at one's own basket as soon as possible after taking
 possession of the ball; -- often occurring after the opposing team has
 shot at their basket.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fasten</ent><br/
 <hw>Fas"ten</hw> <pr>(?)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p.
@@ -8643,7 +8643,7 @@ steel.<rdquo/ <rj><au>J. Barlow.</au></rj><br/
 <hw>fat-free</hw> <pos>adj.</pos> <def>containing no fat; -- of foods.
 Opposite of <ant>fat-containing</ant>.</def><br/
 <syn><b>Syn. --</b> fatless, nonfat.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fathead</ent><br/
 <hw>Fat"head`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
@@ -8658,7 +8658,7 @@ California; the redfish.</def><br/
 Opposite of <ant>smart</ant>.</def> <mark>[informal]</mark><br/
 <syn><b>Syn. --</b> blockheaded, boneheaded, loggerheaded, thick,
 thickheaded, thick-skulled, wooden-headed.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Father</ent><br/
 <hw>Fa"ther</hw> <pr>(f<aum/"<th/<etil/r)</pr>, <pos>n.</pos> <ety>[OE.
@@ -9165,7 +9165,7 @@ grow plump, thick, or fleshy; to be pampered.</def><br/
 <p><ent>fattened</ent><br/
 <hw>fattened</hw> <pos>adj.</pos> <def>fed until grown and ready for
 slaughter or for sale in the market; -- of market animals.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fattener</ent><br/
 <hw>Fat"ten*er</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One who, or that
@@ -9765,7 +9765,7 @@ wrong measure;</def> <specif>especially,</specif> <def>a slip or misstep
 in social etiquette; a blunder in conduct or manners that causes
 embarassment; <as>as, he committed the <ex>faux pas</ex> of mentioning
 John's former wife</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Favaginous</ent><br/
 <hw>Fa*vag"i*nous</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -10347,7 +10347,7 @@ chrysolite group. It is a silicate of iron.</def><br/
 become disconcerted or disturbed. A variant form of
 <er>Feeze</er>.</def> <ldquo/The perpetual need to learn new software
 doesn't <ex>faze</ex> him.<rdquo/<br/
-[<source>1913 Webster</source> <source>+PJC</source> ]</p>
+[<source>1913 Webster</source> + <source>PJC</source> ]</p>
 
 <p><ent>fazzolet</ent><br/
 <hw>faz"zo*let`</hw> <pr>(f<acr/z"z<osl/*l<ecr/t`)</pr>, <pos>n.</pos>
@@ -12058,7 +12058,7 @@ animal feed such as oats are placed in the bag, and it is fastened at
 the top of the head, covering the muzzle. The animal may then eat the
 contents while thus wearing the feedbag.</def><br/
 <syn><b>Syn. --</b> nosebag.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Feeder</ent><br/
 <hw>Feed"er</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>One who,
@@ -12094,7 +12094,7 @@ flow.</def><br/
 <p><sn>6.</sn> <def>A branch railroad, stage line, air route, or the
 like; a side line which increases the business of the main
 line.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <fld>(Mining)</fld> <sd>(a)</sd> <def>A small lateral
 lode falling into the main lode or mineral vein.</def> <au>Ure.</au>
@@ -12744,7 +12744,7 @@ larynx. The lion, tiger, and other large roaring cats were once included
 in <gen>Felis</gen> but are now assigned to the genus
 <gen>Panthera</gen>. The lynx (<spn>Felis lynx</spn>) is also called
 <spn>Lynx lynx</spn>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>fell</ent><br/
 <hw>Fell</hw> <pr>(f<ecr/l)</pr>, <def><pos>imp.</pos> of
@@ -14449,7 +14449,7 @@ restricted to the Carnivora.</def></p>
 [<source>1913 Webster</source>]</p>
 
 <p><note><hand/ Ferments are of two kinds: (<stype>a</stype>) Formed or organized ferments. (<stype>b</stype>) Unorganized or structureless ferments. The latter are now called <stype>enzymes</stype> and were formerly called <stype>soluble ferments</stype> or <stype>chemical ferments</stype>. Ferments of the first class are as a rule simple microscopic vegetable organisms, and the fermentations which they engender are due to their growth and development; as, the <stype>acetic ferment</stype>, the <stype>butyric ferment</stype>, etc. See <er>Fermentation</er>. Ferments of the second class, on the other hand, are chemical substances; as a rule they are proteins soluble in glycerin and precipitated by alcohol. In action they are catalytic and, mainly, hydrolytic. Good examples are pepsin of the dastric juice, ptyalin of the salvia, and disease of malt.  Before 1960 the term "ferment" to mean "enzyme" fell out of use.  Enzymes are now known to be <er>globular protein</er>s, capable of catalyzing a wide variety of chemical reactions, not merely hydrolytic.  The full set of enzymes causing production of ethyl alcohol from sugar has been identified and individually purified and studied.  See <er>enzyme</er>.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Intestine motion; heat; tumult; agitation.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -14538,7 +14538,7 @@ living organisms or enzymes. It differs in kind according to the nature
 of the ferment which causes it.</def> <note>In industrial microbiology
 <ex>fermentation</ex> usually refers to the production of chemical
 substances by use of microorganisms.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A state of agitation or excitement, as of the
 intellect or the feelings.</def><br/
@@ -14740,7 +14740,7 @@ thicket.</cd> <mark>[Eng.]</mark> <au>R. Browning.</au></cs><br/
 ferns.</def> [Narrower terms: <stype>braky </stype>]
 <ant>fernless</ant><br/
 <syn><b>Syn. --</b> ferny.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fernery</ent><br/
 <hw>Fern"er*y</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A place for rearing
@@ -14757,7 +14757,7 @@ ferns.</def><br/
 leaf shape; <as>as, the <ex>fernlike</ex> shadows of locust
 leaves</as>.</def><br/
 <syn><b>Syn. --</b> ferny.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fernticle</ent><br/
 <hw>Fern"ti*cle</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A freckle on the
@@ -14945,7 +14945,7 @@ length, of a pale yellow or white color, with red eyes. It is a native
 of Africa, but has been domesticated in Europe. Ferrets are used to
 drive rabbits and rats out of their holes. They are sometimes kept as
 pets.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ferret</ent><br/
 <hw>Fer"ret</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -15095,7 +15095,7 @@ for the World's Columbian Exposition in Chicago in 1893.</def>
 <note>Ferris wheels are often found at traveling fairs and at permanent
 amusement parks. The <stype>Reisenrad</stype> in Vienna is one of the
 world's largest and most famous Ferris wheels.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Ferro-</ent><br/
 <hw>Fer"ro-</hw> <pr>(<?/)</pr>. <fld>(Chem.)</fld> <def>A prefix, or
@@ -15117,7 +15117,7 @@ skeleton of iron or steel bars, strips, etc. Floors, columns, piles,
 water pipes, etc., have been successfully made of it. Called also
 <altname>armored concrete steel</altname>, and most commonly
 <altname>reenforced concrete</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Ferrocyanate</ent><br/
 <hw>Fer`ro*cy"a*nate</hw> <pr>(?)</pr>, <pos>n.</pos>
@@ -15463,7 +15463,7 @@ flower</as>.</def> <rj><au>A. R. Wallace.</au></rj><br/
 gamete to begin the development of an individual embryo; -- of female
 gametes.</def><br/
 <syn><b>Syn. --</b> impregnated, inseminated.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>made more suitable for growth of crops by addition
 of fertilizer{2}; -- of soil.</def><br/
@@ -16453,7 +16453,7 @@ opinions by certain other Islamic religious authorities on points of
 Islamic law, such as in Iran.</def> <altsp>[Also spelled
 <asp>fatwah</asp> and <asp>fatwa</asp>.]</altsp>
 <rj><au>Whitworth.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Feu</ent><br/
 <hw>Feu</hw> <pr>(f<umac/)</pr>, <pos>n.</pos> <ety>[See 2d
@@ -16785,11 +16785,11 @@ Of pale and bloodless emulation.</q> <rj><qau>Shak.</qau></rj><br/
 
 <p><ent>Fiance</ent><br/
 \'d8<hw>Fi`an`c<eacute/"</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.]</ety> <def>A betrothed man; the man to whom one is betrothed.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Fiancee</ent><br/
 \'d8<hw>Fi`an`c<eacute/e"</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.]</ety> <def>A betrothed woman; the woman to whom one is betrothed.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Fiants</ent><br/
 <hw>Fi"ants</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F. <ets>fiente</ets> dung.]</ety> <def>The dung of the fox, wolf, boar, or badger.</def><br/
@@ -17476,7 +17476,7 @@ cinnamonea</spn>.</syn><br/
 <p><sn>3.</sn> <fld>(Naut.)</fld> <def>an ornament on a ship's bow,
 curved like the volute or scroll at the head of a violin. Sometimes it
 serves the function of a <er>billhead</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>fiddleneck</ent><br/
 <hw>fiddleneck</hw> <pos>n.</pos> <def>hairy annual plant (<spn>Phacelia
@@ -18004,7 +18004,7 @@ conditions under which it will be used; <as>as, The Army
 <ex>field-tested</ex> the new tanks</as>. Used in contrast with testing
 in a laboratory or under controlled conditions.</def><br/
 <syn><b>Syn. --</b> field test.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fieldwork</ent><br/
 <hw>Field"work`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Mil.)</fld>
@@ -18125,7 +18125,7 @@ barbarous; fell. See <er>Ferocious</er>.</syn></p>
 ferocity; fury; vehemence.</def><br/
 <syn><b>Syn. --</b> ferocity, furiousness, fury, vehemence, violence,
 wildness, strength.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fieri facias</ent><br/
 \'d8<hw>Fi"e*ri fa"ci*as</hw> <pr>(?)</pr>. <ety>[L., cause it to be
@@ -18397,7 +18397,7 @@ l.</def><br/
 <hw>fifty-fifty</hw> <pos>adj.</pos> <def>equally large; -- of
 probabilities.</def><br/
 <syn><b>Syn. --</b> even.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>fifty-fifty</ent><br/
 <hw>fifty-fifty</hw> <pos>n.</pos> <def>a lottery in which the
@@ -19272,7 +19272,7 @@ species, parasitic when adult in various animals, including man. They
 may live within the blood, or in other bodily fluids, or within tissues
 or cavities of the body. Infection with such organisms may be
 transmitted by blood-sucking arthropods.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Filaria</ent><br/
 \'d8<hw>Fi*la"ri*a</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[NL., fr. L.
@@ -19280,7 +19280,7 @@ transmitted by blood-sucking arthropods.</def><br/
 comprised of certain nematodes, now classed as belonging to several
 genera within the family <fam>Onchocercidae</fam>. See
 <er>Onchocerca</er> and <er>Guinea worm</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Filarial</ent><br/
 <hw>Fi*la"ri*al</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn> <fld>(Zool.
@@ -19304,7 +19304,7 @@ the blood or tissues of the body causing blockage of lymphatic vessels.
 Death of the adult worms may lead to inflammation and permanent
 fibrosis; the condition may lead to serious symptoms, such as
 elephantiasis or blindness. See <er>river blindness</er></def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>filariid</ent><br/
 <hw>filariid</hw> <pos>adj.</pos> <def>of or pertaining to family
@@ -19358,7 +19358,7 @@ hazelnuts, especially the nuts from selected and cultivated trees. The
 American hazelnuts are of two other species, <spn>Corylus
 Americana</spn> and <spn>Corylus cornuta</spn>, and are also sometimes
 called <ex>filberts</ex>.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Bot.)</fld> <def>The tree bearing the filbert; the
 hazelnut tree.</def><br/
@@ -19996,7 +19996,7 @@ as much as supplies want; as much as gives complete satisfaction.</def>
 <p><sn>2.</sn> <def>That which fills; filling; filler; specif., an
 embankment, as in railroad construction, to fill a hollow or ravine;
 also, the place which is to be filled.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Filled cheese</ent><br/
 <hw>Filled cheese</hw>. <def>An inferior kind of cheese made from skim
@@ -20275,7 +20275,7 @@ opacity.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><sn>2.</sn> <def>hence, any thin layer covering a surface.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>A slender thread, as that of a cobweb.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -20441,7 +20441,7 @@ percolate.</def><br/
 <hw>filter-tipped</hw> <pos>adj.</pos> <def>having a tip designed to
 filter the smoke; -- of a cigarette or cigar; <as>as,
 <ex>filter-tipped</ex> cigarettes</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Filth</ent><br/
 <hw>Filth</hw> <pr>(f<icr/lth)</pr>, <pos>n.</pos> <ety>[OE.
@@ -21001,7 +21001,7 @@ or that which, finds;</def> <specif>specifically</specif>
 field of view, attached to a larger telescope, for the purpose of
 finding an object more readily, called also a <altname>finder
 telescope</altname> or <altname>finder scope</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Micros.)</fld> <def>A slide ruled in squares, so as
 to assist in locating particular points in the field of
@@ -21016,7 +21016,7 @@ century. At that time the phrase was also intended to imply
 <ldquo/modern<rdquo/ or <ldquo/up-to-date;<rdquo/ <as>as,
 <ex>fin-de-si<egrave/cle</ex> ideas</as>.</def> <note>As the twentieth
 century comes to a close, the meaning may change.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Findfault</ent><br/
 <hw>Find"fault`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A censurer or
@@ -21644,7 +21644,7 @@ finger used as a linear measure.</def><br/
 the end of a finger, for protection of the finger or to avoid soiling
 the object touched.</def><br/
 <syn><b>Syn. --</b> fingerstall, cot{3}.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fingered</ent><br/
 <hw>Fin"gered</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn> <def>Having
@@ -21737,7 +21737,7 @@ with a pointing index finger.</def><br/
 
 <p><ent>fingerprint</ent><br/
 <hw>fin"ger*print</hw> <pos>v. t.</pos> <def>to take an impression of the fingerprints of (a person); <as>as, to <ex>fingerprint</ex> applicants for a gun permit</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>fingerprinting</ent><br/
 <hw>fingerprinting</hw> <pos>n.</pos> <def>The procedure of taking inked impressions of a person's fingerprints.</def><br/
@@ -22325,7 +22325,7 @@ employer.</def> <ldquo/You can't <xex>fire</xex> me! I quit!<rdquo/<br/
 fires of, as of an engine;</cd> <specif>also,</specif>
 <mark>figuratively</mark>, <cd>to start up any machine.</cd> --
 <sn>2.</sn> <cd>to render enthusiastic; -- of people.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Fire</ent><br/
 <hw>Fire</hw>, <pos>v. i.</pos> <sn>1.</sn> <def>To take fire; to be
@@ -22380,7 +22380,7 @@ exploding. It seldom lasts more than a few seconds. Also called
 <altname>ball lightning</altname>, <altname>globe lightning</altname>,
 <altname>globular lightning</altname>, or
 <altname>kugelblitz</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>A large mass of fire caused by a large explosion, as
 of inflammable liquids or a nuclear device. The larger
@@ -22478,7 +22478,7 @@ explosive device consisting of a paper or cardboard cylinder having only
 sufficient explosive mixture to make a loud bang, ignited by a short
 fuse, and used mostly as an entertainment or in celebrations. Same as
 <er>Cracker</er>., <pos>n.</pos>, 3.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Firecrest</ent><br/
 <hw>Fire"crest`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
@@ -22491,7 +22491,7 @@ wren</altname>.</def><br/
 <hw>firedamp</hw> <pos>n.</pos> <def>a mixture of gases (mostly methane)
 that forms in coal mines and becomes explosive when mixed with air. It
 is a source of serious hazard in coal mining operations.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Firedog</ent><br/
 <hw>Fire"dog`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A support for wood
@@ -22566,7 +22566,7 @@ luminous winged insect, esp. luminous beetles of the family
 <gen>Photuris</gen>, in which both sexes are winged. The name is also
 applied to luminous species of <fam>Elaterid<ae/</fam>. See <er>Fire
 beetle</er>.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Firefly luciferin</ent><br/
 <hw>Fire"fly` lu*cif"er*in</hw> <pr>(?)</pr>, <pos>n.</pos>
@@ -22591,7 +22591,7 @@ supply large volumes of water to use in fighting a fire. They are
 commonly placed at intervals at the street edge of a sidewalk, spaced
 for convenience in suppressing fires in towns.</def><br/
 <syn><b>Syn. --</b> fireplug, plug.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fireless</ent><br/
 <hw>Fire"less</hw>, <pos>a.</pos> <def>Destitute of fire.</def><br/
@@ -22647,7 +22647,7 @@ large volumes of water to use in fighting a fire. They are commonly
 placed at intervals at the street edge of a sidewalk for convenience in
 suppressing fires in towns.</def><br/
 <syn><b>Syn. --</b> fire hydrant, plug.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>firepower</ent><br/
 <hw>firepower</hw> <pos>n.</pos> <sn>1.</sn> <fld>(military)</fld>
@@ -22811,7 +22811,7 @@ in war.</def></p>
 <p><sn>2.</sn> <pluf>pl.</pluf> <def>A pyrotechnic exhibition; an
 entertainment consisting of the discharge of fireworks{1}.</def>
 <mark>[Obs. in the sing.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Night before last, the Duke of Richmond gave a
 <qex>firework</qex>.</q> <rj><qau>Walpole.</qau></rj><br/
@@ -23331,7 +23331,7 @@ tops(predicate).</syn><br/
 <hw>first-string</hw> <pos>adj.</pos> <def>First to play in a game; not
 reserved as a substitute; -- of members of a team. Also used in
 non-sports contexts to mean <er>first-rate</er>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>first-year</ent><br/
 <hw>first-year</hw> <pos>adj.</pos> <def>Being in the first year of an
@@ -24651,7 +24651,7 @@ n.</pos> <conjf>fizzing</conjf>.]</vmorph> <ety>[Cf. Icel.
 fizzle, OSw. <ets>fisa</ets>, G. <ets>fisten</ets>, <ets>feisten</ets>.
 Cf. <er>Foist</er>.]</ety> <def>To make a hissing sound, such as that of
 a burning fuse or a bubbling carbonated beverage.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Fizz</ent><br/
 <hw>Fizz</hw>, <pos>n.</pos> <def>A hissing sound; <as>as, the
@@ -24680,7 +24680,7 @@ As plain as <qex>fizzling</qex>.</q> <rj><qau>B. Jonson.</qau></rj><br/
 <p><sn>2.</sn> <def>To make a ridiculous failure in an undertaking,
 especially after a good start; to achieve nothing.</def> <mark>[Colloq.
 or Low]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>A four-day rally in stocks <qex>fizzled</qex> yesterday amid
 renewed fears that strong economic growth may prompt the Federal Reserve
@@ -25683,7 +25683,7 @@ of flame; of a bright orange yellow color.</def>
 (<spn>Apogon maculatus</spn>) found in tropical Atlantic coastal
 waters.</def><br/
 <syn><b>Syn. --</b> <spn>Apogon maculatus</spn>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>flame flower</ent><br/
 <ent>flameflower</ent><br/
@@ -26400,7 +26400,7 @@ in the pan</ex>.</cd> -- <col><b>To flash in the pan</b></col>, <cd>to
 fail of success, especially after a normal or auspicious start.
 <mark>[Colloq.]</mark> See under <er>Flash</er>, a burst of light.</cd>
 <rj><au>Bartlett.</au></rj></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><syn><b>Syn.</b> -- <er>Flash</er>, <er>Glitter</er>, <er>Gleam</er>,
 <er>Glisten</er>, <er>Glister</er>.</syn> <usage> <xex>Flash</xex>
@@ -26478,7 +26478,7 @@ momentary brightness or show.</def><br/
 <p><sn>3.</sn> <def>The time during which a flash is visible; an
 instant; a very brief period; <as>as, I'll be back in a
 <ex>flash</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The Persians and Macedonians had it for a <qex>flash</qex>.</q>
 <rj><qau>Bacon.</qau></rj><br/
@@ -26980,7 +26980,7 @@ building;</def> <specif>especially,</specif> <def>a floor of a house,
 which forms a complete residence in itself; an apartment taking up a
 whole floor. In this latter sense, the usage is more common in British
 English.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>6.</sn> <fld>(Mining)</fld> <def>A horizontal vein or ore deposit
 auxiliary to a main vein; also, any horizontal portion of a vein not
@@ -27254,7 +27254,7 @@ depressed, dull, vapid, spiritless, or depressed below pitch.</def><br/
 <hw>flattened</hw> <pos>adj.</pos> <sn>1.</sn> <def>shaped like a thin
 sheet.</def><br/
 <syn><b>Syn. --</b> planate.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Biol)</fld> <def>flattened laterally along the
 whole length e.g. certain leafstalks or flatfishes.</def><br/
@@ -27525,7 +27525,7 @@ chariot.</q> <rj><qau>Arbuthnot.</qau></rj><br/
 <hw>Flaunt</hw>, <pos>v. t.</pos> <def>To display ostentatiously; to
 make an impudent show of.</def> <ldquo/If you've got it,
 <xex>flaunt</xex> it.<rdquo/<br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Flaunt</ent><br/
 <hw>Flaunt</hw>, <pos>n.</pos> <def>Anything displayed for show.</def>
@@ -30333,7 +30333,7 @@ indicate the level of the fuel surface, and thus the amount of fuel
 remaining.</def> <sd>(f)</sd> <def>A hollow elongated tank mounted under
 the wing of a seaplane which causes the plane to float when resting on
 the surface of the water.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>This reform bill . . . had been used as a <qex>float</qex> by the
 conservative ministry.</q> <rj><qau>J. P. Peters.</qau></rj><br/
@@ -32849,7 +32849,7 @@ fluff or nap; soft and downy.</def> <ldquo/The carpets were
 \'d8<hw>Fl<uum/"gel</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[G., a
 wing.]</ety> <fld>(Mus.)</fld> <sn>1.</sn> <def>A grand piano or a
 harpsichord, both being wing-shaped.</def> <mark>[archaic]</mark> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A <er>flugelhorn</er>.</def><br/
 [<source>PJC</source>]</p>
@@ -32888,7 +32888,7 @@ and gases as species. Water, air, and steam are <xex>fluids</xex>. By
 analogy, the term was sometimes applied to electricity and magnetism, as
 in phrases electric <xex>fluid</xex>, magnetic <xex>fluid</xex>, though
 not strictly appropriate; such usage has disappeared.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><mcol><col><b>Fluid dram</b></col>, <it>or</it> <col><b>Fluid
 drachm</b></col></mcol>, <cd>a measure of capacity equal to one eighth
@@ -33083,7 +33083,7 @@ through fear.</def><br/
 <hw>Flunk</hw>, <pos>v. t.</pos> <sn>1.</sn> <def>To fail in; to fail to
 pass (a test, examination, or course of study).</def> <mark>[Colloq.
 U.S.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>To shirk, as a task or duty.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -33258,7 +33258,7 @@ rays. This property is possessed by fluorspar, uranium glass, sulphide
 of calcium, and many other substances. It finds use in analytical
 instruments to detect or measure radiation, and in some commercial
 applications.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Fluorescent</ent><br/
 <hw>Flu`o*res"cent</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Having the
@@ -33585,7 +33585,7 @@ flushed.</def><br/
 especially significant in poker, where five cards of the same suit
 constitute a <ex>flush</ex>, which beats a straight but is beaten by a
 full house or four of a kind.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Flush</ent><br/
 <hw>Flush</hw>, <pos>a.</pos> <sn>1.</sn> <def>Full of vigor; fresh;
@@ -34374,7 +34374,7 @@ considerable distance, usually high in the air; also, the flight of a
 ball so struck; <as>as, it was caught on the <ex>fly</ex></as>. Also
 called <altname>fly ball</altname>.</def> <ldquo/a <xex>fly</xex> deep
 into right field<rdquo/<br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>18.</sn> <fld>(Cotton Manuf.)</fld> <def>Waste cotton.</def><br/
 [<source>Webster 1913 Suppl.</source>]</p>
@@ -34723,7 +34723,7 @@ Webster]), especially <spn>Glaucomys volans</spn> and <spn>Glaucomys
 sabrinus</spn>, having parachute-like folds of skin extending from the
 fore to the hind legs, which enable them to make very long, gliding
 leaps.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The species of Pteromys are large, with bushy tails, and
 inhabit southern Asia and the East Indies; those of Sciuropterus are
@@ -34807,7 +34807,7 @@ long handle, used to kill insects by striking them. The handle is
 typically about one foot long and the flat mesh at the end (usually of
 plastic) is about 5 inces square.</def><br/
 <syn><b>Syn. --</b> swatter.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>flytrap</ent><br/
 <hw>fly"trap</hw> <pr>(fl<imac/"tr<acr/p)</pr>, <pos>n.</pos>
@@ -34829,7 +34829,7 @@ bogs.</def><br/
 kinetic energy by rotating on a shaft, and by its momentum smoothes the
 operation of a reciprocating engine by reducing fluctuations of speed.
 It is used in certain types of machinery, such as automobiles.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ Flywheels rotating at high speed have also been proposed
 as a means to store kinetic energy for use as a low-polluting source of
@@ -34844,7 +34844,7 @@ AM (amplitude modulation), in which the signal modulates the amplitude,
 rather than the frequency of the carrier wave.</def>
 <mark>[acron.]</mark> <br/
 <syn><b>Syn. --</b> frequency modulation.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fm</ent><br/
 <hw>Fm</hw> <pos>prop. n.</pos> <def>The chemical symbol for
@@ -35060,7 +35060,7 @@ superstructure in the bow of a merchant ship where the crew is housed;
 -- the spelling is intended to reflect the common pronunciation among
 seamen.</def><br/
 <syn><b>Syn. --</b> forecastle.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Focus</ent><br/
 <hw>Fo"cus</hw> <pr>(f<omac/"k<ucr/s)</pr>, <pos>n.</pos>;
@@ -36355,7 +36355,7 @@ style</as>.</def><br/
 <mhw><hw>folktale</hw>, <hw>folk tale</hw></mhw> <pos>n.</pos> <def>a
 tale circulated by word of mouth among the common folk, especially one
 forming part of the tradition of a culture.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Follicle</ent><br/
 <hw>Fol"li*cle</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L.
@@ -36611,7 +36611,7 @@ process, plan, or project to full completion; <as>as, I appreciated his
 <ex>follow-through</ex> on his promise</as>. The term usually is used in
 reference to the period after some point in time at which the actor is
 given freedom to pursue the project.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Golf, Baseball, Tennis)</fld> <def>The remainder of
 a stroke with a club, bat, or racket after the ball has been
@@ -36629,7 +36629,7 @@ first examination is considered a <ex>follow-up</ex>. A second visit or
 phone call in pursuit of a sale or other request would also be a
 <ex>follow-up</ex>.</note><br/
 <syn><b>Syn. --</b> reexamination, review.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Journalism)</fld> <def>A subsequent story providing
 information discovered or events happening after a first story was
@@ -37738,7 +37738,7 @@ rectangular playing field. Outside the United States <ex>football</ex>
 refers to soccer, and in England, also to rugby, but in the United
 States the shape of the ball and the rules of the game are
 different.</def> <rj><au>Arbuthnot.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>Soccer or rugby.</def> <mark>[Brit.]</mark> <br/
 [<source>PJC</source>]</p>
@@ -39956,7 +39956,7 @@ forecast.</def> <rj><au>Johnson.</au></rj><br/
 predicting future events, usually based on extrapolation from past
 experience, and with varying degress of uncertainty.</def><br/
 <syn><b>Syn. --</b> prediction, foretelling.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Forecastle</ent><br/
 <hw>Fore"cas`tle</hw> <pr>(?; <xex>sailors say</xex> <?/)</pr>,
@@ -42090,7 +42090,7 @@ forward slowly; <as>as, to <ex>forge</ex> a ship forward</as>.</def><br/
 <def>Not genuine; counterfeit; -- used mostly of signatures and
 documents. See <er>forge</er>, <pos>v. t.</pos>, 4.</def><br/
 <syn><b>Syn. --</b> bad.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>shaped by strong pressure in a press, or by heatng
 and hammering; -- of metal objects.</def> <note>Also used metaphorically
@@ -43321,7 +43321,7 @@ entertainment event.</def><br/
 <hw>format</hw> <pos>v. t.</pos> <def>to set into a specific format; --
 of printed matter or data recorded on a data storage medium.</def><br/
 <syn><b>Syn. --</b> arrange.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Formate</ent><br/
 <hw>For"mate</hw> <pr>(f<ocir/r"m<asl/t)</pr>, <pos>n.</pos> <ety>[See
@@ -43753,7 +43753,7 @@ of statement or expression.</def> <rj><au>G. P. Marsh.</au></rj><br/
 <p><ent>formulated</ent><br/
 <hw>formulated</hw> <pos>adj.</pos> <def>reduced to a systematic form;
 reduced to a formula.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Formulation</ent><br/
 <hw>For`mu*la"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The act,
@@ -44766,7 +44766,7 @@ fruits called <prod>kumquats</prod>.</def><br/
 able to foretell events in the future of another person.</def><br/
 <syn><b>Syn. --</b> fortune teller, fortune-teller.</syn><br/
 -- <wordforms><wf>for"tune*tel`ling</wf>, <pos>n.</pos></wordforms><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fortunize</ent><br/
 <hw>For"tun*ize</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To regulate the
@@ -44920,7 +44920,7 @@ who forwards or promotes; a promoter.</def> <rj><au>Udall.</au></rj><br/
 <specif>specifically</specif>, <fld>(Com.)</fld> <def>one who transmits
 goods; a forwarding merchant, such as a <styp><ecol><b>freight
 forwarder</b></ecol></styp>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Bookbinding)</fld> <def>One employed in
 forwarding.</def><br/
@@ -45603,7 +45603,7 @@ f<oomac/`l<aum/rd")</pr>, <pos>n.</pos> <ety>[F.]</ety> <sn>1.</sn>
 <def>A thin, washable material of silk, or silk and cotton, usually with
 a printed pattern on it. It was originally imported from India, but now
 also made elsewhere.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>an article of clothing made of <er>foulard{1}</er>,
 such as a neckpiece.</def><br/
@@ -45654,7 +45654,7 @@ foul.</def><br/
 odor.</def><br/
 <syn><b>Syn. --</b> fetid, foul, funky, noisome, smelly, putrid,
 stinking.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Foul-spoken</ent><br/
 <hw>Foul"-spo`ken</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Using profane,
@@ -47068,7 +47068,7 @@ as in the distillation of liquids.</def><br/
 separating a mixture into portions of different composition, as in
 distillation or <cref>fractional crystallization</cref>.</def><br/
 <syn><b>Syn. --</b> fractional process.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Petroleum industry)</fld> <def>Separation of crude
 oil into components of differing composition by <cref>fractional
@@ -47609,7 +47609,7 @@ portable structure for protecting young plants from frost.</def>
 for use by the compositor.</def> <sd>(f)</sd> <def>a pair of glasses
 without the lenses; that part of a pair of glasses that excludes the
 lenses.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <fld>(Mach.)</fld> <def>A term applied, especially in
 England, to certain machines built upon or within framework; <as>as, a
@@ -47635,7 +47635,7 @@ To pay this debt of love but to a brother.</q>
 humor; temper; mood; <as>as, to be always in a happy
 <ex>frame</ex></as>. Same as <altname><er>frame of
 mind</er></altname></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <def>Contrivance; the act of devising or scheming.</def>
 <mark>[Obs.]</mark><br/
@@ -47873,7 +47873,7 @@ Devonshire.</def><br/
 <p><ent>Francophobe</ent><br/
 <hw>Francophobe</hw> <pos>prop. n.</pos> <def>a person who hates or
 fears France, French culture, or the French people.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Francophonic</ent><br/
 <ent>Francophone</ent><br/
@@ -48024,7 +48024,7 @@ matter, free of postage, or without charge; also, the sign, mark, or
 signature denoting that a letter or other mail matter is to go free of
 postage. Called also the <altname><ecol><b>franking
 privilege</b></ecol></altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>I have said so much, that, if I had not a <qex>frank</qex>, I must
 burn my letter and begin again.</q> <rj><qau>Cowper.</qau></rj><br/
@@ -48356,7 +48356,7 @@ often have secret initiation rites, and are named by the use of two or
 three Greek letters. The corresponding association for women students is
 called a <contr>sorority</contr>.</def><br/
 <syn><b>Syn. --</b> frat.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fraternization</ent><br/
 <hw>Fra`ter*ni*za"tion</hw> <pr>(? <or/ ?)</pr>, <pos>n.</pos> <def>The
@@ -48623,7 +48623,7 @@ called also <altname>paviin</altname> and
 also,
 <chname>7,8-dihydroxy-6-methoxy-coumarin-8-<beta/-D-glucoside</chname>;
 <chname>fraxetin-8-glucoside</chname>.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Fraxinus</ent><br/
 \'d8<hw>Frax"i*nus</hw> <pr>(?)</pr>, <pos>prop. n.</pos> <ety>[L., the
@@ -48641,7 +48641,7 @@ sambucifolia</spn>, the black ash or water ash.</note><br/
 <hw>fray</hw> <pr>(fr<amac/)</pr>, <pos>n.</pos> <ety>[Abbreviated from
 <ets>affray</ets>.]</ety> <def>An angry quarrel; an affray; contest;
 combat; broil.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Who began this bloody <qex>fray</qex>?</q>
 <rj><qau>Shak.</qau></rj><br/
@@ -48728,7 +48728,7 @@ Harris.</qau></rj><br/
 <hw>Fraz"zle</hw>, <pos>n.</pos> <sn>1.</sn> <def>The act or result of
 frazzling; the condition or quality of being frazzled; the tag end; a
 frayed-out end.</def> <mark>[Prov. Eng. & U. S.]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><q>My fingers are all scratched to <qex>frazzles</qex>.</q>
 <rj><qau>Kipling.</qau></rj><br/
@@ -49173,7 +49173,7 @@ and informal; <as>as, an informal <ex>free-and-easy</ex> manner</as>.
 Opposite of <ant>stiff</ant>, <ant>starchy</ant>,
 <ant>formal</ant>.</def><br/
 <syn><b>Syn. --</b> casual.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>lacking normal concern for propriety.</def><br/
 <syn><b>Syn. --</b> free-and-easy.</syn><br/
@@ -49340,7 +49340,7 @@ services.</cd></cs></p>
 <p><ent>freedwoman</ent><br/
 <hw>freedwoman</hw> <pos>n.</pos> <def>a woman who has been freed from
 slavery. Correlative of <contr>freedman</contr>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>free enterprise</ent><br/
 <hw>free enterprise</hw> <pos>n.</pos> <sn>1.</sn> <def>an economic
@@ -49351,7 +49351,7 @@ interference in economic decisions; also, the political doctrine
 advocating such a system as the economic system of a country.</def>
 <wns>[wns=1]</wns><br/
 <syn><b>Syn. --</b> market economy, laissez-faire economy.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The conduct of business according to the principles
 of the free enterprise doctrine; the conduct of economic activity
@@ -49489,7 +49489,7 @@ independently of other organisms; not parasitic or commensal.</def>
 <note>eating other organisms is not considered "dependence" in this
 sense.</note><br/
 <syn><b>Syn. --</b> nonparasitic, nonsymbiotic.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Free-love</ent><br/
 <hw>Free"-love`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The doctrine or
@@ -49556,7 +49556,7 @@ who has the right to vote at elections. See <er>Liveryman</er>.</def>
 <hw>Free"-mar`tin</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
 <def>An imperfect female calf, twinborn with a male, which is sterile as
 a result of exposure to masculinizing hormones.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Freemason</ent><br/
 <hw>Free"ma`son</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One of an ancient
@@ -49870,7 +49870,7 @@ drying techniques and caused less damage or deterioration to sensitive
 substances. It is used primarily as a method to preserve foods or
 substances, and permit storage without deterioration.</note><br/
 <syn><b>Syn. --</b> lyophilized, lyophilised.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Freeze-dry</ent><br/
 <hw>Freeze"-dry`</hw> <pr>(fr<emac/z"-dr<imac/`)</pr>, <pos>v. t.</pos>
@@ -52016,7 +52016,7 @@ family at one time included the sparrows of the family
 <fam>Emberizinae</fam>, but has more recently been restricted in
 usage.</def><br/
 <syn><b>Syn. --</b> family <fam>Fringillidae</fam>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Fringilline</ent><br/
 <hw>Frin*gil"line</hw> <pr>(?)</pr>, <pos>a.</pos> <fld>(Zool.)</fld>
@@ -52988,7 +52988,7 @@ disposition, sometimes of impudence; seeming; <as>as, a bold
 <specif>hence,</specif> <def>an attitude and demeanor intended to
 represent one's feelings, even if not actually felt; <as>as, to put on a
 good <ex>front</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>With smiling <qex>fronts</qex> encountering.</q>
 <rj><qau>Shak.</qau></rj><br/
@@ -53501,7 +53501,7 @@ donuts</as>.</def><br/
 with a very fine grain, reminiscent of the surface texture of frost;
 <as>as, <ex>frosted</ex> glass</as>. Opposed to <ant>polished</ant> or
 <ant>burnished</ant>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q><qex>Frosted</qex> work is introduced as a foil or contrast to
 burnished work.</q> <rj><qau>Knight.</qau></rj><br/
@@ -54933,7 +54933,7 @@ bonk.</syn><br/
 <hw>fucked-up</hw> <pos>adj.</pos> <def>snarled or stalled in complete
 confusion.</def> <mark>[Vulgar slang]</mark><br/
 <syn><b>Syn. --</b> snafued, fouled up.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>fucker</ent><br/
 <hw>fucker</hw> <pos>n.</pos> <def>a stupid foolish man.</def>
@@ -55872,7 +55872,7 @@ the recession developed into <ex>full-blown</ex> depression; a
 shape, with well-developed breasts.</def> <mark>[informal]</mark><br/
 <syn><b>Syn. --</b> bosomy, buxom, curvaceous, sonsie, sonsy,
 voluptuous.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Full-bottomed</ent><br/
 <hw>Full"-bot"tomed</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn>
@@ -57505,7 +57505,7 @@ imperfecti</er>). Some of the forms, such as the yeasts, appear as
 single-celled microorganisms, but all of the fungi are are eukaryotic,
 thus distinguishing them from the prokaryotic microorganisms of the
 kingdom <it>Monera</it>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ The <ex>Fungi</ex> appear to have originated by
 degeneration from various alg<ae/, losing their chlorophyll on assuming
@@ -57589,7 +57589,7 @@ divided into the orders <ord>Sph<ae/ropsidales</ord>,
 <ord>Melanconiales</ord>, and <ord>Moniliales</ord>. It includes the
 genera <gen>Penicillium</gen> and <gen>Aspergillus</gen>, which
 reproduce asexually by means of conidia.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Fungilliform</ent><br/
 <hw>Fun*gil"li*form</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Shaped like a
@@ -58893,7 +58893,7 @@ for safety in an electric circuit. When the current increases beyond a
 certain safe strength, the metal melts, interrupting the circuit and
 thereby preventing possibility of damage. It serves the same function as
 a <contr>circuit breaker</contr>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>fused</ent><br/
 <hw>fused</hw> <pos>adj.</pos> <def>joined together into a
@@ -58952,7 +58952,7 @@ undesirable ingredient, and consisting of several of the higher alcohols
 and compound ethers, but mostly of amyl alcohol;</def>
 <specif>hence,</specif> <def>amyl alcohol or a mixture of amyl
 alcohols.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>fuselage</ent><br/
 <hw>fu"se*lage</hw> <pos>n.</pos> <ety>[F. <ets>fusel</ets>

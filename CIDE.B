@@ -50,7 +50,7 @@ h<aum/).</note><br/
 <hw>B-52</hw> <pos>n.</pos> <def>A large long-range bomber airplane of
 the U. S. military aircraft fleet; <it>B-</it> stands for bomber. It has
 the capability of delivering nuclear weapons.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Ba</ent><br/
 <hw>Ba</hw> <pr>(b<aum/)</pr>, <pos>v. t.</pos> <ety>[Cf. OF.
@@ -581,7 +581,7 @@ walk, and usually having a fabric support that permits the child to sit.
 Called also <altname>walker</altname> and
 <altname>go-cart</altname>.</def><br/
 <syn><b>Syn. --</b> walker, go-cart</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Bac</ent><br/
 <hw>Bac</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[F. See <er>Back</er> a
@@ -1526,7 +1526,7 @@ tending to drive the piston in a direction reverse to that in which it
 should travel; also called a <altname>knock</altname> or
 <altname>ping</altname>.</def> <sd>(b)</sd> <def>an explosion in the
 exhaust passages of an internal combustion engine.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Back-fire</ent><br/
 <ent>Backfire</ent><br/
@@ -1546,7 +1546,7 @@ external jet of mixed gas and air.</def> --
 <sn>1.</sn> <def>a word invented (usually unwittingly by subtracting an
 affix) on the assumption that a familiar word derives from it, such as
 <examp>emote</examp> from emotion.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>the process of inventing a
 back-formation{1}.</def><br/
@@ -1581,7 +1581,7 @@ together, each tray containing two <ldquo/tables<rdquo/.</cd></cs><br/
 to beat by ending the game before the loser is clear of his first
 <ldquo/table<rdquo/. When played for betting purposes, the winner in
 such a case scores three times the wagered amount.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>background</ent><br/
 <hw>back"ground`</hw> <pr>(<?/)</pr>, <pos>n.</pos>
@@ -1660,7 +1660,7 @@ people.</cd> <col><b>deep background</b></col>, <fld>(Journalism)</fld>
 <cd>the status of an interview which must not be quoted in a
 publication, even without attribution. Compare
 <er>background</er>{8}.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>backgrounding</ent><br/
 <hw>back"ground*ing</hw> <pos>n.</pos> <fld>(Computers)</fld> <def>The
@@ -2111,7 +2111,7 @@ aquatic insects of the family <fam>Notonectidae</fam> (such as
 <styp><spn>Notonecta undulata</spn></styp>) that swim on their backs and
 may inflict painful bites; -- also called <altname>boat
 bug</altname>.</def> <au>[RHUD]</au><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>back-to-back</ent><br/
 <hw>back-to-back</hw> <pos>adj.</pos> <sn>1.</sn> <def>occurring
@@ -2360,7 +2360,7 @@ partly cleared grounds on the frontiers.</def><br/
 forest in or beyond the new settlements, especially on the western
 frontiers of the United States in former times.</def> <rj><au>Fisher
 Ames.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Backworm</ent><br/
 <hw>Back"worm`</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[2d
@@ -2640,7 +2640,7 @@ bacteria.</def> -- <wordforms><wf>Bac*te`ri*o*scop"ic</wf> <pr>(#)</pr>,
 <p><ent>bacteriostasis</ent><br/
 <hw>bacteriostasis</hw> <pos>n.</pos> <def>inhibition of the growth of
 bacteria, without outright killing of the organism.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>bacteriostat</ent><br/
 <hw>bacteriostat</hw> <pos>n.</pos> <def>a chemical or biological
@@ -2699,7 +2699,7 @@ in fermentation, while others appear to be the cause of certain
 infectious diseases. The branch of science with studies bacteria is
 <er>bacteriology</er>, being a division of <er>microbiology</er>. See
 <er>Bacillus</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>bacterize</ent><br/
 <hw>bacterize</hw> <pos>v.</pos> <def>to subject to the action of
@@ -2734,7 +2734,7 @@ camel.</cd></cs><br/
 <hw>baculiform</hw> <pos>adj.</pos> <def>shaped like a rod.</def><br/
 <syn><b>Syn. --</b> baccilar, bacillary, bacilliform,
 rod-shaped.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Baculine</ent><br/
 <hw>Bac"u*line</hw> <pr>(<?/)</pr>, <pos>a.</pos> <ety>[L.
@@ -3286,7 +3286,7 @@ nk.</def><br/
 <au>RHUD</au>]</ety> <def>a glazed leavened doughnut-shaped roll with a
 hard crust.</def> <note>A similar roll in Russia is called a
 <it>bublik</it>.</note><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>bagful</ent><br/
 <hw>bag"ful</hw> <pr>(b<acr/g"f<usdot/l)</pr>, <pos>n.</pos> <def>The
@@ -4807,7 +4807,7 @@ pigeon.</def><br/
 <def>Having a bald head; lacking hair on all or most of the scalp; --
 also called <altname>bald</altname> and <altname>bald-pated</altname>;
 <as>as, a <ex>bald-headed</ex> gentleman</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Baldly</ent><br/
 <hw>Bald"ly</hw>, <pos>adv.</pos> <def>Nakedly; without reserve;
@@ -4874,7 +4874,7 @@ kind of reddish, moderately acid, winter apple.</def>
 <hw>baldy</hw> <pos>n.</pos> <def>a person who has a bald head; -- a
 deprecatory term.</def><br/
 <syn><b>Syn. --</b> baldhead, baldpate.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Bale</ent><br/
 <hw>Bale</hw> <pr>(b<amac/l)</pr>, <pos>n.</pos> <ety>[OE.
@@ -5277,7 +5277,7 @@ greater than the batter's shoulder nor less than his knee (i.e. it is
 outside the strike zone). If the pitcher pitches four balls before three
 strikes are called, the batter advances to first base, and the action of
 pitching four balls is called a <partof>walk</partof>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>10.</sn> <def>a testicle; usually used in the plural.</def>
 <mark>[vulgar]</mark> <br/
@@ -5344,7 +5344,7 @@ origin; cf. Gr. <grk>ba`llein</grk> to toss or throw, or
 <pos>n.</pos>]</ety> <sn>1.</sn> <def>A social assembly for the purpose
 of dancing; -- usually applied to an occasion lavish or
 formal.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A very enjoyable time; <as>as, we had a
 <ex>ball</ex> at the wedding</as>.</def><br/
@@ -5581,7 +5581,7 @@ missile weapons by means of an engine.</def><br/
 
 <p><sn>2.</sn> <def>Pertaining to ballistics{2}, or to a projectile in a
 gravitational field.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>frenzied; very angry; -- used mostly in the phrase
 <col><b>go ballistic</b></col>.</def> <mark>[Colloq.]</mark> <br/
@@ -5719,7 +5719,7 @@ fish</er>.</def><br/
 practice of managing balloons or voyaging in them; the sport of riding
 in balloons.</def><br/
 <syn>balloonry (archaic)</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Stock Exchange)</fld> <def>The process of
 temporarily raising the value of a stock, as by fictitious sales.</def>
@@ -5742,7 +5742,7 @@ aloft.</def><br/
 <hw>Bal*loon"ry</hw> <pr>(<?/)</pr>, <pos>n.</pos> <def>The art or
 practice of ascending in a balloon; an older term for
 <er>ballooning</er>.</def> <mark>[Archaic]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ballot</ent><br/
 <hw>Bal"lot</hw> <pr>(b<acr/l"l<ucr/t)</pr>, <pos>n.</pos> <ety>[F.
@@ -5757,7 +5757,7 @@ Any printed or written ticket used in voting.</def><br/
 <p><sn>2.</sn> <def>The act of secret voting, whether by balls, written
 or printed ballots or tickets, or by use of a voting machine; the system
 of voting secretly.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The insufficiency of the <qex>ballot</qex>.</q>
 <rj><qau>Dickens.</qau></rj><br/
@@ -5814,7 +5814,7 @@ feet, without jerking out.</def><br/
 <ets>ballottage</ets>.]</ety> <def>In France, a second ballot taken
 after an indecisive first ballot to decide between two or several
 candidates; a <altname>runoff election</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Ballotation</ent><br/
 <hw>Bal`lo*ta"tion</hw> <pr>(<?/)</pr>, <pos>n.</pos> <def>Voting by
@@ -5854,7 +5854,7 @@ pen</altname>.</def><br/
 <p><ent>Ballproof</ent><br/
 <hw>Ball"proof`</hw> <pr>(<?/)</pr>, <pos>a.</pos> <def>Incapable of
 being penetrated by balls from firearms; bulletproof.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Ballroom</ent><br/
 <hw>Ball"room`</hw> <pr>(<?/)</pr>, <pos>n.</pos> <def>A room for balls
@@ -6255,13 +6255,13 @@ building, or as a guard railing on a staircase; -- it serves as a guard
 to prevent people from falling.</def><br/
 <syn><b>Syn. --</b> bannister, banister, balusters, handrail, guard
 rail.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Balzac</ent><br/
 <hw>Balzac</hw> <pos>n.</pos> <def>Honore de Balzac, a French novelist;
 b. 1799, d. 1850.</def> <mark>[Person]</mark> <br/
 <syn><b>Syn. --</b> Honore Balzac.</syn>
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Balzacian</ent><br/
 <hw>Balzacian</hw> <pos>adj.</pos> <def>of, pertaining to, or
@@ -6616,7 +6616,7 @@ singer, and is often located in a night club where the patrons may dance
 to its music. The <ex>big bands</ex> were popular from the late 1920's
 to the 1940's. Contrasted with <er>combo</er>, which has fewer
 players.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Band</ent><br/
 <hw>Band</hw> <pr>(b<acr/nd)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. &
@@ -6702,7 +6702,7 @@ problem.</def> <note>The term has been used metaphorically to mean an
 <sig>ineffective cosmetic solution</sig>, when used on a serious
 problem.</note><br/
 <syn><b>Syn. --</b> quick fix, quickie, quicky.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Bandala</ent><br/
 \'d8<hw>Ban*da"la</hw> <pr>(<?/)</pr>, <pos>n.</pos> <def>A fabric made
@@ -7209,7 +7209,7 @@ bracelet, bangle.]</ety> <def>An ornamental circlet, of glass, gold,
 silver, or other material, worn mostly by women, upon the wrist or
 ankle; a ring bracelet. It differs from other bracelets in being rigid
 and not articulated, in contrast to bracelets made of links.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Bangle ear</b></col>, <cd>a loose hanging ear of a horse,
 like that of a spaniel.</cd></cs><br/
@@ -7320,7 +7320,7 @@ exile; outlawry.</syn><br/
 balustrade of a staircase. Formerly used in this sense mostly in the
 plural, now mostly in the singular.</def> <altsp>[Also spelled
 <asp>bannister</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>He struggled to ascend the pulpit stairs, holding hard on the
 <qex>banisters</qex>.<rj> <qau>Sir W. Scott.</qau></rj></q></p>
@@ -7492,7 +7492,7 @@ and pay his losses.</def><br/
 which the players are allowed to draw; in Monopoly, the fund of money
 used to pay bonuses due to the players, or to which they pay
 fines.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>6.</sn> <def>a place where something is stored and held available
 for future use;</def> <specif>specifically</specif>, <def>an
@@ -7637,7 +7637,7 @@ issued by a Federal Reserve Bank; <as>as, he peeled off five
 one-thousand-zloty banknotes</as>.</def><br/
 <syn><b>Syn. --</b> bill, note, government note, bank bill, banker's
 bill, bank note, Federal Reserve note, greenback.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>bank on</ent><br/
 <hw>bank on</hw>, <pos>v. t.</pos> <def>Depend on; be confident
@@ -7649,7 +7649,7 @@ of.</def><br/
 one's person.</def> <rdquo/He shot his <ex>bankroll</ex> on a bob-tailed
 nag.<rdquo/<br/
 <syn><b>Syn. --</b> roll, wad.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>one's total supply of money; funds.</def><br/
 [<source>PJC</source>]</p>
@@ -8856,7 +8856,7 @@ which food is cooked, usually outdoors; -- also called a
 <p><sn>2.</sn> <def>A social entertainment, where people assemble,
 usually in the open air, at which a meal is prepared on a barbecue
 grill.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>A floor, on which coffee beans are
 sun-dried.</def><br/
@@ -9015,7 +9015,7 @@ spelt <asp>berberry</asp>.]</altsp><br/
 <p><ent>barbershop</ent><br/
 <hw>barbershop</hw> <pos>n.</pos> <def>a shop where a barber works,
 especially one where men can get their hair cut.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Barbet</ent><br/
 <hw>Bar"bet</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[F.
@@ -10470,7 +10470,7 @@ degree of embellishment.</def><br/
 
 <p><sn>2.</sn> <def>Hence, overly complicated, or ornamented to excess;
 in bad taste; grotesque; odd.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>Irregular in form; -- said esp. of a
 pearl.</def><br/
@@ -10688,7 +10688,7 @@ of greater length than breadth, and bulging in the middle, made of
 staves bound with hoops, and having flat ends or heads; <as>as, a
 cracker <ex>barrel</ex></as>. Sometimes applied to a similar cylindrical
 container made of metal, usually called a <contr>drum</contr>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The quantity which constitutes a full barrel. This
 varies for different articles and also in different places for the same
@@ -11008,7 +11008,7 @@ and countries colonized by Spain, a village, ward, or district outside a
 town or city to whose jurisdiction it belongs; in Spanish-speaking areas
 of cities in the United States, it is a neighborhood, ward, or quarter
 inside a town.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Barrister</ent><br/
 <hw>Bar"ris*ter</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[From
@@ -12072,7 +12072,7 @@ various fungi of the subdivision Basidiomycota.</def><br/
 <p><ent>Basidiomycetes</ent><br/
 \'d8<hw>Ba*sid`i*o*my*ce"tes</hw> <pr>(?)</pr>, <pos>n. pl.</pos> <def>a
 phylum of fungi with the Basidiomycota</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>basidiomycetous</ent><br/
 <hw>basidiomycetous</hw> <pos>adj.</pos> <def>of or pertaining to
@@ -12098,7 +12098,7 @@ the Basidiomycetes were defined as "co<oum/rdinate with the
 mentioned.</note><br/
 <syn><b>Syn. --</b> Basidiomycota, subdivision Basidiomycota,
 subdivision Basidiomycotina.</syn><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Basidiomycotina</ent><br/
 <hw>Basidiomycotina</hw> <pos>n.</pos> <def>same as
@@ -12561,7 +12561,7 @@ collector remains in the aisle.</cd> <col><b>waste basket</b></col>,
 commonly shaped like a truncated cone, with the wide end open and at the
 top. Vessels of other shapes, such as oblong containers, are also called
 <ex>waste baskets</ex>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Basket</ent><br/
 <hw>Bas"ket</hw>, <pos>v. t.</pos> <def>To put into a basket.</def>
@@ -12578,7 +12578,7 @@ circular rim which is held ten feet above the court. A goal scored by
 passing the basketball through the basket may count from one to three
 points, depending on the situation in which it was thrown.</def><br/
 <syn><b>Syn. --</b> basketball game.</syn><br/
-[<source>Webster 1913 Suppl.</source> <source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> <source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The inflatable ball used in the game of
 basketball.</def><br/
@@ -13247,7 +13247,7 @@ committed by the court.</def> <rj><au>Mozley & W.</au></rj><br/
 warlike South African people of the Bantu stock, divided into many
 tribes, at one time subjected by the English. They formerly practiced
 cannibalism, but have now adopted many European customs.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Basyle</ent><br/
 <hw>Bas"yle</hw> <pr>(b<acr/s"<icr/l <it>or</it> b<amac/s"<icr/l)</pr>,
@@ -13286,7 +13286,7 @@ comfortables; batting.</def><br/
 
 <p><sn>4.</sn> <def>A part of a brick with one whole end; a
 brickbat.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>5.</sn> <fld>(Mining)</fld> <def>Shale or bituminous shale.</def>
 <rj><au>Kirwan.</au></rj><br/
@@ -13331,7 +13331,7 @@ baseball; when used with a numerical postmodifier it indicates a
 baseball player's performance (as a decimal) at bat; <as>as, he
 <ex>batted</ex> .270 in 1993 (i.e. he got safe hits in 27 percent of his
 official turns at bat)</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Bat</ent><br/
 <hw>Bat</hw>, <pos>v. t. & i.</pos> <sn>1.</sn> <def>To bate or flutter,
@@ -13843,7 +13843,7 @@ a bath, usually a permanent fixture in a bathroom; it is an open
 container that is filled with water, in which a person immerses himself
 for the purpose of washing the body.</def><br/
 <syn><b>Syn. --</b> bath, tub.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>bathyal</ent><br/
 <hw>bathyal</hw> <pos>adj.</pos> <def>of or pertaining to
@@ -13906,7 +13906,7 @@ science of sounding, or measuring depths in the sea.</def><br/
 apparatus (lowered by a cable) for underwater exploration; it is
 constructed with a strong steel shell to withstand high pressures at the
 ocean bottom.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Batidaceae</ent><br/
 <hw>Batidaceae</hw> <pos>n.</pos> <def>a natural family coextensive with
@@ -14057,7 +14057,7 @@ loony; demented; batty.</def><br/
 <plw>Batsmen</plw> <pr>(<?/)</pr>.</plu> <def>The one who wields the bat
 in cricket, baseball, etc.; in baseball, the <ex>batsman</ex> is usually
 called the <altname>batter</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Batwing</ent><br/
 <ent>Bat's-wing</ent><br/
@@ -14127,7 +14127,7 @@ body.</def> <mark>[Obs.]</mark> <rj><au>Shak.</au></rj><br/
 body of troops; esp. a body of troops or an army in battle array.</def>
 <mark>[archaic]</mark> <ldquo/The whole <xex>battalion</xex>
 views.<rdquo/ <rj><au>Milton.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Mil.)</fld> <def>An infantry command of two or more
 companies, which is the tactical unit of the infantry, or the smallest
@@ -14317,7 +14317,7 @@ gently backward.</def><br/
 <hw>Bat"ter</hw> <pr>(b<acr/t"t<etil/r)</pr>, <pos>n.</pos> <def>The one
 who wields the bat in baseball; the one whose turn it is at bat;
 formerly called the <altname>batsman</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>battered</ent><br/
 <hw>battered</hw> <pos>adj.</pos> <sn>1.</sn> <def>In deplorable
@@ -14670,7 +14670,7 @@ armor-plated warship built of steel and heavily armed, generally having
 over ten thousand tons displacement, and intended to be fit to combat
 the heaviest enemy ships in line of battle; the most heavily armed and
 armored class of warship at any given time.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Battologist</ent><br/
 <hw>Bat*tol"o*gist</hw> <pr>(<?/)</pr>, <pos>n.</pos> <def>One who
@@ -15358,7 +15358,7 @@ proper alignment, they are locked in place. It is designed for rapid
 coupling and decoupling, requiring the turning of one part through only
 a small arc, in place of a screw-type arrangement, which requires
 several full turns.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Bayonet</ent><br/
 <hw>Bay"o*net</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -15708,7 +15708,7 @@ ship</as>.</def><br/
 <hw>Beach" comb`er</hw> <pr>(<?/)</pr>. <def>A long, curling wave
 rolling in from the ocean. See <er>Comber</er>.</def> <mark>[Amer.,
 archaic]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>beachcomber</ent><br/
 <hw>beachcomber</hw>. <altsp>[Written also <asp>beach-comber</asp> or
@@ -17568,7 +17568,7 @@ of two tones not quite in unison. See <er>Beat</er>, <pos>v. i.</pos>,
 <as>as, a watchman's <ex>beat</ex></as>; analogously, for newspaper
 reporters, the subject or territory that they are assigned to cover;
 <as>as, the Washington <ex>beat</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>6.</sn> <def>A place of habitual or frequent resort.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -19574,7 +19574,7 @@ broth.</cd></cs><br/
 American bison and domestic cattle, usually being genetically <frac38/
 bison and <frac58/ domestic bovine; -- it yields leaner beef than
 conventional breeds.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>beefburger</ent><br/
 <hw>beef"burg*er</hw> <pos>n.</pos> <def>a fried cake of minced beef
@@ -22594,7 +22594,7 @@ warlike conflict; warfare.</def><br/
 <p><sn>3.</sn> <def>an aggressively hostile or warlike attitude or
 nature; a readiness to fight or offend, with little or no
 provocation.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Belligerent</ent><br/
 <hw>Bel*lig"er*ent</hw> <pr>(<?/)</pr>, <pos>a.</pos> <ety>[L.
@@ -24827,7 +24827,7 @@ trademark for one brand of amphetamine; -- also used generically for any
 brand of amphetamine.</def> <mark>[slang]</mark> <altsp>[Also spelled
 <asp>benny</asp>.]</altsp><br/
 <syn><b>Syn. --</b> Benzedrine.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>benniseed</ent><br/
 <hw>benniseed</hw> <pos>n.</pos> <def>the small oval seed of the sesame
@@ -25487,7 +25487,7 @@ tranquil character, having a lulling effect; a cradle song.</def><br/
 with white wine, shallots, parsley and fish stock; -- also called
 <altname>Bercy sauce</altname>.</def><br/
 <syn><b>Syn. --</b> Bercy butter.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Berdash</ent><br/
 <hw>Ber"dash</hw> <pr>(<?/)</pr>, <pos>n.</pos> <def>A kind of
@@ -25589,7 +25589,7 @@ Locks</er>, in Dictionary of Noted Names in Fiction.]</ety>
 <hw>beret</hw> <pos>n.</pos> <def>a cap made of soft cloth with no brim
 or bill, widening somewhat outward from a close-fitting headband to a
 flat top, which often has a button or tab in its center.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Beretta</ent><br/
 <hw>Be*ret"ta</hw> <pr>(<?/)</pr>, <pos>n.</pos> <def>Same as
@@ -25781,7 +25781,7 @@ is of mass number 247.07, decaying by alpha-emission with a half-life of
 1,400 years. The isotope with atomic weight 249 has a half-life of 314
 days, and was isolated in weighable quantities.</def><br/
 <syn><b>Syn. --</b> Bk.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Berlin</ent><br/
 <hw>Berlin</hw> <pos>prop. n.</pos> <fld>(Geography)</fld> <def>The
@@ -28369,7 +28369,7 @@ extraction from the outer bark of the common European white birch
 system, which is the main constituent of that extract, and which may be
 obtained crystalline; -- called also <altname>birch
 camphor</altname>.</def> <rj><au>Watts.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Betumble</ent><br/
 <hw>Be*tum"ble</hw> <pr>(<?/)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp.
@@ -30533,7 +30533,7 @@ its orbit, and may be fragments of the comet.</def><br/
 <p><ent>Bielid</ent><br/
 <hw>Bie"lid</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Astron.)</fld>
 <def>See <er>Andromede</er> and cf. <er>Biela's comet</er>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Biennial</ent><br/
 <hw>Bi*en"ni*al</hw> <pr>(<?/)</pr>, <pos>a.</pos> <ety>[L.
@@ -31149,7 +31149,7 @@ Southern United States. The trumpet creeper (also called the trumpet
 vine), with large red tubular flowers, was formerly considered to be of
 this genus, but is now classified as <spn>Campsis
 radicans</spn>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>any member of the family <fam>Bignoniaceae</fam>,
 including the <stype>bignonia{1}</stype>, <stype>catalpa</stype>,
@@ -31982,7 +31982,7 @@ which bills are posted; a bulletin board.</def>
 <specif>especially,</specif> <def>A large board out of doors and visible
 to passers-by, on which the space is rented for advertising purposes;
 also, the advertising displayed on such a board.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Bill book</ent><br/
 <hw>Bill" book`</hw> <pr>(<?/)</pr>. <fld>(Com.)</fld> <def>A book in
@@ -32251,7 +32251,7 @@ post handbills or posters in public places.</def><br/
 <hw>Bil"ly</hw> <pr>(<?/)</pr>, <pos>n.</pos> <sn>1.</sn> <def>A club;
 esp., a policeman's club. Also called <altname>billy
 club</altname></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Wool Manuf.)</fld> <def>A slubbing or roving
 machine.</def><br/
@@ -33595,7 +33595,7 @@ egg-whites. Rats or chick on a diet high in raw egg-white may develop
 skin lesions and retarded growth, which can be prevented by adding
 biotin to the diet.</note> <au>[MI11]</au><br/
 <syn><b>Syn. --</b> .</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Biotite</ent><br/
 <hw>Bi"o*tite</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[From
@@ -35193,7 +35193,7 @@ has been bred with domestic cattle to form a cross called the
 called a buffalo; an image of the bison appeared on the inverse of the
 U. S. five-cent coin (nickel) from 1913 to 1937, and that coin was
 referred to as the <er>buffalo nickel</er>.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>bisontine</ent><br/
 <hw>bisontine</hw> <pr>(b<imac/*s<ocr/n*t<imac/n")</pr> <pos>adj.</pos>
@@ -37095,7 +37095,7 @@ commenced. In the United States, September 24, 1869, and September 18,
 1873, on which financial panics began, and especially October 29, 1929,
 when a dramatic drop in stock prices contributed to the factors which
 began the great depression of the 1930's.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><q>The last week of October 1929 remains forever imprinted in the
 American memory.<br/
@@ -37659,7 +37659,7 @@ a fully formal occasion, and with <contr>informal</contr>, and
 <contr>casual</contr>.</def> <illu>a <ex>black-tie</ex>
 dinner</illu><br/
 <syn><b>Syn. --</b> semi-formal, semiformal.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>blacktop</ent><br/
 <hw>blacktop</hw> <pos>n.</pos> <sn>1.</sn> <def>a bituminous material
@@ -37718,7 +37718,7 @@ diseases characterized by dark urine resulting from rapid breakdown of
 red blood cells; -- used especially of <styp><col><b>blackwater
 fever</b></col></styp>, a severe form of malaria caused by the blood
 parasite <spn>Plasmodium falciparum</spn>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Blackwood</ent><br/
 <hw>Black"wood</hw> <pr>(bl<acr/k"w<oocr/d)</pr>, <pos>n.</pos> <def>A
@@ -38756,7 +38756,7 @@ shrews.</def><br/
 <hw>blar"ing</hw> <pos>adj.</pos> <def>harshly or unpleasantly loud (in
 sound intensity); -- used mostly of electronic entertainment devices,
 such as TV, radio, or phonograph.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>blarney</ent><br/
 <hw>blar"ney</hw> <pr>(bl<aum/r"n<ycr/)</pr>, <pos>n.</pos>
@@ -38772,7 +38772,7 @@ order to kiss the Blarney stone, which is located in the side of the
 castle, one must be held upside-down by the feet and lowered into the
 proper position from an opening in an overhang in the parapet. It is an
 experience eschewed by some tourists.</note></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Blarney</ent><br/
 <hw>Blar"ney</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -39189,7 +39189,7 @@ or pertaining to the blastoderm.</def><br/
 the surface of the yolk mass of an egg (such as that of a bird) which
 develops to form the embryo.</def><br/
 <syn><b>Syn. --</b> germinal disc, germinal area.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>blastoff</ent><br/
 <hw>blast"off`</hw> <pos>n.</pos> <def>the launching of a rocket,
@@ -41128,7 +41128,7 @@ head so as to cover the eyes.</def><br/
 <hw>blind"fold*ed</hw> <pos>adj.</pos> <def>having a blindfold placed
 over the eyes; -- done to prevent the wearer from seeing.</def><br/
 <syn><b>Syn. --</b> blindfold.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Blinding</ent><br/
 <hw>Blind"ing</hw>, <pos>a.</pos> <def>Making blind or as if blind;
@@ -41219,7 +41219,7 @@ plural word (from the Russian plural of <it>blin</it>) but in America,
 often used as singular; thus the common plural
 <plw>blinis</plw>.</def><br/
 <syn><b>Syn. --</b> bliny, blinis.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>blinks</ent><br/
 <hw>blinks</hw> <pr>(bl<icr/<nsm/ks)</pr>, <pos>n.</pos> <def>a type of
@@ -41361,7 +41361,7 @@ winking.</def> <rj><au>Marlowe.</au></rj><br/
 <fld>(Jewish Cookery)</fld> <def>a thin wheat pancake folded around a
 filling (such as cheese or fruit) and sauteed, fried, or
 baked.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>bliny</ent><br/
 <hw>blin"y</hw> <pr>(bl<emac/"n<emac/)</pr>, <pos>n.</pos> <def>same as
@@ -41610,7 +41610,7 @@ assumes that a pass will be attempted, and risks allowing substantial
 gains by the offensive team if other plays are in fact
 planned.</def><br/
 <syn><b>Syn. --</b> safety linebacker blitzing.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a rapid and violent military attack with intensive
 aerial bombardment. Same as <er>blitzkrieg</er></def><br/
@@ -41620,7 +41620,7 @@ aerial bombardment. Same as <er>blitzkrieg</er></def><br/
 assault, literally or figuratively; <as>as, they used a <ex>blitz</ex>
 of television commercials to launch their new product</as>; the German
 <ex>blitz</ex> on London.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>same as <er>blitz chess</er>.</def><br/
 [<source>PJC</source>]</p>
@@ -42694,7 +42694,7 @@ living off another; -- of plants or persons; <as>as, a
 <ex>bloodsucking</ex> blackmailer; <ex>bloodsucking</ex>
 lawyers</as>.</def><br/
 <syn><b>Syn. --</b> parasitic, parasitical, leechlike.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Bloodthirsty</ent><br/
 <hw>Blood"thirst`y</hw> <pr>(<?/)</pr>, <pos>a.</pos> <def>Eager to shed
@@ -43686,7 +43686,7 @@ in Japan they must be licensed.</def> <note>In Japan it is called
 <altname>fugu</altname>. Deaths due to ingestion of the meat of this
 fish occur almost every year.</note><br/
 <syn><b>Syn. --</b> sea squab, puffer, puffer fish.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>any of numerous marine fishes of the family
 <fam>Tetraodontidae</fam> whose elongated spiny body can inflate itself
@@ -43694,7 +43694,7 @@ with water or air to form a globe; several species contain
 <prod>tetrodotoxin</prod>, a potent nerve poison; they are closely
 related to spiny puffers.</def><br/
 <syn><b>Syn. --</b> puffer, globefish.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Blowfly</ent><br/
 <hw>Blow"fly`</hw> <pr>(<?/)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
@@ -43760,7 +43760,7 @@ act of <er>fellatio</er>, a form of <isa>oral sex</isa>; -- a slang
 term. See <er>blow</er>{11}, <pos>v. i.</pos></def> <mark>[Vulgar
 slang]</mark><br/
 <syn><b>Syn. --</b> cock sucking.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>blowlamp</ent><br/
 <hw>blow"lamp</hw> <pos>n.</pos> <def>A burner that produces a hot
@@ -44491,7 +44491,7 @@ etc.</def><br/
 <hw>blue-pencil</hw> <pos>v. t.</pos> <def>to change, delete, or abridge
 (a portion of a text) with a blue pencil (or as if with a blue pencil),
 as in the editing process; -- of books, etc.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Bluepoll</ent><br/
 <hw>Blue"poll`</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[<ets>Blue</ets>
@@ -44737,7 +44737,7 @@ of rendering blue; <as>as, the <ex>bluing</ex> of steel</as>.</def>
 <p><sn>2.</sn> <def>Something, as indigo or other preparations, used to
 give a bluish tint, especially to white clothing when being
 washed.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Bluish</ent><br/
 <hw>Blu"ish</hw> <pr>(<?/)</pr>, <pos>a.</pos> <def>Somewhat blue;
@@ -45645,7 +45645,7 @@ usually at a seaside. The more elaborate boardwalks at shore resorts are
 lined with many commercial retail establishments, on the side of the
 walk opposite the ocean.</def> <ldquo/On the Boardwalk in Atlantic
 City<rdquo/<br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Boarfish</ent><br/
 <hw>Boar"fish`</hw> <pr>(<?/)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
@@ -46260,7 +46260,7 @@ the ankle.</def><br/
 bobby socks (common in the 1940s); -- sometimes used for any adolescent
 girl, especially one following the latest youthful fashion .</def><br/
 <syn><b>Syn. --</b> bobbysocker.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>bobcat</ent><br/
 <hw>bob"cat</hw> <pr>(b<ocr/b"k<acr/t`)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -46315,7 +46315,7 @@ mechanism. They are usually raced one at a time down a steeply sloping
 path or specially constructed chute, with sharp banked curves, and
 attain high speeds.</def><br/
 <syn><b>Syn. --</b> bobsled.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Bobstay</ent><br/
 <hw>Bob"stay`</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[<ets>Bob</ets> +
@@ -47143,7 +47143,7 @@ strokes, for each hole, against which players compete; -- it was said to
 be so called because assumed to be the score of an imaginary first-rate
 player called Colonel <etsep>Bogey</etsep>. Now the standard score is
 called <altname>par</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Mil.)</fld> <def>an unidentified aircraft; in
 combat situations, such craft not identified as friendly are assumed to
@@ -48051,7 +48051,7 @@ from which the branches have been cut; a pollard.</def><br/
 glands; a testis; -- usually spelled <asp>ballock</asp>, and usually
 used in the plural.</def> <br/
 <syn><b>Syn. --</b> gonad, testicle, ball, nut, egg.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a pulley-block at the head of a topmast.</def><br/
 <syn><b>Syn. --</b> bullock block.</syn><br/
@@ -49269,7 +49269,7 @@ graphic formul<ae/ by a short line or dash. See <xex>Diagram</xex> of
 are distinguished by chemists, as <cref>double bond</cref>, <cref>triple
 bond</cref>, <cref>covalent bond</cref>, <cref>hydrogen
 bond</cref>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>10.</sn> <fld>(Elec.)</fld> <def>A heavy copper wire or rod
 connecting adjacent rails of an electric railway track when used as a
@@ -49318,7 +49318,7 @@ above, i. e., the space which is covered with three thicknesses; also,
 the distance between the nail of the under slate and the lower edge of
 the upper slate.</cd> -- <col><b>Bond timber</b></col>, <cd>timber
 worked into a wall to tie or strengthen it longitudinally.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><syn><b>Syn.</b> -- Chains; fetters; captivity;
 imprisonment.</syn><br/
@@ -49738,7 +49738,7 @@ middle ear.</def><br/
 <hw>bone"meal`</hw> <pos>n.</pos> <def>ground bones, used as a
 fertilizer or as a component in animal feed; -- it is high in phosphate
 content.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>boner</ent><br/
 <hw>boner</hw> <pos>n.</pos> <sn>1.</sn> <def>an embarrassing
@@ -49899,7 +49899,7 @@ States, and (<spn>Sarda Chilensis</spn>) of the Pacific, and other
 related species. These are large and active fishes, of a blue color
 above and silver below, with black oblique stripes.</def>
 <au>MW10</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>The medregal (<spn>Seriola fasciata</spn>), an
 edible fish of the southern part of the United States and the West
@@ -50278,7 +50278,7 @@ shower bath when a door is opened.</cd> <sd>(b)</sd>, <cd>any concealed
 device causing surprise or injury when a usually harmless object is
 touched; -- in military operations, typically containing an explosive
 charge.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Booby</ent><br/
 <hw>Boo"by</hw> <pr>(b<oomac/"b<ycr/)</pr>, <pos>a.</pos> <def>Having
@@ -50355,7 +50355,7 @@ etc.</def> <ldquo/Go to sleep or the <xex>Boogeyman</xex> will get
 you.<rdquo/<br/
 <syn><b>Syn.</b> -- Hobgoblin; goblin; specter; ogre; scarecrow; booger;
 bugaboo; bugbear.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>boogie</ent><br/
 <hw>boogie</hw> <pr>(b<oocr/"g<emac/)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -50447,7 +50447,7 @@ or whist, being the minimum number of tricks that must be taken before
 any additional tricks are counted as part of the score for that hand; in
 certain other games, two or more corresponding cards, forming a
 set.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>6.</sn> <fld>(Drama)</fld> <def>a written version of a play or
 other dramatic composition; -- used in preparing for a
@@ -50547,7 +50547,7 @@ criminal acts.</cd> -- <col><b>Without book</b></col>. <sd>(a)</sd>
 <col><b>to write the book</b></col>, <cd>to be the leading authority in
 a field; -- usually used in the past tense; <as>as, he's not just an
 average expert, he <ex>wrote the book</ex></as>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Book</ent><br/
 <hw>Book</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -50565,7 +50565,7 @@ purpose of securing a passage, conveyance, or seat; to reserve{2}; also,
 to make an arrangement for a reservation; <as>as, to be <ex>booked</ex>
 for Southampton; to <ex>book</ex> a seat in a theater; to <ex>book</ex>
 a reservation at a restaurant</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>To mark out for; to destine or assign for; <as>as,
 he is <ex>booked</ex> for the valedictory</as>.</def>
@@ -52622,7 +52622,7 @@ foundation, and often served with sour cream. Also, as used in the U.S.,
 a sour cabbage soup, called in Russian
 <altname>shchi</altname>.</def><br/
 <syn><b>Syn. --</b> borsch, borsh, borsht, borshch, bortsch.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>borsh</ent><br/
 <hw>borsh</hw> <pos>n.</pos> <ety>[Yiddish <ets>borscht</ets>, fr.
@@ -52631,7 +52631,7 @@ foundation, and often served with sour cream. Also, as used in the U.S.,
 a sour cabbage soup, called in Russian
 <altname>shchi</altname>.</def><br/
 <syn><b>Syn. --</b> borsch, borscht, borsht, borshch, bortsch.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>borshch</ent><br/
 <hw>borshch</hw> <pos>n.</pos> <ety>[Yiddish <ets>borscht</ets>, fr.
@@ -52640,7 +52640,7 @@ foundation, and often served with sour cream. Also, as used in the U.S.,
 a sour cabbage soup, called in Russian
 <altname>shchi</altname>.</def><br/
 <syn><b>Syn. --</b> borsch, borsh, borscht, borsht, bortsch.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Borsholder</ent><br/
 <hw>Bors"hold`er</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[OE.
@@ -52658,7 +52658,7 @@ usually containing beet juice as a foundation, and often served with
 sour cream. Also, as used in the U.S., a sour cabbage soup, called in
 Russian <altname>shchi</altname>.</def><br/
 <syn><b>Syn. --</b> borsch, borsh, borscht, borshch, bortsch.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Borstal</ent><br/
 <hw>Borstal</hw> <pos>n.</pos> <def>a British reform school for youths
@@ -52678,7 +52678,7 @@ usually containing beet juice as a foundation, and often served with
 sour cream. Also, as used in the U.S., a sour cabbage soup, called in
 Russian <altname>shchi</altname>.</def><br/
 <syn><b>Syn. --</b> borsch, borsh, borscht, borshch, bortsch.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Boruret</ent><br/
 <hw>Bo"ru*ret</hw> <pr>(<?/)</pr>, <pos>n.</pos> <fld>(Chem.)</fld>
@@ -53836,7 +53836,7 @@ cetacean of the Dolphin family, of several species, as <spn>Delphinus
 Tursio</spn> and <spn>Lagenorhyncus leucopleurus</spn>, of Europe.</def>
 <note>Also <spn>Tursiops truncatus</spn> -- a synonym?</note><br/
 <syn><b>Syn. --</b> bottlenose dolphin.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The puffin.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -54179,7 +54179,7 @@ sometimes a gentleman's) private room.</def>
 of hair style, and sometimes clothing; <as>as, a <ex>bouffant</ex>
 hairdo</as>; a <ex>bouffant</ex> skirt.</def><br/
 <syn><b>Syn. --</b> puffy.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Bouffe</ent><br/
 \'d8<hw>Bouffe</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.,
@@ -59608,7 +59608,7 @@ battlement, or parapet.</def><br/
 br<acr/t"v<ucir/rst; br<aum/t"w<ucir/rst; G. br<acr/t"v<oocr/rsht)</pr>,
 <pos>n.</pos> <ety>[German.]</ety> <def>a small pork sausage seasoned
 with spices and herbs, and usually served broiled or sauteed.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Braunite</ent><br/
 <hw>Braun"ite</hw> <pr>(<?/)</pr>, <pos>n.</pos> <fld>(Min.)</fld>
@@ -60860,7 +60860,7 @@ breaking; <as>as, the coach <ex>broke down</ex></as>.</cd> <sd>(b)</sd>
 demands</as>.</cd> <sd>(c)</sd> <cd>To cease functioning or to
 malfunction; <as>as, the car <ex>broke down</ex> in the middle of the
 highway</as>.</cd><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>He had <qex>broken down</qex> almost at the outset.</q>
 <rj><qau>Thackeray.</qau></rj><br/
@@ -61129,7 +61129,7 @@ breakfast.</def> <rj><au>Milton.</au></rj><br/
 structure such as a house or place of business for an unlawful purpose,
 usually as part of a burglary.</def><br/
 <syn><b>Syn. --</b> housebreaking, breaking and entering.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>breaking</ent><br/
 <hw>breaking</hw> <pos>adj.</pos> <sn>1.</sn> <def><pos>p. pr. & vb.
@@ -61180,7 +61180,7 @@ insight.</def><br/
 <p><sn>2.</sn> <def>a sudden change of situation, such as making an
 important discovery, that permits further rapid advances toward a
 goal.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Mil.)</fld> <def>a penetration of an enemy's
 defense in depth and strength.</def><br/
@@ -61194,14 +61194,14 @@ of the parts or members; <as>as, a <ex>break-up</ex> of a meeting,
 assembly, or dinner party; the <ex>break-up</ex> of a spacecraft on
 re-entry into the atmosphere</as>.</def><br/
 <syn><b>Syn. --</b> separation, detachment.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>the termination of a relationship; a
 <ex>break-up</ex> of the government; the <ex>break-up</ex> of a
 marriage; the <ex>break-up</ex> of a business partnership; the
 <ex>break-up</ex> of a comedy team.</def><br/
 <syn><b>Syn. --</b> dissolution.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Breakwater</ent><br/
 <hw>Break"wa`ter</hw> <pr>(<?/)</pr>, <pos>n.</pos> <def>Any structure
@@ -61599,7 +61599,7 @@ live.</def> <ldquo/I am in health, I <xex>breathe</xex>.<rdquo/
 Who never to himself hath said,<br/
 This is my own, my native land!</q> <rj><qau>Sir W. Scott [The Lay of
 the Last Minstrel].</qau></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>To take breath; to rest from action.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -64937,7 +64937,7 @@ to achieve the most advantageous outcome; -- used especially of
 diplomatic maneuvers in crisis situations, and originally applied to the
 policies of <person>John Foster Dulles</person> under President
 Eisenhower.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Briny</ent><br/
 <hw>Brin"y</hw> <pr>(<?/)</pr>, <pos>a.</pos> <ety>[From
@@ -64979,7 +64979,7 @@ of <ets>brique</ets> brick.]</ety> <sn>1.</sn> <def>A block of compacted
 charcoal, coal dust, or peat, etc., used as a fuel. Charcoal
 <ex>briquettes</ex> are a common fuel used for the outdoor barbecue
 grill.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A block of artificial stone in the form of a brick,
 used for paving; also, a molded sample of solidified cement or mortar
@@ -64998,7 +64998,7 @@ circumcision.</def><br/
 of a sudden release of energy as in an explosion; -- used especially as
 a measure of such a shattering power, applied to high
 explosives.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>brisant</ent><br/
 <hw>bri"sant</hw> <pos>adj.</pos> <sn>1.</sn> <def>of or pertaining to
@@ -65937,7 +65937,7 @@ its intersection with Seventh Avenue, it forms Times Square, an area
 with impressive displays of bright lights, particularly advertising; it
 is considered by some to be the cultural center of New York
 City.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>the theater district of Manhattan, located near
 Times Square.</def><br/
@@ -66075,7 +66075,7 @@ skewer.</def><br/
 <ets>brocher</ets> to stitch. See <er>Broach</er>, <pos>v.
 t.</pos>]</ety> <def>A printed and stitched book containing only a few
 leaves; a pamphlet; a single sheet folded to make four pages.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Brock</ent><br/
 <hw>Brock</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[AS. <ets>broc</ets>,
@@ -66682,7 +66682,7 @@ timeworn, tired, trite, well-worn.</syn><br/
 <ety>[<ets>Bromide</ets> + <ets>idiom</ets>.]</ety> <def>A conventional
 comment or saying, such as those characteristic of bromides{2}; a
 bromide{3}.</def> <mark>[Slang]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Brominate</ent><br/
 <hw>Bro"mi*nate</hw> <pr>(<?/)</pr>, <pos>v. t.</pos> <def>See
@@ -66967,7 +66967,7 @@ of the jurassic era, or an individual of that genus. A length of sixty
 feet is believed to have been attained by these reptiles. The genus is
 also called <altname>Apatosaurus</altname>, and individuals of the genus
 are also called <altname>brontosaurs</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Brontotherium</ent><br/
 \'d8<hw>Bron`to*the"ri*um</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[NL.,
@@ -67509,7 +67509,7 @@ different mother is called an <stype>agnate brother</stype>, or in
 the same father and mother is called a <stype>brother-german</stype> or
 <stype>full brother</stype>. The same modifying terms are applied to
 <er>sister</er> or <er>sibling</er>.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Two of us in the churchyard lie,<br/
 My sister and my <qex>brother</qex>.</q>
@@ -67670,7 +67670,7 @@ merits.</def><br/
 including the <stype>paper mulberry</stype> (<spn>Broussonetia
 papyrifera</spn>) of East Asia.</def><br/
 <syn><b>Syn. --</b> genus <gen>Broussonetia</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Brow</ent><br/
 <hw>Brow</hw> <pr>(brou)</pr>, <pos>n.</pos> <ety>[OE. <ets>browe</ets>,
@@ -68157,7 +68157,7 @@ begrimed.</def> <mark>[Obs. or Dial.]</mark>
 nightshade family, including some plants often placed in the genus
 <gen>Datura</gen>, such as the angel's trumpets.</def><br/
 <syn><b>Syn. --</b> genus <gen>Brugmansia</gen>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Bruh</ent><br/
 \'d8<hw>Bruh</hw> <pr>(<?/)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
@@ -68446,7 +68446,7 @@ small trees in a wood; underbrush.</def><br/
 <p><sn>6.</sn> <def>land covered with brush{5}; in Australia, a dense
 growth of vegetation in good soil, including shrubs and trees, mostly
 small.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <fld>(Elec.)</fld> <def>A bundle of flexible wires or
 thin plates of metal, used to conduct an electrical current to or from
@@ -69781,7 +69781,7 @@ earnestness; -- formerly, generally used reflexively, but by mid 20th
 century, usually used with <ptcl>down</ptcl>; -- <as>as, the programmers
 <ex>buckled down</ex> and worked late hours to finish the project in
 time for the promised delivery date</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Cartwright <qex>buckled</qex> himself to the employment.</q>
 <rj><qau>Fuller.</qau></rj><br/
@@ -70450,7 +70450,7 @@ buff leather, used in polishing.</cd></cs><br/
 <hw>Buff</hw>, <pos>v. t.</pos> <def>to polish with a soft cloth,
 especially one similar to a <er>buff{5}</er>. See <er>Buff</er>,
 <pos>n.</pos>, 5.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Buff</ent><br/
 <hw>Buff</hw>, <pos>v. t.</pos> <ety>[OF. <ets>bufer</ets> to cuff,
@@ -70787,7 +70787,7 @@ her favors, I could lay on like a butcher.</q>
 <hw>buffeted</hw> <pos>adj.</pos> <def>struck repeatedly; -- used
 especially of impact from winds, and sometimes metaphorically; <as>as,
 <ex>buffeted</ex> by criticism</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Buffeter</ent><br/
 <hw>Buf"fet*er</hw> <pr>(<?/)</pr>, <pos>n.</pos> <def>One who buffets;
@@ -71000,7 +71000,7 @@ England. <ldquo/God's rare workmanship in the ant, the poorest
 <xex>bug</xex> that creeps.<rdquo/ <au>Rogers</au> (<au>Naaman</au>).
 <ldquo/This <xex>bug</xex> with gilded wings.<rdquo/
 <au>Pope.</au></note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>6.</sn> <fld>(Computers)</fld> <def>An error in the coding of a
 computer program, especially one causing the program to malfunction or
@@ -72121,7 +72121,7 @@ etc.</cd></cs><br/
 force of a bullet; resistant to penetration by a bullet; armored;
 <as>as, a <ex>bulletproof</ex> vest; a <ex>bulletproof</ex>
 window</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>designed so as to be resistant to abuse or misuse
 and incapable of malfunction under normal use; <as>as, a
@@ -72157,7 +72157,7 @@ is not killed. Occasionally the matador is wounded or killed by the
 bull.</def> -- <wordforms><wf>Bull"fight`er</wf> <pr>(<?/)</pr>,
 <pos>n.</pos></wordforms><br/
 <syn><b>Syn. --</b> corrida.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>bullfighting</ent><br/
 <hw>bullfighting</hw> <pos>n.</pos> <def>the activity at a
@@ -72983,7 +72983,7 @@ Irving.</au></rj><br/
 resembling a lifelong resident of rural areas; <as>as,
 <ex>bumpkinly</ex> country boys</as>.</def><br/
 <syn><b>Syn. --</b> hick, rustic, unsophisticated.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Bumptious</ent><br/
 <hw>Bump"tious</hw> <pr>(<?/)</pr>, <pos>a.</pos> <def>Self-conceited;
@@ -73015,7 +73015,7 @@ MHG. <ets>bunge</ets>, Prov. E. <ets>bung</ets> heap, cluster,
 variety of slightly sweetened or plain raised cakes or bisquits, often
 having a glazing of sugar and milk on the top crust; <as>as, a hot cross
 <ex>bun</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a type of coiffure in which the hair is gathered
 into a coil or knot at the top of the head.</def><br/
@@ -74243,7 +74243,7 @@ responsibility; also, government conducted on this system.</def><br/
 
 <p><sn>2.</sn> <def>Government officials, collectively; -- used
 especially of nonelected government officials.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Bureaucrat</ent><br/
 <hw>Bu*reau"crat</hw> <pr>(<?/)</pr>, <pos>n.</pos> <def>An official of
@@ -74256,7 +74256,7 @@ routine.</def> <rj><au>C. Kingsley.</au></rj><br/
 style of writing characteristic of some government officials;
 officialese; -- it is characterized by euphemisms, circumlocutions,
 vague abstractions, and circumlocutions.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Bureaucratical</ent><br/
 <ent>Bureaucratic</ent><br/
@@ -74783,7 +74783,7 @@ material, used for curtains, etc.</def> <altsp>[Written also
 irregular pattern from the grain of a tree burl{2}, or one resembling
 such a pattern, in contrast to the regular wood grain consisting of
 parallel or concentric lines; -- of wood.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Burler</ent><br/
 <hw>Burl"er</hw> <pr>(<?/)</pr>, <pos>n.</pos> <def>One who burls or
@@ -75323,7 +75323,7 @@ one piece, worn by Arabs.</def><br/
 fuel is exhausted; <as>as, when the candle <ex>burned out</ex> the room
 was totally dark; the firefighters couldn't control the oil tank fire
 and had to let it <ex>burn out</ex> by itself</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>To stop functioning due to failure of some component
 caused by the heat of the electrical current used in its operation; --
@@ -76808,7 +76808,7 @@ With foreign quarrels.</q> <rj><qau>Shak.</qau></rj><br/
 affairs of others.</def><br/
 <syn><b>Syn. --</b> interfering, meddlesome, meddling, officious,
 busy.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Busybody</ent><br/
 <hw>Bus"y*bod`y</hw> <pr>(-b<ocr/d`<ycr/)</pr>, <pos>n.</pos>;
@@ -76834,7 +76834,7 @@ performed merely to occupy time, avoid boredom, or to look busy; <as>as,
 while he was waiting he filled the days with
 <ex>busywork</ex></as>.</def><br/
 <syn><b>Syn. --</b> make-work.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>But</ent><br/
 <hw>But</hw> <pr>(b<ucr/t)</pr>, <pos>prep.</pos>, <pos>adv. &
@@ -76981,7 +76981,7 @@ inner room.</def> <mark>[Scot.]</mark><br/
 <p><sn>2.</sn> <def>The end; esp. the larger or thicker end, or the
 blunt, in distinction from the sharp, end. Now disused in this sense,
 being replaced by <er>butt</er>{2}. See 1st <er>Butt</er>.</def> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>But end</b></col>, <cd>the larger or thicker end; <as>as,
 the <ex>but end</ex> of a log; the <ex>but end</ex> of a musket.</as>
@@ -77003,7 +77003,7 @@ topical anesthetic. Chemically it is
 (<chform>H2N.C6H4.CO.O.(CH2)3N(C4H9)2</chform>). It is usually used as
 the sulfate salt.</def><br/
 <syn><b>Syn. --</b> butacaine sulfate.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>butadiene</ent><br/
 <hw>butadiene</hw> <pos>n.</pos> <def>a gaseous hydrocarbon
@@ -77270,7 +77270,7 @@ abuttal.</note><br/
 end, in distinction from the sharp end; <as>as, the <ex>butt</ex> of a
 rifle</as>. Formerly also spelled <asp>but</asp>. See 2nd <er>but</er>,
 <pos>n.</pos> sense 2.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>A mark to be shot at; a target.</def> <rj><au>Sir W.
 Scott.</au></rj><br/
@@ -78145,7 +78145,7 @@ singing, dancing, and as merry as the day was long.</q>
 <mark>[chiefly dialect]</mark><br/
 <syn><b>Syn. --</b> bosomy, curvaceous, full-bosomed, sonsie, sonsy,
 voluptuous.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p>-- <wordforms><wf>Bux"om*ly</wf>, <pos>adv.</pos> --
 <wf>Bux"om*ness</wf>, <pos>n.</pos></wordforms><br/

@@ -1204,7 +1204,7 @@ silver</as>.</def> <rj><au>Shak.</au></rj><br/
 impart flavor, pungency, or some special quality; <as>as, to
 <ex>lace</ex> a punch with alcohol; to <ex>lace</ex> the Kool-Aid with
 LSD</as>.</def> <mark>[Old Slang]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>5.</sn> <def>To twine or draw as a lace; to interlace; to
 intertwine.</def><br/
@@ -2051,7 +2051,7 @@ plants.<rdquo/ <rj><au>Sir T. Browne.</au></rj><br/
 <p><ent>lactating</ent><br/
 <hw>lactating</hw> <pos>adj.</pos> <def>actively producing milk; -- of
 female mammals.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Lactation</ent><br/
 <hw>Lac*ta"tion</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The secretion and
@@ -2171,7 +2171,7 @@ lactic acids, the latter, of which renders the milk sour, and
 precipitates the casein, thus giving rise to the so-called spontaneous
 coagulation of milk.</cd> -- <col><b>Lactic fermentation</b></col>.
 <cd>See under <er>Fermentation</er>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lactide</ent><br/
 <hw>Lac"tide</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[<ets>Lac</ets>tic +
@@ -2311,7 +2311,7 @@ than either cane sugar or glucose. Formerly called
 <altname>lactin</altname>. When hydrolyzed it yields glucose and
 galactose. In cells it may be hydrolyzed by the enzyme
 <beta/-galactosidase.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Chem.)</fld> <def>See <er>Galactose</er>.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -2372,7 +2372,7 @@ urea.</def><br/
 <ets>-yl</ets>.]</ety> <fld>(Chem.)</fld> <def>An organic residue or
 radical (<chform>CH3.CHOH.CO-</chform>) derived from lactic
 acid.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lacuna</ent><br/
 <ent>Lacunae</ent><br/
@@ -2512,7 +2512,7 @@ And some, more bold, mount <qex>ladders</qex> to the fire.</q>
 <p><sn>2.</sn> <def>That which resembles a ladder in form or use;</def>
 <specif>hence,</specif> <def>that by means of which one attains to
 eminence; <as>as, to climb the corporate <ex>ladder</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Lowliness is young ambition's <qex>ladder</qex>.</q>
 <rj><qau>Shak.</qau></rj><br/
@@ -2556,7 +2556,7 @@ truck</er>.</def><br/
 <hw>ladder-proof</hw> <pos>adj.</pos> <def>resistant to runs or (in
 Britain) ladders; -- of hosiery.</def><br/
 <syn><b>Syn. --</b> runproof, run-resistant.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Laddie</ent><br/
 <hw>Lad"die</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A lad; a male
@@ -3455,7 +3455,7 @@ four incisors in the upper jaw. Called also
 <altname>Duplicidentata</altname>. They were formerly classified
 together with the rodents, but the <ord>Rodentia</ord> and
 <ord>Lagomorpha</ord> are now classed as separate orders.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>lagoon</ent><br/
 <hw>la*goon"</hw> <pr>(l<adot/*g<oomac/n")</pr>, <pos>n.</pos> <ety>[It.
@@ -3841,7 +3841,7 @@ Lama</b></col></mcol> <ety>[lit., Ocean Lama]</ety>, <cd>the supreme
 pontiff in the lamaistic hierarchy. Until the Chinese occupied Tibet he
 resided in Lhasa, but now (1998) is in exile. See
 <er>Lamaism</er>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lamaic</ent><br/
 <hw>La"ma*ic</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Of or pertaining to
@@ -3892,7 +3892,7 @@ characteristic of species and genera, are produced in animals and plants
 by the direct influence of physical environments, and esp., in the case
 of animals, by effort, or by use or disuse of certain organs. It is a
 discredited theory, not believed by modern biologists.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lamasery</ent><br/
 <hw>La"ma*ser*y</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[See 2d
@@ -4182,7 +4182,7 @@ office; -- So called from the presumed lack of political power of one
 who is soon to be out of office.</cd> <sd>(b)</sd> <cd>Any office holder
 who is serving out a term after a replacement has been
 selected.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><-- p. 826 --></p>
 
@@ -4255,7 +4255,7 @@ the class of <isa><phylum>Mollusca</phylum></isa> including all those
 that have bivalve shells, as the clams, oysters, mussels, etc., now
 called <altname><class>Pelecypoda</class></altname> or
 <altname><class>Bivalvia</class></altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ They usually have two (rarely but one) flat, lamelliform
 gills on each side of the body. They have an imperfectly developed head,
@@ -4694,7 +4694,7 @@ of oil or other inflammable liquid, for the purpose of producing
 artificial light; also, a similar device using a gas as the combustible
 fuel;</def> <specif>now referring mainly to</specif> <def>an electric
 lamp. See sense {3}.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Figuratively, anything which enlightens
 intellectually or morally; anything regarded metaphorically a performing
@@ -4715,7 +4715,7 @@ containing the light-emitting element. Most lamps belong to one of two
 categories, the <styp><cref>Incandescent lamp</cref></styp> (See under
 <er>Incandescent</er>) or the <stype>fluorescent lamp</stype>. However,
 see also <styp><cref>arc lamp</cref></styp>, below.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>A device that emits radiant energy in the form of
 heat, infrared, or ultraviolet rays; <as>as, a <ex>heat</ex>
@@ -4857,7 +4857,7 @@ who, or that which, lights a lamp;</def> <specif>esp.,</specif> <def>a
 person who in former times lighted street lamps which were illuminated
 by a combustible gas; -- such lamps are now little used, and primarily
 as nostalgic ornaments.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>He made the night a little brighter<br/
 Wherever he did go,<br/
@@ -4904,7 +4904,7 @@ a severe reproach, or as good-natured humor.</def><br/
 <conjf>Lampooning</conjf>.]</vmorph> <def>To subject to abusive ridicule
 expressed in a work of art; to make (a person, behavior, or institution)
 the subject of a lampoon.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Ribald poets had <qex>lampooned</qex> him.</q>
 <rj><qau>Macaulay.</qau></rj></p>
@@ -5558,7 +5558,7 @@ mistakes.</as></def><br/
 course; to arrive at a destination, literally or figuratively; <as>as,
 he <ex>landed</ex> in trouble; after hithchiking for a week, he
 <ex>landed</ex> in Los Angeles</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <specif>Specifically:</specif> <def>To go on shore from a
 ship or boat; to disembark.</def><br/
@@ -5819,7 +5819,7 @@ tenants.</def><br/
 <p><sn>2.</sn> <def>The master of an inn or of any form of lodging
 house; <as>as, the <ex>landlord</ex> collects the rents on the first of
 the month</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Upon our arrival at the inn, my companion fetched out the jolly
 <qex>landlord</qex>.</q> <rj><qau>Addison.</qau></rj><br/
@@ -7208,7 +7208,7 @@ endoscope, containing fiber-optic viewing capability and miniature
 surgical devices, which can be inserted through a small incision in the
 abdominal wall, allowing a surgeon to perform minor surgery with minimal
 damage to the abdominal muscles.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>laparoscopy</ent><br/
 <hw>laparoscopy</hw> <pos>n.</pos> <def>Laparotomy performed with a
@@ -8126,7 +8126,7 @@ sense 4.</def><br/
 <p><sn>3.</sn> <def>widespread; applying to all or most members of a
 category or group.</def><br/
 <syn><b>Syn. --</b> mass.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Largesse</ent><br/
 <ent>Largess</ent><br/
@@ -8158,7 +8158,7 @@ those under consideration.</def><br/
 
 <p><sn>2.</sn> <def>maximal.</def><br/
 <syn><b>Syn. --</b> outside.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Larget</ent><br/
 <hw>Lar"get</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Cf. F.
@@ -8562,7 +8562,7 @@ larynx. It may be flexible or rigid.</def><br/
 <hw>La*ryn`go*scop"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Of or
 pertaining to the inspection of the larynx; of or pertaining to the
 laryngoscope or laryngoscopy.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Laryngoscopist</ent><br/
 <hw>Lar`yn*gos"co*pist</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One skilled
@@ -9316,7 +9316,7 @@ hold.</def> <mark>[Obs.]</mark><br/
 <hw>latched</hw> <pos>adj.</pos> <def>secured by means of a latch
 against opening.</def><br/
 <syn><b>Syn. --</b> fastened.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Latchet</ent><br/
 <hw>Latch"et</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[OE.
@@ -9716,7 +9716,7 @@ tubes</xex>). It contains the peculiar principles of the plants, whether
 aromatic, bitter, or acid, and in many instances yields caoutchouc upon
 coagulation. The lattex of the India rubber plant produces the rubber of
 commerce on coagulation.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Chem.)</fld> <def>Any aqueous emulsion of finely
 divided rubber or plastic particles, especially such an emulsion used as
@@ -11220,7 +11220,7 @@ IV.</cd> <mark>[Eng.]</mark> <sd>(c)</sd> <cd>A poet who has been
 publicly recognized as the most pre-eminent poet of a country or region;
 <as>as, the <ex>poet laureate</ex> of the United
 States</as>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Laureate</ent><br/
 <hw>Lau"re*ate</hw>, <pos>n.</pos> <sn>1.</sn> <def>One crowned with
@@ -11499,7 +11499,7 @@ val`liere"</hw> }</mhw> <pr>(?)</pr>, <pos>n.</pos> <ety>[after the
 <person>Louis XI.</person> <au>RHUD</au>.]</ety> <def>A neck ornament
 consisting of a chain and single jewelled pendant, or drop; also, the
 pendant itself.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>lavaliere microphone</ent><br/
 <hw>la`va`liere" mic"ro*phone</hw> <pos>n.</pos> <def>A small microphone
@@ -11568,7 +11568,7 @@ well as one or more toilet fixtures; also called
 only a toilet fixture, but without a sink.</def><br/
 <syn><b>Syn. --</b> toilet, lavatory, can, facility, john, privy,
 bathroom.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Lavature</ent><br/
 <hw>Lav"a*ture</hw> <pr>(?; 135)</pr>, <pos>n.</pos> <def>A wash or
@@ -11661,7 +11661,7 @@ ambergris.</cd> -- <col><b>Sea lavender</b></col>. <fld>(Bot.)</fld>
 lavender</b></col>. <sd>(a)</sd> <cd>To lay away, as clothing, with
 sprigs of lavender.</cd> <sd>(b)</sd> <cd>To pawn.</cd>
 <mark>[Obs.]</mark></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Laver</ent><br/
 <hw>Lav"er</hw> <pr>(l<amac/"v<etil/r)</pr>, <pos>n.</pos> <ety>[OE.
@@ -11766,7 +11766,7 @@ chemist.]</ety> <fld>(Chem.)</fld> <def>A supposed new metallic element,
 which was said to have been discovered in pyrites, and some other
 minerals, and to be of a silver-white color, and malleable. It is not
 currently (1998) a recognized element.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lavolta</ent><br/
 <ent>Lavolt</ent><br/
@@ -11840,7 +11840,7 @@ Scripture where it is written, in distinction from the
 <specif>Specifically:</specif> <def>the first five books of the bible,
 called also <altname>Torah</altname>, <altname>Pentatech</altname>, or
 <altname>Law of Moses</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>What things soever the <qex>law</qex> saith, it saith to them who
 are under the <qex>law</qex> . . . But now the righteousness of God
@@ -12139,7 +12139,7 @@ the <ex>lawful</ex> owner of lands</as>.</def><br/
 one's right of independent action; majority; -- generally the age of
 twenty-one years. Also called <altname>legal age</altname> or
 <altname>age of majority</altname>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ In some of the States, and for some purposes, a woman
 attains <xex>lawful age</xex> at eighteen. <au>Abbott.</au></note></p>
@@ -12856,7 +12856,7 @@ stock, laid under ground for growth or propagation.</def><br/
 <p><ent>layered</ent><br/
 <hw>layered</hw> <pos>adj.</pos> <def>arranged in layers.</def><br/
 <syn><b>Syn. --</b> superimposed.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Layering</ent><br/
 <hw>Lay"er*ing</hw>, <pos>n.</pos> <def>A propagating by layers.</def>
@@ -13461,7 +13461,7 @@ certain place; <as>as, the path <ex>leads</ex> to the mill; gambling
 <p><cs><mcol><col><b>To lead off</b></col> <it>or</it> <col><b>To lead
 out</b></col></mcol>, <cd>to go first; to begin; <as>as, Mickey Mantle
 <ex>led off</ex> in the fifth inning of the game</as>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lead</ent><br/
 <hw>Lead</hw>, <pos>n.</pos> <sn>1.</sn> <def>The act of leading or
@@ -13785,7 +13785,7 @@ inattention to the needs of individual users <ex>led to</ex> the demise
 of OS/2 as a viable alternative to Windows 95</as>.</def><br/
 <syn><b>Syn. --</b> be conducive to, contribute to, lead to, conduce
 to.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Leadwort</ent><br/
 <hw>Lead"wort`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Bot.)</fld> <def>A
@@ -15495,7 +15495,7 @@ apothecia.</def><br/
 colorless glass made of almost pure silica, and found in fulgurites,
 which are produced by lightning striking sand.</def><br/
 <syn><b>Syn. --</b> quartz glass, vitreous silica, crystal.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Leche</ent><br/
 <hw>Le*che"</hw> <pr>(?)</pr>, <pos>n.</pos> <def>See <cref>water
@@ -16375,7 +16375,7 @@ later meal</as>.</def><br/
 especially of food remaining uneaten from a previous meal; <as>as, to
 have <ex>leftovers</ex> for dinner</as>.</def><br/
 <syn><b>Syn. --</b> remnant.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>left-slanting</ent><br/
 <hw>left-slanting</hw> <pos>adj.</pos> <def>slanting toward the left; --
@@ -17632,7 +17632,7 @@ Wagnerian opera, a marked melodic phrase or short musical passage which
 always accompanies the reappearance of a certain person, situation,
 abstract idea, or allusion in the course of the play; a sort of musical
 label. Also called <cref>Leading motive</cref>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a recurring theme in the activities of a person or
 group.</def><br/
@@ -17687,7 +17687,7 @@ lemon, having a very acid fruit with an orange peel; also, the fruit of
 this tree, the <altname>rangpur</altname>.</def><br/
 <syn><b>Syn. --</b> rangpur, rangpur lime, <spn>Citrus
 limonia</spn>.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Leme</ent><br/
 <hw>Leme</hw> <pr>(l<emac/m)</pr>, <pos>n.</pos> <ety>[OE.
@@ -18265,7 +18265,7 @@ was changed back to <altname>Saint Petersburg</altname> (<tran>Sankt
 Peterburg</tran> in Russian) in 1992.</def><br/
 <syn><b>Syn. --</b> St. Petersburg, Peterburg, Petrograd, Saint
 Petersburg.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Leninism</ent><br/
 <hw>Leninism</hw> <pos>prop. n.</pos> <def>a form of communism based on
@@ -18777,7 +18777,7 @@ acaulis</spn>) having alternate often clasping stem leaves cultivated
 for their long stalks of yellow flower heads. See <er>leopard's
 bane</er>.</def><br/
 <syn><b>Syn. --</b> leopard's-bane, leopard's bane.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>false" leop`ard*bane</b></col> <pr>(f<add/ls"
 l<ecr/p`<etil/rd*b<amac/n`)</pr>, <pos>n.</pos> <cd>Any of several herbs
@@ -18800,7 +18800,7 @@ as <spn>Arnica montana</spn> (<spn>Arnica acaulis</spn> syn.
 <spn>Doronicum acaule</spn>), <spn>Senecio Doronicum</spn>, and
 <spn>Paris quadrifolia</spn>.</def><br/
 <syn><b>Syn. --</b> leopardbane, leopard's-bane.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>leopardwood</ent><br/
 <hw>leop"ard*wood`</hw>, <pos>n.</pos> <fld>(Bot.)</fld> <def>See
@@ -19061,7 +19061,7 @@ starched clothes. Called also <altname>shiner</altname>,
 <altname>silverfish</altname>, <altname>silver witch</altname>,
 <altname>silver moth</altname>, and <altname>furniture
 bug</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lepismoid</ent><br/
 <hw>Le*pis"moid</hw> <pr>(-moid)</pr>, <pos>a.</pos>
@@ -19130,7 +19130,7 @@ small mischevous elf or spirit in Irish folklore; it is often depicted
 in literature as a dwarfish bearded old man; -- legend tells that if a
 leprechaun is captured, he will reveal the location of his hidden pot of
 gold.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Leprose</ent><br/
 <hw>Lep"rose`</hw> <pr>(l<ecr/p"r<omac/s`)</pr>, <pos>a.</pos> <ety>[See
@@ -19288,7 +19288,7 @@ in the strong interaction; it has a baryon number of 0. Some known
 leptons are the <stype>electron</stype>, the <stype>negative
 muon</stype>, the <stype>tau-minus particle</stype>, and the neutrinos
 associated with each of these particles.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Leptopteris</ent><br/
 <hw>Leptopteris</hw> <pos>n.</pos> <def>A genus including some ferns
@@ -20557,7 +20557,7 @@ mineral acid, or by putrefaction. Chemically it is to be considered as
 amido-caproic acid. It occurs as two optical isomers, the L- and
 D-forms. The L-form, L-leucine, is the natural form, present in most
 proteins.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Leuciscus</ent><br/
 <hw>Leuciscus</hw> <pos>prop. n.</pos> <def>A genus of freshwater fishes
@@ -20817,7 +20817,7 @@ or the lymphatic glands; formerly called
 marrow, and results in anemia and increased susceptibility to infectious
 disease.</def> <altsp>[Also spelled <asp>leucemia</asp> and
 <asp>leuchaemia</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Leukeness</ent><br/
 <ent>Leuke</ent><br/
@@ -21737,7 +21737,7 @@ polarization of light towards the left; -- applied to crystals and
 compounds exhibiting optical activity, such as levulose, left-handed
 quartz crystals, etc. Opposite of <ant>dextrorotatory</ant>.</def>
 <altsp>[Written also <asp>l<ae/vorotatory</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Levulin</ent><br/
 <hw>Lev"u*lin</hw> <pr>(l<ecr/v"<usl/*l<icr/n)</pr>, <pos>n.</pos>
@@ -21774,7 +21774,7 @@ because it rotates the plane of polarization of light to the left, in
 contrast to <contr>dextrose</contr>, the other product of the hydrolysis
 of sucrose.</def> <altsp>[Written also
 <asp>laevulose</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ It is obtained, together with an equal quantity of
 dextrose, by the inversion of ordinary cane or beet sugar, and hence, as
@@ -22033,7 +22033,7 @@ occupation of making a lexicon or dictionary; the principles which are
 applied in making dictionaries; <as>as, with so many words
 <ex>lexicography</ex> can be interesting in parts but at length is
 rather tedious labor</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lexicologist</ent><br/
 <hw>Lex`i*col"o*gist</hw>
@@ -22787,7 +22787,7 @@ reaction; -- of a gas.</def><br/
 <hw>liberating</hw> <pos>adj.</pos> <def>giving freedom from restriction
 or restraint.</def><br/
 <syn><b>Syn. --</b> emancipating, emancipative, freeing.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Liberation</ent><br/
 <hw>Lib`er*a"tion</hw> <pr>(l<icr/b`<etil/r*<amac/"sh<ucr/n)</pr>,
@@ -23269,7 +23269,7 @@ ruled by Italy, and after World War II, by Britain and France. In
 ancient times, Libya was the name given to all of that part of Africa
 between Egypt and the Atlantic Ocean, and sometimes to Africa as a
 whole.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Libyan</ent><br/
 <hw>Lib"y*an</hw> <pr>(l<icr/b"<icr/*<ait/n)</pr>, <pos>a.</pos>
@@ -24842,7 +24842,7 @@ general</as>.</def><br/
 of life; performing a necessary function in the living body; <as>as, the
 need for <ex>life-sustaining</ex> air and water</as>.</def><br/
 <syn><b>Syn. --</b> vital.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Lifesome</ent><br/
 <hw>Life"some</hw> <pr>(l<imac/f"s<ucr/m)</pr>, <pos>a.</pos>
@@ -24989,7 +24989,7 @@ owner to another person as a favor -- usually in <ldquo/give a
 lift<rdquo/ or <ldquo/got a lift<rdquo/; <as>as, to give one a
 <ex>lift</ex> in a wagon; Jack gave me a <ex>lift</ex> into
 town</as>.</def> <mark>[Colloq.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The goat gives the fox a <qex>lift</qex>.</q>
 <rj><qau>L'Estrange.</qau></rj></p>
@@ -25787,7 +25787,7 @@ light-emitting component of an electric lamp, flashlight, lighting
 fixture, etc.</def><br/
 <syn><b>Syn. --</b> light bulb, bulb, incandescent lamp, electric light,
 electric-light bulb.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>light-coloured</ent><br/
 <hw>light-coloured</hw> <pos>adj.</pos> <def>having low color
@@ -25812,7 +25812,7 @@ of <ant>heavy-duty</ant>.</def><br/
 <hw>lighted</hw> <pos>adj.</pos> <sn>1.</sn> <def>set afire or
 burning.</def><br/
 <syn><b>Syn. --</b> ignited, enkindled, kindled, lit.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Illuminated by artificial light; <as>as,
 <ex>lighted</ex> by a high-powered searchligh</as>.</def><br/
@@ -26410,7 +26410,7 @@ kilometers); -- used as a unit in expressing stellar distances. It is
 more than 63,000 times as great as the distance from the earth to the
 sun. The star nearest to the earth's sun is about 4 light years
 distant.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a very large difference; -- used figuratively to
 express great differences (of distance, quality, time) in
@@ -27795,7 +27795,7 @@ varieties, <spn>Citrus Medica</spn>, var. <varn>acida</varn> which is
 intensely sour, and the <col><b>sweet lime</b></col> (<spn>Citrus
 Medica</spn>, var. <varn>Limetta</varn>) which is only slightly sour.
 See <er>citron</er>.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The color of the lime{1}, a
 yellowish-green.</def><br/
@@ -27822,7 +27822,7 @@ shells, the heat driving off carbon dioxide and leaving lime. It
 develops great heat when treated with water, forming <er>slaked
 lime</er>, and is an essential ingredient of cement, plastering, mortar,
 etc.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ Lime is the principal constituent of limestone, marble,
 chalk, bones, shells, etc.</note><br/
@@ -27951,7 +27951,7 @@ Whose <it>Ballades Lyriques</it> were quite <it>fin de</it><br/
 But her <it>Journal Intime</it><br/
 Was what sent her papa to Uganda.</q><br/
 <br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Limestone</ent><br/
 <hw>Lime"stone`</hw> <pr>(l<imac/m"st<omac/n`)</pr>, <pos>n.</pos>
@@ -28444,7 +28444,7 @@ special occasions, as weddings or school prm nights. Originally (1913)
 the term referred to an automobile body with seats and permanent top
 like a coup<eacute/, and with the top projecting over the driver and a
 projecting front, or an automobile with such a body.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Limousine liberal</ent><br/
 <hw>Li`mou*sine" lib`er*al</hw> <pr>(?)</pr>, <pos>n.</pos> <def>a
@@ -29374,7 +29374,7 @@ drawing.</def><br/
 a line or as if in a line.</def> <note>Often used in hyphenated form,
 prefixed by the item arranged in a line; <as>as, tree-<ex>lined</ex>
 streets</as>.</note><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>having visible lines; -- used especially of skin;
 <as>as, their <ex>lined</ex> faces were immeasurably sad</as>.
@@ -31048,17 +31048,17 @@ liquid state.</def><br/
 liquid; <as>as, <ex>liquified</ex> natural gas; <ex>liquified</ex>
 coal</as>.</def>.<br/
 <syn><b>Syn. --</b> liquified.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>rendered liquid by heating; changed from a solid to
 a liquid state; melted.</def><br/
 <syn><b>Syn. --</b> molten, liquified.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>rendered liquid by dissolution in a solvent; -- of
 solids.</def><br/
 <syn><b>Syn. --</b> dissolved, liquified.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Liquefier</ent><br/
 <hw>Liq"ue*fi`er</hw> <pr>(l<icr/k"w<esl/*f<imac/`<etil/r)</pr>,
@@ -31133,7 +31133,7 @@ the volume of the container is increased; neither solid nor gaseous;
 or in a state of vapor</as>.</def> <note>Liquid substances may form a
 definite interface with gases, whereas the molecules of different gases
 freely intermingle with each other.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source> ]</p>
+[<source>1913 Webster</source> + <source>PJC</source> ]</p>
 
 <p><sn>3.</sn> <def>Flowing or sounding smoothly or without abrupt
 transitions or harsh tones.</def> <ldquo/<xex>Liquid</xex>
@@ -31348,7 +31348,7 @@ liquid; liquidity; fluency.</def><br/
 <p><ent>liquified</ent><br/
 <hw>liquified</hw> <pos>adj.</pos> <def>Same as
 <er>liquefied</er>.</def>.<br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>liquify</ent><br/
 <hw>liquify</hw> <pos>v. t. & i.</pos> <sn>1.</sn> <def>Same as
@@ -31861,7 +31861,7 @@ by making alternating beds and alleys with the hoe.</def>
 Opposite of <ant>unlisted</ant>.</def> [Narrower terms:
 <stype>catalogued</stype>; <stype>recorded </stype>; <stype>traded
 </stype>]<br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>officially entered in a roll or list; <as>as,
 <ex>listed</ex> on a stock exchange; a <ex>listed</ex> securities
@@ -33288,7 +33288,7 @@ contrast with the moderation shown in the form of expression; a form of
 <isa>understatement</isa>; <as>as, <ldquo/ a citizen of no mean
 city,<rdquo/ that is, of an illustrious city; or, <ldquo/not bad<rdquo/,
 meaning <ldquo/good<rdquo/</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Litraneter</ent><br/
 <hw>Li*tran"e*ter</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -33987,7 +33987,7 @@ voltage potential; -- used esp. of a power line with a high potential
 relative to ground, capable of harming a person who touches it.</cd>
 <sd>(b)</sd> <mark>(Fig.)</mark> <cd>a person who is unusually active,
 alert, or aggressive.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Live</ent><br/
 <hw>Live</hw> <pr>(l<imac/v)</pr>, <pos>n.</pos> <def>Life.</def>
@@ -34376,7 +34376,7 @@ the property, but not on it. In the United States, and now in Great
 Britain, no such ceremony is necessary, the delivery of a deed being
 sufficient as a <ex>livery of seizin</ex>, regardless of where
 performed.</note> <au>Black's 4th Ed.</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Release from wardship; deliverance.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -34662,7 +34662,7 @@ Australia and Malaysia.</def><br/
 <hw>Li*vo"ni*an</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Of or pertaining
 to Livonia, a district on the Baltic Sea formerly part of Russia, now
 part of Latvia and Estonia.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Livonian</ent><br/
 <hw>Li*vo"ni*an</hw>, <pos>n.</pos> <def>A native or an inhabitant of
@@ -35569,7 +35569,7 @@ legislators;</def> <specif>hence:</specif> <def>any persons, not members
 of a legislative body, who strive to influence its proceedings by
 personal agency; a group of lobbyists for a particular cause; <as>as,
 the drug industry <ex>lobby</ex></as>.</def> <mark>[U. S.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <fld>(Naut.)</fld> <def>An apartment or passageway in the
 fore part of an old-fashioned cabin under the quarter-deck.</def><br/
@@ -35630,7 +35630,7 @@ wheel.</def><br/
 prominence in which the human ear terminates below, also called the
 <altname>earlobe</altname>. See. <xex>Illust.</xex> of
 <er>Ear</er>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>lobectomy</ent><br/
 <hw>lobectomy</hw> <pos>n.</pos> <def>surgical removal of a lobe from
@@ -37172,7 +37172,7 @@ in a church, hall, etc.; <as>as, an organ <ex>loft</ex></as>.</def>
 with a business below, often having no partitions, and in cities
 sometimes converted into living quarters, or used as studios for
 artists.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Eutychus . . . fell down from the third <qex>loft</qex>.</q>
 <rj><qau>Acts xx. 9.</qau></rj><br/
@@ -37304,13 +37304,13 @@ plate.</note><br/
 speed of a ship or airplane, and of the course of its progress for the
 duration of a voyage; also, the full nautical record of a ship's cruise
 or voyage; a log slate; a log book.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <specif>Hence, generally:</specif> <def>A record and
 tabulated statement of the person(s) operating, operations performed,
 resources consumed, and the work done by any machine, device, or
 system.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>5.</sn> <fld>(Mining)</fld> <def>A weight or block near the free
 end of a hoisting rope to prevent it from being drawn through the
@@ -37943,7 +37943,7 @@ geo<ex>logy</ex>, bio<ex>logy</ex>, minera<ex>logy</ex></as>.</def><br/
 thought; <as>as, a <ex>logy</ex> horse; feeling
 <ex>logy</ex></as>.</def> <mark>[U.S.]</mark><br/
 <syn><b>Syn. --</b> sluggish; dull; lethargic.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Porcupines are . . . <qex>logy</qex>, sluggish creatures.</q>
 <rj><qau>C. H. Merriam.</qau></rj><br/
@@ -38092,7 +38092,7 @@ laziness, OD. <ets>lollen</ets> to sit over the fire, and E.
 <def>To act lazily or indolently; to recline; to lean; to throw one's
 self down; to lie at ease; <as>as, to <ex>loll</ex> around the house on
 a lazy summer day</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Void of care, he <qex>lolls</qex> supine in state.</q>
 <rj><qau>Dryden.</qau></rj><br/
@@ -38891,7 +38891,7 @@ characters used in the common method of writing; -- opposed to
 of under 75. Opposite of <ant>brachycephalic</ant>.</def><br/
 <syn><b>Syn. --</b> dolichocephalic, dolichocranal,
 dolichocranic.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p> -- <wordforms><wf>Long"-head`ed*ness</wf>,
 <pos>n.</pos></wordforms><br/
@@ -39184,7 +39184,7 @@ primer</it>.</longprimertype></note><br/
 extended span of time; -- of plans, goals, or predictions; <as>as,
 <ex>long-range</ex> goals; a <ex>long-range</ex> weather
 forecast</as>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>suitable for or reaching long distances; <as>as, a
 <ex>long-range</ex> missile; <ex>long-range</ex> nuclear
@@ -39383,7 +39383,7 @@ of garments; <as>as, a <ex>long-waisted</ex> coat</as>.</def><br/
 <hw>long-wearing</hw> <pos>adj.</pos> <def>withstanding long use without
 deterioration; resistant to damage.</def><br/
 <syn><b>Syn. --</b> durable.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Long-winded</ent><br/
 <hw>Long"-wind"ed</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn>
@@ -40275,7 +40275,7 @@ for movement over the skin; not tight-fitting; -- of clothing. Opposite
 of <ant>close-fitting</ant>, <ant>tight</ant>, and
 <ant>tight-fitting</ant>.</def><br/
 <syn><b>Syn. --</b> loose.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>loose-jowled</ent><br/
 <hw>loose-jowled</hw> <pos>adj.</pos> <def>having sagging folds of flesh
@@ -40347,7 +40347,7 @@ tight, firm, or compact.</def> <rj><au>S. Sharp.</au></rj><br/
 <hw>loosened</hw> <pos>adj.</pos> <sn>1.</sn> <def>having constraints
 removed.</def><br/
 <syn><b>Syn. --</b> freed.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>straightened out; untangled.</def><br/
 <syn><b>Syn. --</b> disentangled, unsnarled.</syn><br/
@@ -40666,7 +40666,7 @@ to one side because of some defect of structure; <as>as, a
 <p><sn>2.</sn> <def>Unbalanced; poorly proportioned; having much more on
 one side than the other; -- also used metaphorically; <as>as, a
 <ex>lopsided</ex> victory</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>Full of idiosyncrasies.</def> <rj><au>J. S.
 Mill.</au></rj><br/
@@ -40927,7 +40927,7 @@ equivalent to <ldquo/Sirs<rdquo/ or <ldquo/My masters.<rdquo/</note><br/
 master; <as>as, the <ldquo/ronin<rdquo/ of Japan were <ex>lordless</ex>
 samurai</as>.</def><br/
 <syn><b>Syn. --</b> masterless, ungoverned.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Lordlike</ent><br/
 <hw>Lord"like`</hw>, <pos>a.</pos> <ety>[2d <ets>lord</ets> +
@@ -41878,7 +41878,7 @@ blanks.</def> <mark>Fig.</mark>: <def>An affair of chance.</def><br/
 make private lotteries illegal, except in certain circumstances for
 charitable institutions; however, many of the states now conduct
 lotteries tehmselves as a revenue source.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Allotment; thing allotted.</def> <mark>[Obs.]</mark>
 <rj><au>Shak.</au></rj><br/
@@ -41902,7 +41902,7 @@ system conducted by state authorities, the player chooses numbers, or
 allows the computer to choose numbers at random, which are then printed
 on a ticket that the player holds until the winning number is
 selected.</def> <altsp>[Often written <asp>loto</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Loture</ent><br/
 <hw>Lo"ture</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L. <ets>lotura</ets>.
@@ -41962,7 +41962,7 @@ daydreams; one of the <membof>Lotophagi</membof>.</def><br/
 morality; not reputable; <as>as, a <ex>louche</ex> nightclub; a
 <ex>louche</ex> painting</as>.</def><br/
 <syn><b>Syn. --</b> shady.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Louchettes</ent><br/
 \'d8<hw>Lou*chettes"</hw> <pr>(?)</pr>, <pos>n. pl.</pos>
@@ -42586,7 +42586,7 @@ your <xex>loves to</xex> me.<rdquo/ <au>Shak.</au> -- <col><b>To play
 for love</b></col>, <cd>to play a game, as at cards, without
 stakes.</cd> <ldquo/A game at piquet <xex>for love</xex>.<rdquo/
 <au>Lamb.</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p></cs>
+[<source>1913 Webster</source> + <source>PJC</source>]</p></cs>
 
 <p><syn><b>Syn.</b> -- Affection; friendship; kindness; tenderness;
 fondness; delight.</syn><br/
@@ -43304,11 +43304,11 @@ terms: <stype>non-U, vulgar</stype>] <source>PJC</source>]</p>
 enough to expose part of the breast; -- of a woman's garment; <as>as, a
 <ex>low-cut</ex> party dress</as>.</def><br/
 <syn><b>Syn. --</b> decollete, low-necked.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>having a back exposing skin between the shoulder
 blades.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>low-down</ent><br/
 <ent>lowdown</ent><br/
@@ -43331,7 +43331,7 @@ vile.</syn><br/
 <p><sn>2.</sn> <def>having the soulful feeling of early blues; -- of
 jazz.</def><br/
 <syn><b>Syn. --</b> funky.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>low-emission</ent><br/
 <hw>low-emission</hw> <pos>adj.</pos> <def>producing little emission of
@@ -43508,7 +43508,7 @@ ety after def. --> <rj><au>Chaucer.</au></rj><br/
 <hw>low-grade</hw> <pos>adj.</pos> <def>inferior; <as>as,
 <ex>low-grade</ex> ore</as>. Opposite of
 <ant>high-grade</ant>.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Lowing</ent><br/
 <hw>Low"ing</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The calling sound made
@@ -44046,7 +44046,7 @@ corresponds to <altname>Inc.</altname> in the United States.</def>
 processes responsible for the general store of information remembered
 for more than a day.</def><br/
 <syn><b>Syn. --</b> long-term memory.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Lu</ent><br/
 <hw>Lu</hw> <pr>(l<umac/)</pr>, <pos>n. & v. t.</pos> <def>See
@@ -44846,7 +44846,7 @@ kind.</def> <mark>[archaic]</mark> <br/
 
 <p><sn>2.</sn> <def>syphilis; -- called also <altname>Lues
 venerea</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Lues venerea</b></col>, <cd>syphilis; -- called also
 simply <altname>lues</altname>.</cd></cs><br/
@@ -44936,7 +44936,7 @@ usually a steel rod having a hexagonally shaped socket which fits
 closely over the lug nut; sometimes in the shape of a cross, having
 several such sockets, one at the end of each arm, to accommodate nuts of
 different sizes.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lug</ent><br/
 <hw>Lug</hw>, <pos>v. i.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -44994,7 +44994,7 @@ in Uganda.</def><br/
 for one or two people; it is raced down a chute of packed snow or ice,
 and the occupant(s) lie down on it with feet in the direction of
 motion.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>luger</ent><br/
 <hw>lug"er</hw> <pr>(l<oomac/zh"<etil/r)</pr>, <pos>n.</pos>
@@ -45026,7 +45026,7 @@ luggage.</cd> <mark>[Eng.]</mark> -- <col><b>Luggage
 compartment</b></col>, <cd>the compartment in a train, bus or other
 vehicle designed for storage of luggage during a journey. Separate from
 the <contr>passenger compartment</contr>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lugger</ent><br/
 <hw>Lug"ger</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Naut.)</fld> <def>A
@@ -45253,7 +45253,7 @@ general farmwork, etc.</cd> -- <col><b>dimensional lumber</b></col>,
 specified nominal cross-section, usually in inches, such a
 <examp>two-by-four</examp>, <examp>two-by-six</examp>,
 <examp>four-by-four</examp>, etc.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lumber</ent><br/
 <hw>Lum"ber</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -45435,7 +45435,7 @@ of producing light by biological processes, as in the firefly and
 glowworm. Also called <altname>bioluminescence</altname>.</def>
 <sd>(b)</sd> <def>The light produced by biological or biochemical
 processes. Also called <altname>bioluminescence</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Luminescent</ent><br/
 <hw>Lu`mi*nes"cent</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[L.
@@ -45858,7 +45858,7 @@ length being 29 d., 12h., 44m., 2.9s.</def><br/
 etymol. Cf. Prov. Eng. <ets>nunc</ets> a lump.]</ety> <def>A luncheon;
 specifically, a light repast between breakfast and dinner, most commonly
 about noontime.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lunch</ent><br/
 <hw>Lunch</hw>, <pos>v. i.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -46330,7 +46330,7 @@ cutaneous disease with the appearance of the skin having been gnawed,
 and occurring under two distinct forms. Now used as a generic term for
 over ten distinguishable diseases having visible cutaneous
 symptoms.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ <stype>Lupus erythematosus</stype> is characterized by
 an eruption of red patches, which become incrusted, leaving superficial
@@ -46344,7 +46344,7 @@ arthritic symptoms, and often accompanied by hemolytic anemia,
 inflammation of the pericardium, glomerular lesions, and
 hyperglobulinemia; the condition shows positive in the LE cell test.
 <au>[Stedman]</au></note>br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Astron.)</fld> <def>The Wolf, a constellation
 situated south of Scorpio.</def><br/
@@ -46431,7 +46431,7 @@ mind.</def><br/
 <conjf>Lurching</conjf>.]</vmorph> <def>To roll or sway suddenly to one
 side, as a ship or a drunken man; to move forward while
 lurching.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Lurch</ent><br/
 <hw>Lurch</hw>, <pos>v. i.</pos> <ety>[A variant of
@@ -46451,7 +46451,7 @@ a private place; to lurk.</def> <rj><au>L'Estrange.</au></rj><br/
 <er>Lurch</er> to lurk.]</ety> <sn>1.</sn> <def>One that lurches or lies
 in wait; one who watches to pilfer, or to betray or entrap; one who
 lurks; a lurker; a poacher.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Zool.)</fld> <def>One of a mongrel breed of dogs
 said to have been a cross between the sheep dog, greyhound, and spaniel.
@@ -47175,7 +47175,7 @@ spine.</def><br/
 <p><ent>Lutecium</ent><br/
 <hw>Lu*te"ci*um</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Chem.)</fld>
 <def>same as <er>Lutetium</er>; -- an older spelling.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Luteic</ent><br/
 <hw>Lu*te"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <fld>(Chem.)</fld>
@@ -47260,7 +47260,7 @@ ladies' dresses and for ribbon.</def> <rj><au>Goldsmith.</au></rj><br/
 Vienna. It is a member of the Lanthanide <isa>rare earth</isa> group.
 Symbol, <it>Lu</it>; atomic number 71; atomic weight 174.967 [C=12.011].
 Previously spelled <asp>Lutecium</asp>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Luth</ent><br/
 <hw>Luth</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.]</ety>
@@ -48369,7 +48369,7 @@ and parsley.</def><br/
 <hw>lyophilize</hw> <pos>v. t.</pos> <def>to freeze-dry; -- a technique
 used to dry serum, tissue, unstable chemicals and other sensitive
 materials.</def><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>lyophilized</ent><br/
 <hw>lyophilized</hw> <pos>adj.</pos> <def>dried by freezing and

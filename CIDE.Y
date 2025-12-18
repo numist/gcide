@@ -2243,7 +2243,7 @@ account in Japan. The <ex>yen</ex> is equal to 100 <xex>sen</xex>. From
 Japan's adoption of the gold standard, in 1897, to about 1913 the value
 of the yen was about 50 cents. In 1997 and 1998 the value of the yen
 varied from 80 per U. S. dollar to 120 per dollar.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Yend</ent><br/
 <hw>Yend</hw> <pr>(?)</pr>, <pos>v. t.</pos> <def>To throw; to
@@ -3494,7 +3494,7 @@ atonement.]</ety> <fld>(Jewish Antiq.)</fld> <def>the only fast day of
 the Mosaic ritual, celebrated on the tenth day of the seventh month
 (Tishri), according to the rites described in Leviticus xvi. Also called
 <altname>Day of Atonement</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Yon</ent><br/
 <hw>Yon</hw> <pr>(y<ocr/n)</pr>, <pos>a.</pos> <ety>[OE. <ets>yon</ets>,
@@ -3774,7 +3774,7 @@ pregnant.</cd></cs><br/
 fetus to a point where it can live outside the parent; -- of
 animals.</def> <mark>[prenominal]</mark><br/
 <syn><b>Syn. --</b> egg-producing(prenominal).</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>young-begetting</ent><br/
 <hw>young"-be*get`ting</hw> <pr>(?)</pr>, <pos>adj.</pos>
@@ -3849,7 +3849,7 @@ buildings which usually have both recreational facilities and
 dormitories for dwelling. It is usually called by its acronym
 <altname>YMCA</altname>. See also the similar organizations <er>Young
 Women's Christian Association</er> and <er>YMHA</er>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Youngness</ent><br/
 <hw>Young"ness</hw>, <pos>n.</pos> <def>The quality or state of being
@@ -3898,7 +3898,7 @@ nearly all the civilized countries, and esp. the United States, have
 local, national, and international organizations. See also the similar
 organizations <er>Young Men's Christian Association</er> and
 <er>YMHA</er>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Younker</ent><br/
 <hw>Youn"ker</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[D.
@@ -4244,7 +4244,7 @@ the <ex>yttriferous</ex> minerals</as>.</def><br/
 group, found in gadolinite and other rare minerals, and extracted as a
 dark gray powder. Symbol <it>Y</it>. Atomic number 39. Atomic weight,
 88.9.</def> <altsp>[Written also <asp>ittrium</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ Associated with yttrium are certain rare elements, as
 erbium, ytterbium, samarium, etc., which are separated in a pure state

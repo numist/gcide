@@ -984,7 +984,7 @@ bottom.</cd> -- <mcol><col><b>To give the sack to</b></col> <it>or</it>
 discharged, from employment; to jilt, or be jilted.</cd>
 <mark>[Slang]</mark> -- <col><b>To hit the sack</b></col>, <cd>to go to
 bed.</cd> <mark>[Slang]</mark></cs> <br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Sack</ent><br/
 <hw>Sack</hw>, <pos>v. t.</pos> <sn>1.</sn> <def>To put in a sack; to
@@ -2282,7 +2282,7 @@ awarded to the defensive team; -- it is distinguished from
 being propelled there or last touched by a player of the defending team.
 See <er>Touchdown</er>. Same as <cref>Safety touchdown</cref>,
 below.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>5.</sn> <def>Short for <er>Safety bicycle</er>.</def>
 <mark>[archaic]</mark><br/
@@ -2301,7 +2301,7 @@ the rear (driving) wheel by a multiplying gear. Since the 1930's this
 has been the most common type of bicycle, now simply called
 <altname>bicycle</altname>. The older high-wheelers are often referred
 to as <contr>bone-rattlers</contr>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Safety chain</ent><br/
 <hw>Safety chain</hw>. <sd>(a)</sd> <fld>(Railroads)</fld> <def>A
@@ -3518,7 +3518,7 @@ socialism in which the state owns all the property and the laborer is
 entitled to share according to the quality and amount of his work,
 founded by <etsep>Saint Simon</etsep> (1760-1825); -- called also
 <altname>Saint- Simonianism</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Saith</ent><br/
 <hw>Saith</hw> <pr>(?)</pr>, <def><pos>3d pers. sing. pres.</pos> of
@@ -3603,7 +3603,7 @@ possessive plural. <ldquo/For both our <xex>sakes</xex>.<rdquo/
 <hw>Sa"ke</hw> <pr>(s<aum/"k<esl/)</pr>, <pos>n.</pos> <def>a
 traditional alcoholic drink of Japan. It is made from rice.</def>
 <altsp>[Also spelled <asp>saki</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Saker</ent><br/
 <hw>Sa"ker</hw> <pr>(s<amac/"k<etil/r)</pr>, <pos>n.</pos> <ety>[F.
@@ -3661,7 +3661,7 @@ best-known.</note><br/
 <hw>Sa"ki</hw> <pr>(s<aum/"k<esl/)</pr>, <pos>n.</pos> <def>The
 alcoholic drink of Japan. It is made from rice; it is usually spelled
 <asp>sake</asp>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Sakiyeh</ent><br/
 <ent>Sakieh</ent><br/
@@ -6206,7 +6206,7 @@ popular in elementary schools, but the book has been removed from
 reading lists in many American schools due to the development of a
 reduced acceptance of patronizing depictions of negros, as well as the
 negative associations of the word itself.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>In Central America, an Indian and negro half-breed,
 or mixed blood.</def><br/
@@ -6539,7 +6539,7 @@ and death over the commoners, and wore two swords as their
 distinguishing mark. Their special rights and privileges were abolished
 with the fall of feudalism in 1871. They were referred to as <ldquo/a
 cross between a knight and a gentleman<rdquo/.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Sanability</ent><br/
 <hw>San`a*bil"i*ty</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The quality or
@@ -11713,7 +11713,7 @@ S.]</mark><br/
 know-how; common sense.</def> <mark>[Slang, U. S.]</mark> <def2>also
 <pos>adj.</pos> <def>knowledgeable; well-informed; clever; canny;
 wise.</def></def2><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Saw</ent><br/
 <hw>Saw</hw> <pr>(s<add/)</pr>, <def><pos>imp.</pos> of
@@ -14238,7 +14238,7 @@ used in jewelry, usually by engraving the formalized scarab design on
 cabuchon stones. Also used attributively; <as>as, a <ex>scarab</ex>
 bracelet [a bracelet containing <ex>scarabs</ex>]; a ring with a
 <ex>scarab</ex> [the carved stone itself]</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Scarabaeus</ent><br/
 \'d8<hw>Scar`a*bae"us</hw> <pr>(?)</pr>, <pos>n.</pos> <def>Same as
@@ -16704,7 +16704,7 @@ because it may make a croaking noise by use of its bladder; the
 formerly <spn>Micropogon undulatus</spn>) and the squeteague are a
 members of the croaker family, and the <stype>kingfish</stype> is a
 drum.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Sciagraph</ent><br/
 <hw>Sci"a*graph</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[See
@@ -17717,7 +17717,7 @@ and vertigo, and is usually fatal. Formerly referred to as
 sclerosis</altname>, <it>or</it> <altname>insular sclerosis</altname>,
 but now usually called only <altname>multiple sclerosis</altname>, or
 <altname>MS</altname>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Scleroskeleton</ent><br/
 <hw>Scle`ro*skel"e*ton</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Gr.
@@ -18085,7 +18085,7 @@ the mackerels, tunnies, and allied fishes.</def><br/
 <def2><pos>n.</pos> <def>Any fish of the family <fam>Scombridae</fam>,
 of which the mackerel (<gen>Scomber</gen>) is the type, and including
 the tuna (<gen>Thunnus</gen> and related genera).</def></def2><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Scomfish</ent><br/
 <hw>Scom"fish</hw> <pr>(sk<ocr/m"f<icr/sh <it>or</it> sk<ucr/m"-)</pr>,
@@ -18248,7 +18248,7 @@ ice cream cone with two <ex>scoops</ex></as>.</def><br/
 <p><sn>8.</sn> <def>an act of reporting (news, research results) before
 a rival; also called a <altname>beat</altname>.</def> <mark>[Newspaper
 or laboratory cant]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>9.</sn> <def>news or information; <as>as, what's the
 <ex>scoop</ex> on John's divorce?</as>.</def>
@@ -18293,7 +18293,7 @@ passive; <as>as, we were <ex>scooped</ex></as>. Also used in certain
 situations in scientific research, when one scientist or team of
 scientists reports their results before another who is working on the
 same problem.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Scooper</ent><br/
 <hw>Scoop"er</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn> <def>One who,
@@ -19725,7 +19725,7 @@ practice.</def><br/
 
 <p><sn>5.</sn> <def>A boy scout or girl scout (which see,
 above).</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><syn><b>Syn.</b> -- <er>Scout</er>, <er>Spy</er>.</syn> -- <usage>In
 a military sense a <xex>scout</xex> is a soldier who does duty in his
@@ -20407,7 +20407,7 @@ scores by chance and not as intended by the player; a fluke.</def>
 <mark>[Cant, U. S.]</mark> <sd>(b)</sd> <def>a shot which results in a
 penalty, such as dropping the cue ball in a pocket without hitting
 another ball.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>6.</sn> <def>In various sports, the line from which the start is
 made, except in the case of contestants receiving a distance
@@ -21861,7 +21861,7 @@ inferior in size, etc.</def> <mark>[U.S.]</mark><br/
 thick and impenetrable, growing in poor soil or in sand; also, brush; --
 called also <altname>scrub brush</altname>. See <er>Brush</er>,
 above.</def> <mark>[Australia & South Africa]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>7.</sn> <fld>(Forestry)</fld> <def>A low, straggling tree of
 inferior quality.</def><br/
@@ -21908,7 +21908,7 @@ contestants.</cd></cs><br/
 <hw>Scrub"ber</hw> <pr>(skr<ucr/b"b<etil/r)</pr>, <pos>n.</pos>
 <sn>1.</sn> <def>One who, or that which, scrubs; esp., a brush or
 machine used in scrubbing.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Gas Manuf.)</fld> <def>A gas washer. See under
 <er>Gas</er>.</def><br/
@@ -26966,7 +26966,7 @@ circle.</def> <sd>(b)</sd> <def>A satellite.</def><br/
 degree below the best or highest; inferior; second-rate; <as>as, a
 <ex>second-class</ex> house; a <ex>second-class</ex> passage; a
 <ex>second-class</ex> citizen</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Seconder</ent><br/
 <hw>Sec"ond*er</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One who seconds{3}
@@ -26978,7 +26978,7 @@ the <ex>seconder</ex> of an enterprise or of a motion</as>.</def><br/
 <hw>Sec"ond*hand`</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn> <def>Not
 original or primary; received from another; <as>as, <ex>secondhand</ex>
 information</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>They have but a <qex>secondhand</qex> or implicit knowledge.</q>
 <rj><qau>Locke.</qau></rj><br/
@@ -28408,7 +28408,7 @@ deception, etc.; arts of enticing or corrupting.</def>
 <hw>Se*du"cer</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One who, or that
 which, seduces. For a female seducer, the term <er>seductress</er> is
 also used</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>He whose firm faith no reason could remove,<br/
 Will melt before that soft <qex>seducer</qex>, love.</q>
@@ -28443,7 +28443,7 @@ by enticements which overcome her scruples; the wrong or crime of
 persuading a woman to surrender her chastity.</def>
 <mark>[Archaic]</mark> <sd>(b)</sd> <def>Any successful enticement to
 engage in some sexual activity, especially intercourse.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>That which seduces, or is adapted to seduce; means
 of leading astray; <as>as, the <ex>seductions</ex> of
@@ -28625,7 +28625,7 @@ cars</as>.</def><br/
 <p><sn>7.</sn> <def>In poker and similar games at cards, to meet (a
 bet), or to equal the bet of (a player), by staking the same sum.</def>
 <ldquo/I'll <ex>see</ex> you and raise you ten.<rdquo/<br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><cs><mcol><col><b>God you see</b></col> (<it>or</it> <col><b>God him
 see</b></col> <it>or</it> <col><b>God me see</b></col>, etc.)</mcol>,
@@ -28810,7 +28810,7 @@ weevils, especially those of the genus <gen>Apion</gen>, which live in
 the seeds of various plants.</cd> -- <col><b>Seed wool</b></col>,
 <cd>cotton wool not yet cleansed of its seeds.</cd> <mark>[Southern
 U.S.]</mark></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Seed</ent><br/
 <hw>Seed</hw> <pr>(?)</pr>, <pos>v. i.</pos> <sn>1.</sn> <def>To sow
@@ -32014,7 +32014,7 @@ operated by electricity, compressed air, a spring, or an explosive gas),
 attached to an internal-combustion engine, as on an automobile, and used
 as a means of starting the engine without cranking it by hand; -- called
 also a <altname>starter</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Self-sufficiency</ent><br/
 <hw>Self`-suf*fi"cien*cy</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The
@@ -33238,7 +33238,7 @@ first principle; giving rise to related ideas or results; germinal;
 radical; primary; original; <as>as, <ex>seminal</ex> principles of
 generation; <ex>seminal</ex> virtue; a <ex>seminal</ex>
 discovery.</as></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The idea of God is, beyond all question or comparison, the one
 great <qex>seminal</qex> principle.</q> <rj><qau>Hare.</qau></rj><br/
@@ -33266,7 +33266,7 @@ engaged, under the guidance of an instructor, in original research in a
 particular line of study, and in the exposition of the results by
 theses, lectures, etc.; -- formerly called also
 <altname>seminary</altname>, now seldom used in this sense.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Seminarist</ent><br/
 <ent>Seminarian</ent><br/
@@ -33577,7 +33577,7 @@ stones or metals</as>. Used mostly of gemstones used in jewelry, such as
 amethyst, garnet, or iolite, which are sufficiently rare to have
 commercial value, but are not considered as <contr>precious</contr>, as
 are the diamond, emerald, and ruby.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Semiproof</ent><br/
 <hw>Sem"i*proof`</hw> <pr>(s<ecr/m"<icr/*pr<oomac/f`)</pr>,
@@ -37765,7 +37765,7 @@ Brazil (<spn>Cariama cristata</spn>, formerly <spn>Dicholophus
 cristata</spn>) or the <spn>Chunga burmeisteri</spn> of Argentina. They
 have an erectile crest and a short, broad bill. They are often
 domesticated.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Series</ent><br/
 <hw>Se"ries</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L. <ets>series</ets>,
@@ -37864,7 +37864,7 @@ abbreviation for serine in protein sequences is <abbr>Ser</abbr>.
 Chemically it is <chname>2-amino-3-hydroxy-propanoic acid</chname>
 (<chform>C3H7NO3</chform>),
 <chform>HO.CH2.CH(NH2).COOH</chform>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Serio-comical</ent><br/
 <ent>Serio-comic</ent><br/
@@ -38654,7 +38654,7 @@ servant</b></col></mcol>, <cd>phrases of civility formerly often used in
 closing a letter, now archaic; -- at one time such phrases were
 exaggerated to include <altname>Your most humble, most obedient
 servant</altname>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Our betters tell us they are <qex>our humble servants</qex>, but
 understand us to be their slaves.</q> <rj><qau>Swift.</qau></rj><br/
@@ -40184,7 +40184,7 @@ the teeth to <qex>set</qex> hard one against another.</q>
 <p><sn>6.</sn> <def>To congeal; to concrete; to solidify; -- of cements,
 glues, gels, concrete, substances polymerizing into plastics,
 etc.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>That fluid substance in a few minutes begins to
 <qex>set</qex>.</q> <rj><qau>Boyle.</qau></rj><br/
@@ -40360,7 +40360,7 @@ piece.</def> <altsp>[Often incorrectly written
 <p><sd>(f)</sd> <fld>(Carp.)</fld> <def>A short steel spike used for
 driving the head of a nail below the surface. Called also <altname>nail
 set</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <ety>[Perhaps due to confusion with <ets>sect</ets>,
 <ets>sept</ets>.]</ety> <def>A number of things of the same kind,
@@ -40523,7 +40523,7 @@ heads, etc.</def><br/
 humbling of a person by act or words, especially by a disparaging
 remark, a retort or a reproof; the retort or the reproof which has such
 effect. Also called <altname>put-down</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Setee</ent><br/
 <hw>Set*ee"</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Naut.)</fld> <def>See
@@ -43440,7 +43440,7 @@ points like those on shagreen.</def><br/
 <er>Chess</er>, <er>Pasha</er>.]</ety> <def>A former title of the
 supreme ruler in certain Eastern countries, especially Persia and
 Iran.</def> <altsp>[Written also <asp>schah</asp>.]</altsp><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Shah Nameh</b></col>. <ety>[Per., Book of Kings.]</ety>
 <cd>A celebrated historical poem written by Firdousi, being the most
@@ -45585,7 +45585,7 @@ to break a glass into <ex>shatters</ex></as>.</def>
 intellect; hence, heedless; wild; similar to
 <altname>scatter-brained</altname>.</def> <rj><au>J.
 Goodman.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Shattery</ent><br/
 <hw>Shat"ter*y</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Easily breaking
@@ -49464,7 +49464,7 @@ surrendered by the shipper for the bills of lading.</def><br/
 seven + <ets>pao</ets> gem.]</ety> <fld>(Japanese Art)</fld>
 <def>Cloisonn<eacute/ enamel on a background of metal or porcelain; --
 also called <altname>shippo yaki</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Shippon</ent><br/
 <hw>Ship"pon</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A cowhouse; a
@@ -49759,7 +49759,7 @@ shirt.</def> <rj><au>Pope.</au></rj><br/
 <pos>n.</pos>]</ety> <sn>1.</sn> <def>A woman's blouse resembling a
 men's shirt in cut and style; -- in England called a
 <altname>blouse</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a type of woman's dress with a bodice tailored like
 a shirt; -- also called <altname>shirt dress</altname>,
@@ -50274,7 +50274,7 @@ to the word, and it came to be applied to persons who pretend to a
 higher position in society than that to which their breeding or worth
 entitles them; this term is now (1997) rarely used in that
 sense.</note><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Shoddy fever</ent><br/
 <hw>Shoddy fever</hw>. <fld>(Med.)</fld> <def>A febrile disease
@@ -50845,7 +50845,7 @@ like, as a subject of attention, interest, conversation, etc.; --
 sometimes in deprecation or disapproval; <as>as, to talk <ex>shop</ex>
 at a party</as>. Also used attributively, as in <ex>shop
 talk</ex>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>A place where any industry is carried on; <as>as, a
 chemist's <ex>shop</ex></as>;</def> also, <fld>(Slang)</fld>, <def>any
@@ -51675,7 +51675,7 @@ curling, etc.; also, a move, as in chess.</def><br/
 <p><sn>9.</sn> <def>A guess; conjecture; also, an attempt.</def>
 <mark>[Colloq.]</mark> <ldquo/I'll take a <ex>shot</ex> at
 it.<rdquo/<br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Shot belt</b></col>, <cd>a belt having a pouch or
 compartment for carrying shot.</cd> -- <col><b>Shot cartridge</b></col>,
@@ -53108,7 +53108,7 @@ Templars or thirty-second degree Masons are eligible for admission,
 though the order itself is not Masonic. A member of the order is
 popularly called a <member>Shriner</member>, and the order itself is
 sometimes called the <altname>Shriners</altname>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Shrine</ent><br/
 <hw>Shrine</hw>, <pos>v. t.</pos> <def>To enshrine; to place reverently,
@@ -53666,7 +53666,7 @@ dislike; -- it is sometimes accompanied by a slight turning of the hands
 outward or upward. Such a gesture may be made, as in answering "who
 knows" to a question, suggesting utter ignorance of an answer and a
 disinclination to pursue the topic further.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>On Sept. 23, in a major speech in New York, the chairman of the
 <org>Securities and Exchange Commision</org>, <person>Arthur
@@ -54204,7 +54204,7 @@ to expose the plate. It is usually designed so that the time during
 which the aperture is opened may be varied by a manual dial or by some
 automatic mechanism, thereby allowing proper exposure of a photographic
 film under different intensities of light.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Shuttered</ent><br/
 <hw>Shut"tered</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Furnished with
@@ -56703,7 +56703,7 @@ Of this great potentate.</q> <rj><qau>Milton.</qau></rj><br/
 
 <p><sn>2.</sn> <def>A token; an indication; a foreshadowing; a sign;
 anything taken as evidence of some process.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>The weary sun . . . <br/
 Gives <qex>signal</qex> of a goodly day to-morrow.</q>
@@ -58592,7 +58592,7 @@ In the United States the redeemability in silver of <ex>silver
 certificates</ex> was discontinued in the 1970's; they are still (1997)
 accepted as money at the face dollar value, but cannot be redeemed in
 silver.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Silverfin</ent><br/
 <hw>Sil"ver*fin`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
@@ -60742,7 +60742,7 @@ executed song.</def><br/
 <p><ent>Singsong</ent><br/
 <hw>Sing"song`</hw>, <pos>a.</pos> <def>Drawling; monotonous; having a
 monotonous cadence.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Singsong</ent><br/
 <hw>Sing"song`</hw>, <pos>v. i.</pos> <def>To write poor poetry.</def>
@@ -61371,7 +61371,7 @@ God.</def><br/
 <hw>Sin`o*log"ic*al</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[See
 <er>Sinologue</er>.]</ety> <def>Relating to the Chinese language,
 literature or culture.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Sinologist</ent><br/
 <hw>Si*nol"o*gist</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A student of
@@ -61387,7 +61387,7 @@ discourse; formed like <ets>theologue</ets>: cf. F.
 <ets>sinologue</ets>.]</ety> <def>A student of China and the Chinese;
 one versed in the Chinese language, literature, history, politics and
 culture.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Sinology</ent><br/
 <hw>Si*nol"o*gy</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Cf. F.
@@ -63193,7 +63193,7 @@ VI.</def><br/
 be in disorder.</cd> <au>Bacon.</au> <au>Shak.</au> <au>Swift.</au>
 <sd>(b)</sd> <cd>to be in a dispute or disagreement; -- often used with
 <ptcl>with</ptcl>.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Sixfold</ent><br/
 <hw>Six"fold`</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[AS.
@@ -64367,7 +64367,7 @@ plastic or metal, curved upwards in front, having a fitting allowing it
 to be attached to the foot, and used for gliding or sliding over snow.
 Commonly used in the plural, to designate the pair.</def> <altsp>[Also
 spelled <asp>skee</asp>.]</altsp><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Skiagraphy</ent><br/
 <ent>Skiagraph</ent><br/
@@ -69095,7 +69095,7 @@ plants and animals; it also has a propagative phase in which it develops
 fruiting bodies bearing spores; it is sometimes classified as a protist.
 It is called also <altname><ecol><b>acellular slime
 mold</b></ecol></altname>.</def>
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>Any of several remarkable amoebalike organisms of
 the phylum <phylum>Acrasiomycota</phylum>, mostly terrestrial, having a
@@ -69608,7 +69608,7 @@ along the rope or line around which it is made.</def><br/
 <hw>slip of the tongue</hw> <pos>n.</pos> <def>an unintentional
 utterance; a mistake in speaking.</def><br/
 <syn><b>Syn. --</b> slip of the lip.</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Slip-on</ent><br/
 <hw>Slip"-on`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A kind of overcoat
@@ -69930,7 +69930,7 @@ Scott.</qau></rj><br/
 <p><ent>Sliver</ent><br/
 <hw>Sliv"er</hw>, <pos>n.</pos> <sn>1.</sn> <def>A long piece cut or
 rent off; a sharp, slender fragment, as of glass; a splinter.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A strand, or slender roll, of cotton or other fiber
 in a loose, untwisted state, produced by a carding machine and ready for
@@ -71333,7 +71333,7 @@ extracted from honeycombs.</def><br/
 <hw>Slum"ming</hw>, <pos>vb. n.</pos> <def>Visiting slums. Sometimes
 used humorously, in reference to the appearance of a dignified person in
 a situation generally thought of as low-class.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Slump</ent><br/
 <hw>Slump</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Cf. D. <ets>slomp</ets>
@@ -71388,7 +71388,7 @@ into a soft, miry place.</def> <mark>[Scot.]</mark><br/
 a falling off; <as>as, a <ex>slump</ex> in trade, in stock market
 prices, in a batter's average, etc.</as></def>
 <mark>[Colloq.]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Slumpy</ent><br/
 <hw>Slump"y</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Easily broken through;
@@ -73410,7 +73410,7 @@ ascending air in a chimney.</def><br/
 <hw>Smoke"less pow"der</hw>. <def>A high-explosive gunpowder whose
 explosion produces little, if any, smoke. It is usually based on
 guncotton (nitrocellulose).</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Smoke out</ent><br/
 <hw>Smoke` out"</hw>, <pos>v. t.</pos> <sn>1.</sn> <def>To drive from a
@@ -73915,7 +73915,7 @@ aphid.</cd></cs><br/
 movement of the king is completely obstructed by his own men. This can
 only occur when an opponent moves a knight into a position to give a
 check to the king.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Smotheriness</ent><br/
 <hw>Smoth"er*i*ness</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The quality or
@@ -75275,7 +75275,7 @@ rubber or other soft sole, and canvas-like upper, used in sports such as
 tennis, or for comfort. Called <ex>sneaker</ex> because they give no
 warning of one's approach. Usually used in the
 <pluf>pl.</pluf></def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>A punch bowl.</def> <mark>[Obs.]</mark>
 <rj><au>Spectator.</au></rj><br/
@@ -76446,7 +76446,7 @@ mass.</def><br/
 <er>Guelder-rose</er>.</cd> -- <col><b>a snowball's chance in
 hell</b></col>, <mark>[Colloq.]</mark> <cd>no chance; an infinitesimal
 chance.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Snowball</ent><br/
 <hw>Snow"ball`</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -79619,7 +79619,7 @@ the sun in the camera; to burn.</def><-- now overexposure --><br/
 become injured by undue or too long exposure to the sun's rays in the
 camera; -- an older term now replaced by
 <altname>overexpose</altname>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Solar myth</ent><br/
 <hw>So"lar myth</hw>. <def>A myth which essentially consists of allegory
@@ -81344,7 +81344,7 @@ interlaced triangles forming a star with six points, often with one
 triangle dark and one light, symbolic of the union of soul and body. It
 is shaped identically to the <er>hexagram</er> and <er>Star of
 David</er>, distinguished only in its usage.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Solon</ent><br/
 <hw>So"lon</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A celebrated Athenian
@@ -82497,7 +82497,7 @@ Quincey.</qau></rj><br/
 somnolent state induced by animal magnetism (hypnotism); the hypnotic
 state.</def> <mark>[archaic]</mark> <rj><au>Thomas (Med.
 Dict.).</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>the act or process of inducing the hypnotic state;
 hypnotism; hyonotizing.</def> <au>Stedman.</au><br/
@@ -82752,7 +82752,7 @@ Tuned to his British lyre this ancient <qex>song</qex>.</q>
 <p><sn>6.</sn> <def>A trifle; an insignificant sum of money; <as>as, he
 bought it for a <ex>song</ex></as>.</def> <ldquo/The soldier's pay is a
 <xex>song</xex>.<rdquo/ <rj><au>Silliman.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Old song</b></col>, <cd>a trifle; nothing of value.</cd>
 <ldquo/I do not intend to be thus put off with an <xex>old
@@ -86978,7 +86978,7 @@ digestion in salt and water.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><sn>2.</sn> <fld>(Bot.)</fld> <def>The <er>soybean</er>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Soybean</ent><br/
 <hw>Soy"bean</hw> <pr>(soi"b<emac/n`)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -87182,7 +87182,7 @@ satellite into orbit around the earth.</def><br/
 <fld>(Mach., Computers)</fld> <def>A bar or key, in a typewriter,
 typesetting machine, or other keyboard (as a computer keyboard), used to
 insert a space between letters.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Space cadet</ent><br/
 <hw>Space cadet</hw>, <pos>n.</pos> <def>a person who appears
@@ -88460,7 +88460,7 @@ full set of pins, after having knocked all the pins down in less than
 three bowls. If all the pins are knocked down in one bowl it is a
 <xex>double spare</xex>; in two bowls, a <xex>single spare</xex>. For
 the meaning in modern bowling, see sense 6.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>6.</sn> <fld>(Bowling)</fld> <def>The act of knocking down all
 ten pins in two bowls, which entitles the bowler to add the number of
@@ -88769,7 +88769,7 @@ wine; <ex>sparkling</ex> eyes.</as></def> --
 ignition, a plug, screwed into the cylinder head, connected with the
 induction coil or magneto circuit on the outside, and used to produce a
 spark to ignite the fuel-air mixture in the engine.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Sparling</ent><br/
 <hw>Spar"ling</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Akin to G.
@@ -90365,7 +90365,7 @@ intended to exhibit the kind and quality of the whole, or of what is not
 exhibited; a sample; <as>as, a <ex>specimen</ex> of a man's handwriting;
 a <ex>specimen</ex> of a person's blood; a <ex>specimen</ex> of
 painting; a<ex>specimen</ex> of one's art</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><syn><b>Syn.</b> -- Sample; model; pattern.</syn> --
 <usage><er>Specimen</er>, <er>Sample</er>. A <xex>specimen</xex> is a
@@ -90819,7 +90819,7 @@ type; -- when used alone, it usually refers to the use of a spectrometer
 using light in the visible, infrared, or ultraviolet region.</def> --
 <wordforms><wf>Spec`tro*met"ric</wf> <pr>(#)</pr>,
 <pos>a.</pos></wordforms><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>mass spectrometry</b></col>, <cd>the art or process of
 using a mass spectrometer to analyse chemical samples.</cd></cs><br/
@@ -90894,7 +90894,7 @@ the spectroscope.</def><br/
 <hw>Spec*tros"co*py</hw> <pr>(?)</pr>, <pos>n.</pos> <def>the art and
 science dealing with the use of a spectroscope, and the production and
 analysis of spectra; the action of using a spectroscope.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Spectrum</ent><br/
 <hw>Spec"trum</hw> <pr>(?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
@@ -96208,7 +96208,7 @@ pitched directly overhand a spit ball darts downward, when pitched with
 the arm extended sidewise it darts down and out. The use of such a pitch
 is against the rules of professional baseball.</def> <mark>[Cant]</mark>
 -- <wordforms><wf>Spit baller</wf>.</wordforms><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Spitbox</ent><br/
 <hw>Spit"box`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A vessel to receive
@@ -97321,7 +97321,7 @@ objects, as keys, may be strung upon the ring or removed from it.</cd>
 for a portion of the candidates nominated by one party, candidates of
 other parties being substituted for those omitted.</cd>
 <mark>[U.S.]</mark></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Split dynamometer</ent><br/
 <hw>Split dynamometer</hw>. <fld>(Elec.)</fld> <def>An electric
@@ -97342,7 +97342,7 @@ with <it>to</it>, having a modifier between the verb and the
 <altname>cleft infinitive</altname>.</def> <note>The use of the
 <ex>split infinitive</ex> is commonly considered to be ungrammatical,
 but by most grammarians it is considered acceptible.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Split key</ent><br/
 <hw>Split key</hw>. <fld>(Mach.)</fld> <def>A key split at one end like
@@ -99630,7 +99630,7 @@ sing.</q> <rj><qau>Dryden.</qau></rj><br/
 with long stems; <as>as, the tree has a beautiful <ex>spray</ex>; many
 <ex>sprays</ex> were sent in condolence to the funeral
 home</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>And from the trees did lop the needless <qex>spray</qex>.</q>
 <rj><qau>Spenser.</qau></rj><br/
@@ -99889,7 +99889,7 @@ defiantly or extravagantly bombastic, especially regarding of the
 greatness of the U. S.; <as>as, a <ex>spread-eagle</ex> orator; a
 <ex>spread-eagle</ex> speech</as>.</def> <mark>[Colloq. &
 Humorous]</mark> <au>[MW10]</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>spread-eagle</ent><br/
 <hw>spread"-ea`gle</hw> <pos>v. i.</pos> <def>To assume a spread-eagled
@@ -102980,7 +102980,7 @@ in the sense of <ets>female</ets>.]</ety> <def>A female; a woman,
 especially a married woman; a wife; -- in the language of Indian tribes
 of the Algonquin family, correlative of <inv>sannup</inv>.</def>
 <mark>[Considered offensive by some American indians.]</mark><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Old squaw</b></col>. <fld>(Zool.)</fld> <cd>See under
 <er>Old</er>.</cd></cs><br/
@@ -103323,7 +103323,7 @@ something flat.</def><br/
 <p><sn>2.</sn> <specif>Hence:</specif> <def>A crushing reply; <as>as,
 the perfect <ex>squelch</ex> for a conceited remark</as>.</def>
 <mark>[Colloq.]</mark> <rj><au>Hudibras.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Squelch</ent><br/
 <hw>Squelch</hw> <pr>(skw<ecr/lch)</pr>, <pos>v. i.</pos> <ety>[Perh.
@@ -104045,7 +104045,7 @@ Parker.</au></rj><br/
 inoculating a solid medium, as gelatin, with the puncture of a needle or
 wire; -- called also <altname>stab</altname>. The growths are usually of
 characteristic form.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Stabiliment</ent><br/
 <hw>Sta*bil"i*ment</hw> <pr>(st<adot/*b<icr/l"<icr/*m<eit/nt)</pr>,
@@ -104281,7 +104281,7 @@ to a point or ridge, and sometimes covered with thatch.</def><br/
 of object, indefinite in quantity; -- used especially of piles of wood.
 A <ex>stack</ex> is usually more orderly than a
 <contr>pile</contr></def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>Against every pillar was a <qex>stack</qex> of billets above a
 man's height.</q> <rj><qau>Bacon.</qau></rj><br/
@@ -104320,7 +104320,7 @@ another, forming a sort of conical self-supporting pile.</cd> --
 <col><b>to blow one's stacks</b></col> <cd>to become very angry and lose
 one's self-control, and especially to display one's fury by
 shouting.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Stack</ent><br/
 <hw>Stack</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -104499,7 +104499,7 @@ structures without roofs, though some modern stadiums may have a
 protective dome overhead. It may be contrasted with the
 <contr>arena</contr>, the term commonly used for smaller structures at
 which indoor games are played.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>A kind of telemeter for measuring the distance of an
 object of known dimensions, by observing the angle it subtends;
@@ -104631,7 +104631,7 @@ execution. See <er><Eacute/tat Major</er>.</def><br/
 effect the plans of a superintendent or manager; sometimes used for the
 entire group of employees of an enterprise, excluding the top
 management; <as>as, the <ex>staff</ex> of a newspaper</as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><cs><col><b>Jacob's staff</b></col> <fld>(Surv.)</fld>, <cd>a single
 straight rod or staff, pointed and iron-shod at the bottom, for
@@ -104796,7 +104796,7 @@ Sprague.</qau></rj><br/
 scene of any noted action or career; the spot where any remarkable
 affair occurs; <as>as, politicians must live their lives on the public
 <ex>stage</ex></as>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q>When we are born, we cry that we are come<br/
 To this great <qex>stage</qex> of fools.</q>
@@ -106291,7 +106291,7 @@ Quincey.</qau></rj><br/
 <p><sn>3.</sn> <specif>Hence:</specif> <def>The power of endurance; the
 ability to withstand fatigue, disease, deprivation, etc., and continue
 working.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Staminal</ent><br/
 <hw>Stam"i*nal</hw> <pr>(-n<ait/l)</pr>, <pos>a.</pos> <ety>[Cf. F.
@@ -106680,7 +106680,7 @@ stanza.</def> <mark>[Obs.]</mark> <rj><au>Chapman.</au></rj><br/
 <p><sn>3.</sn> <fld>(Golf, Baseball)</fld> <def>The position of a
 player's feet, relative to each other and to the ball, when he is making
 a stroke or at bat.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>the mental attitude, position, or approach a person
 adopts in respect to something.</def><br/
@@ -107562,7 +107562,7 @@ viewed, and according to which they are compared and judged.</def><br/
 sometimes temporary) with seats or benches where people can sit to watch
 an event (such as a game or parade).</def><br/
 <syn><b>Syn. --</b> stand</syn><br/
-[<source>WordNet 1.5</source> <source>+PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Standstill</ent><br/
 <hw>Stand"still`</hw> <pr>(-st<icr/l`)</pr>, <pos>n.</pos> <def>A
@@ -108873,7 +108873,7 @@ the national ensign of the United States; also the name of a poem, the
 words of which were composed by Francis Scott Key, which was adopted as
 the national anthem of the United States.</cd> <au>F. S.
 Key.</au></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Star stereogram</ent><br/
 <hw>Star stereogram</hw>. <def>A view of the universe of brighter stars
@@ -109776,7 +109776,7 @@ much in value, the stater best known at Athens being worth about
 <pound/1 2s., or about $5.35 (in 1890 value). The Attic silver
 <altname>tetradrachm</altname> was in later times called
 <ex>stater</ex>.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Stateroom</ent><br/
 <hw>State"room`</hw> <pr>(st<amac/t"r<oomac/m`)</pr>, <pos>n.</pos>
@@ -110189,7 +110189,7 @@ players), total yards gained (for football players). The creation and
 classification of such numbers is limited only by the imagination of
 those wishing to describe athletic performance numerically.</def><br/
 <syn><b>Syn. --</b> stats.</syn><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>3.</sn> <def>The branch of mathematics which studies methods for
 the calculation of probabilities.</def><br/
@@ -114317,7 +114317,7 @@ instrument), as by heat, so as to prevent contamination by bacteria or
 other organisms. A common method of sterilization in laboratories and
 medical facilities is to heat a liquid sample or an instrument in an
 autoclave.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>To destroy all spores or germs on (a surface) by
 wetting with an antiseptic liquid, such as an alcoholic
@@ -114328,7 +114328,7 @@ solution.</def><br/
 <hw>Ster"il*i`zer</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One that
 sterilizes anything; specif., an apparatus for sterilizing equipment or
 an organic fluid.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Sterlet</ent><br/
 <hw>Ster"let</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Russ.
@@ -115657,7 +115657,7 @@ that may cling to fur or clothing, especially those of the genus
 <gen>Bidens</gen>, also called <altname>bur marigold</altname>,
 <altname>beggar-ticks</altname>, and <altname>Beggar's ticks</altname>,
 which have prickly flattened achenes.</def> <au>RHUD</au><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a seed from a sticktight{1}.</def><br/
 [<source>PJC</source>]</p>
@@ -118574,7 +118574,7 @@ pleasure or pain; especially, bearing pain, suffering, or bad fortune
 without complaint.</def> -- <wordforms><wf>Sto"ic*al*ly</wf>,
 <pos>adv.</pos> -- <wf>Sto"ic*al*ness</wf>,
 <pos>n.</pos></wordforms><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Stoichiological</ent><br/
 <hw>Stoi`chi*o*log"ic*al</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Of or
@@ -120182,7 +120182,7 @@ and traders, in which case, when the specified price has been reached by
 a traded security, the order becomes a <contr>limit order</contr> to buy
 or sell, with the possibility that the ordered transaction may not take
 place.</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Stop-over</ent><br/
 <ent>Stopover</ent><br/
@@ -120200,7 +120200,7 @@ station or airport beyond the time of the departure of the train or
 airplane on which one came, with the purpose of continuing one's journey
 on a subsequent train or airplane; the temporary interruption of one's
 journey.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>a brief visit.</def><br/
 [<source>PJC</source>]</p>
@@ -121203,7 +121203,7 @@ flue.</def><br/
 <p><cs><col><b>Stovepipe hat</b></col>, <cd>A tall silk hat with a brim,
 worn commonly as an item of formal dress by gentlemen in the late
 1800's.</cd> <mark>[Slang, U.S.]</mark></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Stover</ent><br/
 <hw>Sto"ver</hw> <pr>(st<omac/"v<etil/r)</pr>, <pos>n.</pos> <ety>[OE.
@@ -123710,7 +123710,7 @@ broker</b></col></mcol>, <cd>etc. See under <er>Arab</er>,
 which opens upon a street, or is nearest the street.</cd> --
 <col><b>street person</b></col>, <cd>a homeless person; a
 vagrant.</cd></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><syn><b>Syn.</b> -- See <er>Way</er>.</syn><br/
 [<source>1913 Webster</source>]</p>
@@ -125305,7 +125305,7 @@ quality.</def><br/
 by a body of workmen, usually organized by a labor union, done as a
 means of enforcing compliance with demands made on their
 employer.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><q><qex>Strikes</qex> are the insurrections of labor.</q> <rj><qau>F.
 A. Walker.</qau></rj><br/
@@ -125334,7 +125334,7 @@ the pins with the first bowl; also, the score thus made. Sometimes
 called <altname>double spare</altname>. Throwing a strike entitles the
 player to add to the score for that frame the total number of pins
 knocked down in the next two bowls.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>13.</sn> <fld>(Baseball)</fld> <def>Any actual or constructive
 striking at the pitched ball, three of which, if the ball is not hit
@@ -125343,7 +125343,7 @@ events which are ruled as equivalent to such a striking, as failing to
 strike at a ball so pitched that the batter should have struck at
 it.</def> <ldquo/It's one, two, three <ex>strikes</ex> you're out in the
 old ball game.<rdquo/ <au>[Take me out to the ball game]</au><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>14.</sn> <fld>(Tenpins)</fld> <def>Same as
 <er>Ten-strike</er>.</def><br/
@@ -125610,7 +125610,7 @@ That not a mountain rears its head unsung.</q>
 <ptcl>along</ptcl>; <as>as, we <ex>strung</ex> him <ex>along</ex> all
 day until he realized we were kidding</as>.</def>
 <mark>[Slang]</mark><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>String</ent><br/
 <hw>String</hw>, <pos>v. i.</pos> <def>To form into a string or strings,
@@ -128523,7 +128523,7 @@ speaker</xex>, <xex>stump speech</xex>, <xex>stump oratory</xex>,
 etc.</cd> <mark>[Colloq. U.S.]</mark></cs> -- <col><b>on the
 stump</b></col> <cd>campaigning for public office; running for election
 to office.</cd><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Stump</ent><br/
 <hw>Stump</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -132239,7 +132239,7 @@ submerged as desired by regulating the amount of water admitted to the
 ballast tanks and sink on an even keel; some of the former type effect
 submersion while under way by means of horizontal rudders, in some cases
 also with admission of water to the ballast tanks.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>A stowaway on a seagoing vessel.</def>
 <mark>[Colloq.]</mark><br/
@@ -136494,7 +136494,7 @@ At one time the term was used by extension, for any one of the class of
 isomeric substances (as <xex>lactose</xex>, <xex>maltose</xex>, etc.) of
 which sucrose proper is the type; however this usage is now
 archaic.</def><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><note><hand/ Sucrose proper is a dextrorotatory carbohydrate,
 <chform>C12H22O11</chform>. It does not reduce Fehling's solution, and
@@ -138110,7 +138110,7 @@ things ordinarily classed or used together; a set; <as>as, a
 <ex>suit</ex> of curtains; a <ex>suit</ex> of armor; a <ex>suit</ex> of
 clothes; a three-piece business <ex>suit</ex>.</as></def> <ldquo/Two
 rogues in buckram <xex>suits</xex>.<rdquo/ <rj><au>Shak.</au></rj><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>8.</sn> <fld>(Playing Cards)</fld> <def>One of the four sets of
 cards which constitute a pack; -- each set consisting of thirteen cards
@@ -138178,7 +138178,7 @@ can score from both the perimeter and the post.<rdquo/ <au>Bill Disbrow
 (basketball coach) 1998.</au> <ldquo/Rigid ideological consistency has
 never been a <qex>strong suit</qex> of the Whole Earth Catalogue.<rdquo/
 <au>Bruce Sterling (The Hacker Crackdown, 1994)</au></cs><br/
-[<source>1913 Webster</source> <source>+PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Suit</ent><br/
 <hw>Suit</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
@@ -153444,7 +153444,7 @@ the others a state or condition like that of himself. This is shown in
 the tendency to yawn which a person often feels on seeing another yawn,
 or the strong inclination to become hysteric experienced by many women
 on seeing another person suffering with hysteria.<rdquo/</note><br/
-[<source>Webster 1913 Suppl.</source> <source>+PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>5.</sn> <def>A tendency of inanimate things to unite, or to act
 on each other; <as>as, the <ex>sympathy</ex> between the loadstone and
