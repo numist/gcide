@@ -40589,7 +40589,7 @@ reliance on military force in administering government.</def><br/
 <p><sn>3.</sn> <def>The view that military strength, efficiency and
 values should dominate the country's public policy choices and take
 precedence over other interests.</def><br/
-[<source>1913 Webster</source> <source>PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>4.</sn> <def>The policy of maintaining a large military force,
 even in peacetime; -- a term usually used by opponents of such a policy
@@ -65442,7 +65442,7 @@ the rolls only once.</cd> -- <col><b>Muck iron</b></col>, <cd>crude
 puddled iron ready for the squeezer or rollers.</cd> <au>Knight.</au>
 <col>muck pile</col> <cd>see <er>muck pile</er> in the
 vocabulary.</cd></cs><br/
-[<source>1913 Webster</source> <source>+RH</source>]</p>
+[<source>1913 Webster</source> + <source>RH</source>]</p>
 
 <p><ent>muck</ent><br/
 <hw>muck</hw>, <pos>a.</pos> <def>Like muck; mucky; also, used in

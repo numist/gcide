@@ -19297,7 +19297,7 @@ allied parasitic worms.</def><br/
 <sn>1.</sn> <fld>(Zool., Med.)</fld> <def>the presence of filariae
 within the body of an organism; infection with filariae. It is mostly
 found in tropical and subtropical regions.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <fld>(Med.)</fld> <def>a disease caused by nematodes in
 the blood or tissues of the body causing blockage of lymphatic vessels.

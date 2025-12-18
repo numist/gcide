@@ -13606,7 +13606,7 @@ gallery, drift, or adit in a mine; the vein above a drift.</def>
 <sd>(b)</sd> <def>The end of a drift or gallery; also, the working face
 at the end of a tunnel, gallery, drift, or adit from which the work is
 advanced.</def><br/
-[<source>1913 Webster</source> <source>+RH</source>]</p>
+[<source>1913 Webster</source> + <source>RH</source>]</p>
 
 <p><sn>5.</sn> <fld>(Sewing)</fld> <def>The extension of a line ruffling
 above the line of stitch.</def><br/

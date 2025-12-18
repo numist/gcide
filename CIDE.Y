@@ -256,7 +256,8 @@ discriminate the tribal god of the ancient Hebrews from the Christian
 spelling now generally adopted by scholars.</def><br/
 <syn><b>Syn. --</b> Yahwe, Yahveh, Wahvey, Jahve, Jahveh, Jahvey,
 Jahweh, Jehovah.</syn><br/
-[<source>Webster 1913 Suppl.</source> <source>+WordNet 1.5</source> <source>+CM</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>WordNet 1.5</source> +
+<source>CM</source>]</p>
 
 <p><ent>Yahwism</ent><br/
 <ent>Jahvism</ent><br/
@@ -943,7 +944,7 @@ stepped a little farther forward than in a <contr>sloop</contr>, and
 with the mizzenmast, or jiggermast far aft, usually placed aft of the
 water line or aft the rudder post. The mizzenmast of a yawl is smaller,
 and set further aft, than that of a <contr>sloop</contr>.</def><br/
-[<source>Webster 1913 Suppl.</source> <source>+RH</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>RH</source>]</p>
 
 <p><ent>Yawl</ent><br/
 <hw>Yawl</hw>, <pos>v. i.</pos> <ety>[OE. <ets><yogh/aulen</ets>,

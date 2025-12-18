@@ -3928,7 +3928,7 @@ resistance to oppression.</def><br/
 Hindu god of wisdom, prudence and prophesy; the remover of
 obstacles.</def><br/
 <syn><b>Syn. --</b> Ganapati.</syn><br/
-[<source>1913 Webster</source> <source>WordNet 1.5</source>]</p>
+[<source>1913 Webster</source> + <source>WordNet 1.5</source>]</p>
 
 <p><note><hand/ He is represented as a short, fat, red-colored man, with
 a large belly and the head of an elephant.</note>

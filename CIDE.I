@@ -4874,7 +4874,7 @@ as to be ugly; <as>as, an <ex>ill-shapen</ex> vase</as>.</def><br/
 unfortunate; unlucky; <as>as, an <ex>ill-starred</ex> man or
 day</as>.</def><br/
 <syn><b>Syn. --</b> ill-fated, ill-omened, unlucky.</syn><br/
-[<source>1913 Webster</source> <source>WordNet 1.5</source>]</p>
+[<source>1913 Webster</source> + <source>WordNet 1.5</source>]</p>
 
 <p><ent>Ill-tempered</ent><br/
 <hw>Ill`-tem"pered</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn> <def>Of

@@ -2264,13 +2264,13 @@ keys</as>.</def><br/
 <hw>Jan"i*tor</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[L., fr.
 <ets>janua</ets> a door.]</ety> <sn>1.</sn> <def>A door-keeper; a
 porter.</def> <mark>[Archaic]</mark><br/
-[<source>1913 Webster</source> <source>PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>One who is employed to care for a public building,
 or a building occupied for offices, suites of rooms, etc.; a caretaker;
 -- the duties may include removal of trash, cleaning of the rooms and
 public areas, and minor repairs.</def><br/
-[<source>1913 Webster</source> <source>PJC</source>]</p>
+[<source>1913 Webster</source> + <source>PJC</source>]</p>
 
 <p><ent>Janitrix</ent><br/
 <ent>Janitress</ent><br/
@@ -10485,7 +10485,8 @@ characterized by jumps;</def> <specif>hence,</specif> <def>extremely
 nervous; jittery.</def><br/
 <syn><b>Syn. --</b> edgy, fidgety, high-strung, in suspense(predicate),
 jittery, nervous, nervy, overstrung, restive, uneasy, uptight.</syn><br/
-[<source>Webster 1913 Suppl.</source> <source>WordNet 1.5</source>]</p>
+[<source>Webster 1913 Suppl.</source> +
+<source>WordNet 1.5</source>]</p>
 
 <p><ent>Juncaceae</ent><br/
 <hw>Juncaceae</hw> <pos>n.</pos> <def>A natural family of tufted herbs

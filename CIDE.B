@@ -12578,7 +12578,8 @@ circular rim which is held ten feet above the court. A goal scored by
 passing the basketball through the basket may count from one to three
 points, depending on the situation in which it was thrown.</def><br/
 <syn><b>Syn. --</b> basketball game.</syn><br/
-[<source>Webster 1913 Suppl.</source> <source>WordNet 1.5</source> + <source>PJC</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>WordNet 1.5</source> +
+<source>PJC</source>]</p>
 
 <p><sn>2.</sn> <def>The inflatable ball used in the game of
 basketball.</def><br/

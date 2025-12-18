@@ -107289,7 +107289,7 @@ was considered as a proof of his guilt.</def>
 <er>Court</er>.]</ety> <def>A train of attendants; a group following and
 attending to some important person.</def><br/
 <syn><b>Syn. --</b> retinue, suite, entourage.</syn><br/
-[<source>1913 Webster</source> <source>WordNet 1.5</source>]</p>
+[<source>1913 Webster</source> + <source>WordNet 1.5</source>]</p>
 
 <p><sn>2.</sn> <def>a procession, especially a funeral procession
 following the casket carrying a dead person.</def><br/
@@ -129305,7 +129305,8 @@ resembling a cuirass; -- said of certain fishes.</def><br/
 <def>A soldier armed with a cuirass; especially, a soldier of the
 heaviest cavalry, wearing a cuirass only when in full dress.</def>
 <rj><au>Milton.</au></rj><br/
-[<source>1913 Webster</source> <source>Webster 1913 Suppl.</source>]</p>
+[<source>1913 Webster</source> +
+<source>Webster 1913 Suppl.</source>]</p>
 
 <p><ent>Cuir bouilli</ent><br/
 \'d8<hw>Cuir" bou`illi"</hw> <pr>(?)</pr>. <ety>[F.]</ety> <def>In
@@ -134134,7 +134135,7 @@ specifications.</def><br/
 a specific purpose; -- of articles of manufacture. Contrasted with
 <er>mass-produced</er>, <er>standardized</er>.</def><br/
 <syn><b>Syn. --</b> made-to-order.</syn><br/
-[<source>PJC</source> <source>WordNet 1.5</source>]</p>
+[<source>PJC</source> + <source>WordNet 1.5</source>]</p>
 
 <p><sn>2.</sn> <def>made or tailored to fit a specific person; -- of
 clothing. Contrasted with <er>off-the-rack</er>,
@@ -134876,7 +134877,7 @@ Britain and Europe, a cutter sets two headsails, with or without a
 bowsprit.</def> <sd>(d)</sd> <def>A small armed vessel, usually a
 steamer, in the revenue marine service; -- also called <altname>revenue
 cutter</altname>.</def><br/
-[<source>1913 Webster</source> <source>+RH</source>]</p>
+[<source>1913 Webster</source> + <source>RH</source>]</p>
 
 <p><sn>5.</sn> <def>A small, light one-horse sleigh.</def><br/
 [<source>1913 Webster</source>]</p>

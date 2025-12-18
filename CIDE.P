@@ -24123,7 +24123,7 @@ American everlasting (<spn>Anaphalis margaritacea</spn>) having foliage
 with soft wooly hairs and corymbose heads with pearly-white scarious
 involucres.</def><br/
 <syn><b>Syn. --</b> cottonweed, Anaphalis margaritacea.</syn><br/
-[<source>WordNet 1.5</source> <source>+MW10</source>]</p>
+[<source>WordNet 1.5</source> + <source>MW10</source>]</p>
 
 <p><ent>pearly-white</ent><br/
 <hw>pearly-white</hw> <pos>adj.</pos> <def>White like a pearl; very

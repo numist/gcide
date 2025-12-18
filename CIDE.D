@@ -6967,7 +6967,7 @@ artificial methods, they have been taught to speak imperfectly.</q><br/
 <mhw><hw>deaf-muteness</hw>, <hw>deaf-mutism</hw></mhw> <pos>n.</pos>
 <def>the condition of being a deaf-mute; a congenital deafness that
 results in inability to speak.</def><br/
-[<source>1913 Webster</source> <source>WordNet 1.5</source>]</p>
+[<source>1913 Webster</source> + <source>WordNet 1.5</source>]</p>
 
 <p><ent>Deafness</ent><br/
 <hw>Deaf"ness</hw> <pr>(?)</pr>, <pos>n.</pos> <sn>1.</sn>
@@ -22058,7 +22058,8 @@ rank, as in the military, one's employment, or in school; to assign to a
 lower position.</def><br/
 <syn><b>Syn. --</b> bump, relegate, kick downstairs, break one's
 rank.</syn><br/
-[<source>Webster 1913 Suppl.</source> + <source>PJC</source> <source>WordNet 1.5</source>]</p>
+[<source>Webster 1913 Suppl.</source> + <source>PJC</source> +
+<source>WordNet 1.5</source>]</p>
 
 <p><ent>Demotic</ent><br/
 <hw>De*mot"ic</hw> <pr>(?)</pr>, <pos>a.</pos> <ety>[Gr.
@@ -62667,7 +62668,7 @@ formed by hanging multiple strings of various materials from a ceiling,
 intended to visually partition a room without inhibiting passage between
 the partitions</note><br/
 <syn><b>Syn. --</b> partition, room divider.</syn><br/
-[<source>WordNet 1.5</source> <source>PJC</source>]</p>
+[<source>WordNet 1.5</source> + <source>PJC</source>]</p>
 
 <p><ent>Dividing</ent><br/
 <hw>Di*vid"ing</hw> <pr>(?)</pr>, <pos>a.</pos> <def>That divides;
