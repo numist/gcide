@@ -39814,7 +39814,7 @@ dissenters <qex>chiefly</qex> lay.</q> <rj><qau>Swift.</qau></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chiefrie</ent><br/
-<hw>Chief"rie</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A small rent paid to
+<hw>Chief"rie</hw> <pr>(ch<emac/f"r<ycr/)</pr>, <pos>n.</pos> <def>A small rent paid to
 the lord paramount.</def> <mark>[Obs.]</mark>
 <rj><au>Swift.</au></rj><br/
 [<source>1913 Webster</source>]</p>
