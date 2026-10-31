@@ -42679,7 +42679,7 @@ ground, and indicating a vein.</def> <rj><au>Raymond.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shadde</ent><br/
-<hw>Shad"de</hw> <pr>(?)</pr>, <def><pos>obs. imp.</pos> of
+<hw>Shad"de</hw> <pr>(sh<acr/d"de)</pr>, <def><pos>obs. imp.</pos> of
 <er>Shed</er>.</def> <rj><au>Chaucer.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
