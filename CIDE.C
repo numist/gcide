@@ -39875,8 +39875,8 @@ trimmings, etc.</def><br/
 [<source>Webster 1913 Suppl.</source>]</p>
 
 <p><ent>Chiffonier</ent><br/
-<mhw>{ <hw>Chif`fo*nier"</hw> <pr>(?)</pr>, <pos>fem.</pos>
-<hw>Chif`fo</hw>-<hw>ni<egrave/re"</hw> <pr>(?)</pr>, }</mhw>
+<mhw>{ <hw>Chif`fo*nier"</hw> <pr>(sh<icr/f`f<osl/*n<emac/r")</pr>, <pos>fem.</pos>
+<hw>Chif`fo</hw>-<hw>ni<egrave/re"</hw> <pr>(-ny<acir/r")</pr>, }</mhw>
 <pos>n.</pos> <ety>[F. <ets>chiffonnier</ets>, fem.
 <ets>chiffonni<egrave/re</ets>, fr. <ets>chiffon</ets> rag, fr.
 <ets>chiffe</ets> a rag, flimsy cloth.]</ety> <sn>1.</sn> <def>One who
