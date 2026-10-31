@@ -39833,7 +39833,7 @@ clan.</def></p>
 
 <p><ent>Chieftainship</ent><br/
 <ent>Chieftaincy</ent><br/
-<mhw>{ <hw>Chief"tain*cy</hw> <pr>(?)</pr>, <hw>Chief"tain*ship</hw>,
+<mhw>{ <hw>Chief"tain*cy</hw> <pr>(-s<ycr/)</pr>, <hw>Chief"tain*ship</hw>,
 }</mhw> <pos>n.</pos> <def>The rank, dignity, or office of a
 chieftain.</def><br/
 [<source>1913 Webster</source>]</p>
