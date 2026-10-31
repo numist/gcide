@@ -39368,8 +39368,8 @@ sophistry.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chich</ent><br/
-<hw>Chich</hw> <pr>(?)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
-<plw>Chiches</plw> <pr>(<?/)</pr>.</plu> <ety>[F. <ets>chiche</ets>,
+<hw>Chich</hw> <pr>(ch<icr/ch)</pr>, <pos>n.</pos>; <plu><it>pl.</it>
+<plw>Chiches</plw> <pr>(-<ecr/z)</pr>.</plu> <ety>[F. <ets>chiche</ets>,
 <ets>pois chiche</ets>, a dwarf pea, from L. <ets>cicer</ets> the
 chick-pea.]</ety> <fld>(Bot.)</fld> <def>The chick-pea.</def><br/
 [<source>1913 Webster</source>]</p>
