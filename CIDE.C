@@ -39774,7 +39774,7 @@ presiding judge of the Queen's Bench Division of the High Court of
 Justice. The highest judicial officer of the realm is the Lord High
 Chancellor.</cd> -- <col><b>Chief Justice of the United
 States</b></col>, <cd>the presiding judge of the Supreme Court, and
-Highest judicial officer of the republic.</cd></cs><br/
+highest judicial officer of the republic.</cd></cs><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chief-justiceship</ent><br/
