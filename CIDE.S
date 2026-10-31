@@ -43289,7 +43289,7 @@ spear when the head and the shaft are of different tinctures.</def><br/
 
 <p><ent>Shafting</ent><br/
 <hw>Shaft"ing</hw>, <pos>n.</pos> <fld>(Mach.)</fld> <def>Shafts,
-collectivelly; a system of connected shafts for communicating
+collectively; a system of connected shafts for communicating
 motion.</def><br/
 [<source>1913 Webster</source>]</p>
 
