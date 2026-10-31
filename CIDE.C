@@ -40086,7 +40086,7 @@ laryngeal muscles; false croup.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Childe</ent><br/
-<hw>Childe</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A cognomen formerly
+<hw>Childe</hw> <pr>(ch<imac/ld)</pr>, <pos>n.</pos> <def>A cognomen formerly
 prefixed to his name by the oldest son, until he succeeded to his
 ancestral titles, or was knighted; <as>as, <ex>Childe</ex>
 Roland</as>.</def><br/
