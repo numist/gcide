@@ -43107,7 +43107,7 @@ Nebuchadnezzar. (See <au>Dan. iii. 26, 27.</au>)</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shad-spirit</ent><br/
-<hw>Shad"-spir`it</hw> <pr>(?)</pr>, <pos>n.</pos> <def>See
+<hw>Shad"-spir`it</hw> <pr>(sh<acr/d"sp<icr/r`<icr/t)</pr>, <pos>n.</pos> <def>See
 <er>Shadbird</er> <sd>(a)</sd></def><br/
 [<source>1913 Webster</source>]</p>
 
