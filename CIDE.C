@@ -39344,7 +39344,7 @@ or artifices.</def> <rj><au>Burke.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chicaner</ent><br/
-<hw>Chi*can"er</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Cf. F.
+<hw>Chi*can"er</hw> <pr>(-<etil/r)</pr>, <pos>n.</pos> <ety>[Cf. F.
 <ets>chicaneur</ets>.]</ety> <def>One who uses chicanery.</def>
 <rj><au>Locke.</au></rj><br/
 [<source>1913 Webster</source>]</p>
