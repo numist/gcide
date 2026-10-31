@@ -1,8 +1,6 @@
 <-- This file is part 3 of the GNU version of
     The Collaborative International Dictionary of English (GCIDE)
 
-\'d8<hw>Chic</hw> <pr>(sh<emac/k)</pr>, <pos>n.</pos> <ety>[F.]</ety>
-<def>Good form; style.</def> <mark>[Slang]</mark><br/
     Copyright (C) 1992-2012 Patrick J. Cassidy
     Copyright (C) 2012-2024 Sergey Poznyakoff
 
@@ -39283,6 +39281,11 @@ crystal.</def><br/
 Turk.]</ety> <def>A Turkish pipe, usually with a mouthpiece of amber, a
 stem, four or five feet long and not pliant, of some valuable wood, and
 a bowl of baked clay.</def><br/
+[<source>1913 Webster</source>]</p>
+
+<p><ent>Chic</ent><br/
+\'d8<hw>Chic</hw> <pr>(sh<emac/k)</pr>, <pos>n.</pos> <ety>[F.]</ety>
+<def>Good form; style.</def> <mark>[Slang]</mark><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chic</ent><br/
