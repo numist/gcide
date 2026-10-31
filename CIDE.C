@@ -39589,8 +39589,8 @@ dioica</spn>.</syn><br/
 <p><ent>Chide</ent><br/
 <hw>Chide</hw> <pr>(ch<imac/d)</pr>, <pos>v. t.</pos>
 <ety>[<pos>imp.</pos> <er>Chid</er> <pr>(ch<icr/d)</pr>, or
-<er>Chode</er> <pr>(ch<imac/d Obs.)</pr>; <pos>p. p.</pos>
-<er>Chidden</er> <pr>(?)</pr>, <er>Chid</er>; <pos>p. pr. & vb. n.</pos>
+<er>Chode</er> <pr>(ch<omac/d Obs.)</pr>; <pos>p. p.</pos>
+<er>Chidden</er> <pr>(ch<icr/d"d'n)</pr>, <er>Chid</er>; <pos>p. pr. & vb. n.</pos>
 <er>Chiding</er>.]</ety> <ety>[AS. <ets>c<imac/dan</ets>; of unknown
 origin.]</ety> <sn>1.</sn> <def>To rebuke; to reprove; to scold; to find
 fault with.</def><br/
