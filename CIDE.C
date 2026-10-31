@@ -39757,8 +39757,8 @@ v. 10.</qau></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chief hare</ent><br/
-<hw>Chief" hare`</hw> <pr>(?)</pr>. <fld>(Zool.)</fld> <def>A small
-rodent (<spn>Lagamys princeps</spn>) inhabiting the summits of the Rocky
+<hw>Chief" hare`</hw> <pr>(h<acir/r`)</pr>. <fld>(Zool.)</fld> <def>A small
+rodent (<spn>Lagomys princeps</spn>) inhabiting the summits of the Rocky
 Mountains; -- also called <altname>crying hare</altname>,
 <altname>calling hare</altname>, <altname>cony</altname>,
 <altname>American pika</altname>, and <altname>little chief
