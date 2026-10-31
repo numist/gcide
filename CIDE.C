@@ -40098,11 +40098,11 @@ child.</def> <mark>[Obs.]</mark><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Childermas day</ent><br/
-<hw>Chil"dermas day`</hw> <pr>(?)</pr>. <ety>[AS.
+<hw>Chil"der*mas day`</hw> <pr>(ch<icr/l"d<etil/r*m<ait/s d<amac/`)</pr>. <ety>[AS.
 <ets>cildam<ae/sse-d<ae/g</ets>; <ets>cild</ets> child
-+<ets>d<ae/g</ets> day.]</ety> <fld>(Eccl.)</fld> <def>A day (December
++ <ets>m<ae/sse</ets> mass + <ets>d<ae/g</ets> day.]</ety> <fld>(Eccl.)</fld> <def>A day (December
 28) observed by mass or festival in commemoration of the children slain
-by Herod at Bethlehem; -- called also <altname>Holy Innocent's
+by Herod at Bethlehem; -- called also <altname>Holy Innocents'
 Day</altname>.</def><br/
 [<source>1913 Webster</source>]</p>
 
