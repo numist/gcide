@@ -39484,7 +39484,7 @@ frightened.</def> <rj><au>Bunyan.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chicken pox</ent><br/
-<hw>Chick"en pox"</hw> <pr>(?)</pr>. <fld>(Med.)</fld> <def>A mild,
+<hw>Chick"en pox`</hw> <pr>(p<ocr/ks`)</pr>. <fld>(Med.)</fld> <def>A mild,
 eruptive disease, generally attacking children only;
 varicella.</def><br/
 [<source>1913 Webster</source>]</p>
