@@ -39420,7 +39420,7 @@ fowl; also, a trivial term of endearment for a child.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chickadee</ent><br/
-<hw>Chick"a*dee`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
+<hw>Chick"a*dee`</hw> <pr>(-<adot/*d<emac/`)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
 <def>A small bird, the blackcap titmouse (<spn>Parus
 atricapillus</spn>), of North America; -- named from its note.</def><br/
 [<source>1913 Webster</source>]</p>
