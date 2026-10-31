@@ -39928,7 +39928,7 @@ back of the head.</def><br/
 
 <p><ent>Chigre</ent><br/
 <ent>Chigoe</ent><br/
-<mhw>{ <hw>Chig"oe</hw> <pr>(?)</pr>, <hw>Chig"re</hw> <pr>(?)</pr>,
+<mhw>{ <hw>Chig"oe</hw> <pr>(ch<icr/g"<osl/)</pr>, <hw>Chig"re</hw> <pr>(-<etil/r)</pr>,
 }</mhw> <pos>n.</pos> <ety>[Cf. F. <ets>chigue</ets>, perh. fr. Catalan
 <ets>chic</ets> small, Sp. <ets>chico</ets>; or of Peruvian
 origin.]</ety> <fld>(Zool.)</fld> <def>A species of flea (<spn>Tunga
