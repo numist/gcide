@@ -43060,7 +43060,7 @@ or majestic, of the conception of a Supreme Deity.</q>
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shadowy</ent><br/
-<hw>Shad"ow*y</hw> <pr>(?)</pr>, <pos>a.</pos> <sn>1.</sn> <def>Full of
+<hw>Shad"ow*y</hw> <pr>(-<ycr/)</pr>, <pos>a.</pos> <sn>1.</sn> <def>Full of
 shade or shadows; causing shade or shadow.</def>
 <ldquo/<xex>Shadowy</xex> verdure.<rdquo/ <rj><au>Fenton.</au></rj><br/
 [<source>1913 Webster</source>]</p>
@@ -43077,7 +43077,7 @@ shade or shadows; causing shade or shadow.</def>
 [<source>1913 Webster</source>]</p>
 
 <p><q>The moon . . . with more pleasing light,<br/
-<qex>Shadowy</qex> sets off the face things.</q>
+<qex>Shadowy</qex> sets off the face of things.</q>
 <rj><qau>Milton.</qau></rj><br/
 [<source>1913 Webster</source>]</p>
 
