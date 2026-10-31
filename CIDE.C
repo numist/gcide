@@ -39915,9 +39915,9 @@ tuber root, Indian paintbrush, <spn>Asclepias tuberosa</spn>.</syn><br/
 [<source>WordNet 1.5</source>]</p>
 
 <p><ent>Chignon</ent><br/
-\'d8<hw>Chi"gnon</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[F., prop.
+\'d8<hw>Chi"gnon</hw> <pr>(sh<icr/n"y<ocr/n; F. sh<esl/*ny<ocir/<nsc/")</pr>, <pos>n.</pos> <ety>[F., prop.
 equiv. to <ets>cha<icir/non</ets> link, fr. <ets>cha<icir/ne</ets>
-chain, fr. L. <ets>catena</ets> Cf. <er>Chain</er>.]</ety> <def>A knot,
+chain, fr. L. <ets>catena</ets>. Cf. <er>Chain</er>.]</ety> <def>A knot,
 boss, or mass of hair, natural or artificial, worn by a woman at the
 back of the head.</def><br/
 [<source>1913 Webster</source>]</p>
