@@ -39820,7 +39820,7 @@ the lord paramount.</def> <mark>[Obs.]</mark>
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chieftain</ent><br/
-<hw>Chief"tain</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[OE.
+<hw>Chief"tain</hw> <pr>(-t<icr/n)</pr>, <pos>n.</pos> <ety>[OE.
 <ets>cheftayn</ets>, <ets>chevetayn</ets>, OF. <ets>chevetain</ets>, F.
 <ets>capitaine</ets>, LL. <ets>capitanus</ets>, fr. L. <ets>caput</ets>
 head. Cf. <er>Captain</er>, and see <er>chief</er>.]</ety> <def>A
