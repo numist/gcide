@@ -42696,7 +42696,7 @@ called also <altname>forbidden fruit</altname>, and
 <hw>Shade</hw> <pr>(sh<amac/d)</pr>, <pos>n.</pos> <ety>[OE.
 <ets>shade</ets>, <ets>shadewe</ets>, <ets>schadewe</ets>, AS.
 <ets>sceadu</ets>, <ets>scead</ets>; akin to OS. <ets>skado</ets>, D.
-<ets>schaduw</ets>, OHG. <ets>scato</ets>, (gen. <ets>scatewes</ets>),
+<ets>schaduw</ets>, OHG. <ets>scato</ets> (gen. <ets>scatawes</ets>),
 G. <ets>schatten</ets>, Goth. <ets>skadus</ets>, Ir. & Gael.
 <ets>sgath</ets>, and probably to Gr. <grk>sko`tos</grk> darkness.
 <root/162. Cf. <er>Shadow</er>, <er>Shed</er> a hat.]</ety> <sn>1.</sn>
@@ -42756,7 +42756,7 @@ or currents of air; a screen; protection; shelter; cover; <as>as, a lamp
 [<source>1913 Webster</source>]</p>
 
 <p><sn>6.</sn> <def>The soul after its separation from the body; -- so
-called because the ancients it to be perceptible to the sight, though
+called because the ancients supposed it to be perceptible to the sight, though
 not to the touch; a spirit; a ghost; <as>as, the <ex>shades</ex> of
 departed heroes</as>.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -42777,7 +42777,7 @@ pink</as>.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><q>White, red, yellow, blue, with their several degrees, or
-<qex>shades</qex> and mixtures, as green only in by the eyes.</q>
+<qex>shades</qex> and mixtures, as green, come only in by the eyes.</q>
 <rj><qau>Locke.</qau></rj><br/
 [<source>1913 Webster</source>]</p>
 
@@ -42800,7 +42800,7 @@ abode of souls after leaving the body.</cd></cs><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shade</ent><br/
-<hw>Shade</hw> <pr>(?)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p.
+<hw>Shade</hw> <pr>(sh<amac/d)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p.
 p.</pos> <conjf>Shaded</conjf>; <pos>p. pr. & vb. n.</pos>
 <conjf>Shading</conjf>.]</vmorph> <sn>1.</sn> <def>To shelter or screen
 by intercepting the rays of light; to keep off illumination from.</def>
@@ -42827,7 +42827,7 @@ screen; to hide; <as>as, to <ex>shade</ex> one's eyes</as>.</def><br/
 The full blaze of thy beams.</q> <rj><qau>Milton.</qau></rj><br/
 [<source>1913 Webster</source>]</p>
 
-<p><sn>4.</sn> <def>To pain in obscure colors; to darken.</def><br/
+<p><sn>4.</sn> <def>To paint in obscure colors; to darken.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><sn>5.</sn> <def>To mark with gradations of light or color.</def><br/
