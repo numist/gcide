@@ -43175,11 +43175,11 @@ from its founder, Mohammed al-<xex>Shafe<ium/</xex>.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shaft</ent><br/
-<hw>Shaft</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[OE. <ets>shaft</ets>,
+<hw>Shaft</hw> <pr>(sh<adot/ft)</pr>, <pos>n.</pos> <ety>[OE. <ets>shaft</ets>,
 <ets>schaft</ets>, AS. <ets>sceaft</ets>; akin to D. <ets>schacht</ets>,
 OHG. <ets>scaft</ets>, G. <ets>schaft</ets>, Dan. & Sw. <ets>skaft</ets>
 handle, haft, Icel. <ets>skapt</ets>, and probably to L.
-<ets>scapus</ets>, Gr. <?/<?/<?/<?/, <?/<?/<?/<?/, a staff. Probably
+<ets>scapus</ets>, Gr. <grk>ska^pos</grk>, <grk>skh^ptron</grk>, a staff. Probably
 originally, a shaven or smoothed rod. Cf. <er>Scape</er>,
 <er>Scepter</er>, <er>Shave</er>.]</ety> <sn>1.</sn> <def>The slender,
 smooth stem of an arrow; hence, an arrow.</def><br/
@@ -43213,7 +43213,7 @@ the <qex>shafts</qex> of ridicule.</q> <rj><qau>V. Knox.</qau></rj><br/
 handle of an arrow or a spear; a long, slender part, especially when
 cylindrical.</def> Specifically: (a) <fld>(Bot.)</fld> <def>The trunk,
 stem, or stalk of a plant.</def> <sd>(b)</sd> <fld>(Zool.)</fld>
-<def>The stem or midrib of a feather.</def> <sd>(c)</sd> <def>The pole,
+<def>The stem or midrib of a feather. See <xex>Illust.</xex> of <er>Feather</er>.</def> <sd>(c)</sd> <def>The pole,
 or tongue, of a vehicle; also, a thill.</def> <sd>(d)</sd> <def>The part
 of a candlestick which supports its branches.</def><br/
 [<source>1913 Webster</source>]</p>
@@ -43244,7 +43244,7 @@ heddle.</def> <sd>(j)</sd> <fld>(Mach.)</fld> <def>A solid or hollow
 cylinder or bar, having one or more journals on which it rests and
 revolves, and intended to carry one or more wheels or other revolving
 parts and to transmit power or motion; <as>as, the <ex>shaft</ex> of a
-steam engine</as>.</def><br/
+steam engine</as>. See <xex>Illust.</xex> of <er>Countershaft</er>.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><sn>4.</sn> <fld>(Zool.)</fld> <def>A humming bird (<spn>Thaumastura
