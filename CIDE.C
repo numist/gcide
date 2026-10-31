@@ -39426,7 +39426,7 @@ atricapillus</spn>), of North America; -- named from its note.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chickaree</ent><br/
-<hw>Chick"a*ree`</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
+<hw>Chick"a*ree`</hw> <pr>(-<adot/*r<emac/`)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
 <def>The American <altname>red squirrel</altname> (<spn>Tamiasciurus
 Hudsonius</spn>, formerly <spn>Sciurus Hudsonius</spn>); -- so called
 from its cry.</def><br/
