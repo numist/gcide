@@ -42870,7 +42870,7 @@ which, shades.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shadily</ent><br/
-<hw>Shad"i*ly</hw> <pr>(?)</pr>, <pos>adv.</pos> <def>In a shady
+<hw>Shad"i*ly</hw> <pr>(-<icr/*l<ycr/)</pr>, <pos>adv.</pos> <def>In a shady
 manner.</def><br/
 [<source>1913 Webster</source>]</p>
 
