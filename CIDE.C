@@ -39350,7 +39350,7 @@ or artifices.</def> <rj><au>Burke.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chicanery</ent><br/
-<hw>Chi*can"er*y</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.
+<hw>Chi*can"er*y</hw> <pr>(-<ycr/)</pr>, <pos>n.</pos> <ety>[F.
 <ets>chicanerie</ets>.]</ety> <def>Mean or unfair artifice to perplex a
 cause and obscure the truth; stratagem; sharp practice;
 sophistry.</def><br/
@@ -39359,7 +39359,7 @@ sophistry.</def><br/
 <p><q>Irritated by perpetual <qex>chicanery</qex>.</q>
 <rj><qau>Hallam.</qau></rj></p>
 
-<p><syn><b>Syn.</b> -- Trickery; sophistry; stratagem.</syn><br/
+<p><syn><b>Syn.</b> -- Trickery; sophistry; quibble; stratagem.</syn><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chiccory</ent><br/
