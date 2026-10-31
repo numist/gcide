@@ -40074,7 +40074,7 @@ bringing forth a child, or being in labor; parturition.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Childbirth</ent><br/
-<hw>Child"birth</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The act of
+<hw>Child"birth`</hw> <pr>(-b<etil/rth`)</pr>, <pos>n.</pos> <def>The act of
 bringing forth a child; travail; labor.</def> <rj><au>Jer.
 Taylor.</au></rj><br/
 [<source>1913 Webster</source>]</p>
