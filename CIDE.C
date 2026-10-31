@@ -39741,7 +39741,7 @@ tax.</def> <altsp>[Written also <asp>chevage</asp> and
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chief baron</ent><br/
-<hw>Chief" bar"on</hw> <pr>(?)</pr>. <fld>(Eng. Law)</fld> <def>The
+<hw>Chief" bar"on</hw> <pr>(b<acr/r"<ucr/n)</pr>. <fld>(Eng. Law)</fld> <def>The
 presiding judge of the court of exchequer.</def><br/
 [<source>1913 Webster</source>]</p>
 
