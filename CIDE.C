@@ -39363,7 +39363,7 @@ sophistry.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chiccory</ent><br/
-<hw>Chic"co*ry</hw> <pr>(?)</pr>, <pos>n.</pos> <def>See
+<hw>Chic"co*ry</hw> <pr>(ch<icr/k"<osl/*r<ycr/)</pr>, <pos>n.</pos> <def>See
 <er>Chicory</er>.</def><br/
 [<source>1913 Webster</source>]</p>
 
