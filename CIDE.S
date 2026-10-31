@@ -42602,7 +42602,7 @@ Scott.</au></rj></cs><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shacklock</ent><br/
-<hw>Shack"lock`</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A sort of
+<hw>Shack"lock`</hw> <pr>(sh<acr/k"l<ocr/k`)</pr>, <pos>n.</pos> <def>A sort of
 shackle.</def> <mark>[Obs.]</mark><br/
 [<source>1913 Webster</source>]</p>
 
