@@ -39624,7 +39624,7 @@ angrily.</def><br/
 <p><sn>2.</sn> <def>To make a clamorous noise; to chafe.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><q>As doth a rock againts the <qex>chiding</qex> flood.</q>
+<p><q>As doth a rock against the <qex>chiding</qex> flood.</q>
 <rj><qau>Shak.</qau></rj><br/
 [<source>1913 Webster</source>]</p>
 
