@@ -39858,7 +39858,7 @@ unlawful bargain; traffic in which money is extorted as discount.</def>
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chiff-chaff</ent><br/
-<hw>Chiff"-chaff</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[So called from
+<hw>Chiff"-chaff</hw> <pr>(ch<icr/f"ch<acr/f)</pr>, <pos>n.</pos> <ety>[So called from
 its note.]</ety> <fld>(Zool.)</fld> <def>A species of European warbler
 (<spn>Sylvia hippolais</spn>); -- called also
 <altname>chip-chap</altname>, and
