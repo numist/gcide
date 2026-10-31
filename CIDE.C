@@ -40093,7 +40093,7 @@ Roland</as>.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Childed</ent><br/
-<hw>Child"ed</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Furnished with a
+<hw>Child"ed</hw> <pr>(ch<imac/ld"<ecr/d)</pr>, <pos>a.</pos> <def>Furnished with a
 child.</def> <mark>[Obs.]</mark><br/
 [<source>1913 Webster</source>]</p>
 
