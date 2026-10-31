@@ -40069,7 +40069,7 @@ Addison.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Childbed</ent><br/
-<hw>Child"bed</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The state of a woman
+<hw>Child"bed`</hw> <pr>(-b<ecr/d`)</pr>, <pos>n.</pos> <def>The state of a woman
 bringing forth a child, or being in labor; parturition.</def><br/
 [<source>1913 Webster</source>]</p>
 
