@@ -39442,10 +39442,10 @@ Territory.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chicken</ent><br/
-<hw>Chick"en</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[AS.
-<ets>cicen</ets>, <ets>cyceun</ets>, dim. of <ets>coc</ets> cock; akin
-to LG. <ets>kiken</ets>, <ets>k<uum/ken</ets>, D. <ets>Kieken</ets>,
-<ets>kuiken</ets>, G. <ets>k<uum/chkein</ets>. See <er>Cock</er> the
+<hw>Chick"en</hw> <pr>(ch<icr/k"<ecr/n)</pr>, <pos>n.</pos> <ety>[AS.
+<ets>cicen</ets>, <ets>cycen</ets>, dim. of <ets>coc</ets> cock; akin
+to LG. <ets>kiken</ets>, <ets>k<uum/ken</ets>, D. <ets>kieken</ets>,
+<ets>kuiken</ets>, G. <ets>k<uum/chlein</ets>. See <er>Cock</er> the
 animal.]</ety> <sn>1.</sn> <def>A young bird or fowl, esp. a young
 barnyard fowl.</def><br/
 [<source>1913 Webster</source>]</p>
