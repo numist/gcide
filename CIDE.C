@@ -39292,7 +39292,7 @@ form; stylish; in current fashion, fashionable.</def>
 
 <p><ent>Chica</ent><br/
 \'d8<hw>Chi"ca</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Sp.]</ety> <def>A
-red coloring matter. extracted from the <spn>Bignonia Chica</spn>, used
+red coloring matter, extracted from the <spn>Bignonia Chica</spn>, used
 by some tribes of South American Indians to stain the skin.</def><br/
 [<source>1913 Webster</source>]</p>
 
