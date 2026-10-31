@@ -39433,7 +39433,7 @@ from its cry.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chickasaws</ent><br/
-<hw>Chick"a*saws</hw> <pr>(?)</pr>, <pos>n. pl.</pos>;
+<hw>Chick"a*saws`</hw> <pr>(ch<icr/k"<adot/*s<add/z)</pr>, <pos>n. pl.</pos>;
 <sing><it>sing.</it> <singw>Chickasaw</singw></sing>.
 <fld>(Ethnol.)</fld> <def>A tribe of North American Indians (Southern
 Appalachian) allied to the Choctaws. They formerly occupied the northern
