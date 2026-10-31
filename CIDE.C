@@ -39792,7 +39792,7 @@ accordance with his tastes.</q> <rj><qau>The Century.</qau></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chiefless</ent><br/
-<hw>Chief"less</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Without a chief or
+<hw>Chief"less</hw> <pr>(ch<emac/f"l<ecr/s)</pr>, <pos>a.</pos> <def>Without a chief or
 leader.</def><br/
 [<source>1913 Webster</source>]</p>
 
