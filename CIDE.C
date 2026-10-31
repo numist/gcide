@@ -39653,9 +39653,9 @@ quarrels.</def> <rj><au>Shak.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chidester</ent><br/
-<hw>Chide"ster</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[<ets>Chide</ets> +
+<hw>Chide"ster</hw> <pr>(ch<imac/d"st<etil/r)</pr>, <pos>n.</pos> <ety>[<ets>Chide</ets> +
 <ets>-ster</ets>.]</ety> <def>A female scold.</def>
-<mark>[Obs.]</mark><br/
+<mark>[Obs.]</mark> <rj><au>Chaucer.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chidingly</ent><br/
