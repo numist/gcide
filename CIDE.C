@@ -39797,8 +39797,8 @@ leader.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chiefly</ent><br/
-<hw>Chief"ly</hw> <pr>(?)</pr>, <pos>adv.</pos> <sn>1.</sn> <def>In the
-first place; principally; pre<eum/minently; above; especially.</def><br/
+<hw>Chief"ly</hw> <pr>(ch<emac/f"l<ycr/)</pr>, <pos>adv.</pos> <sn>1.</sn> <def>In the
+first place; principally; pre<eum/minently; above all; especially.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><q>Search through this garden; leave unsearched no nook;<br/
