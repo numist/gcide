@@ -39465,7 +39465,7 @@ cholera.</cd></cs><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chicken-breasted</ent><br/
-<hw>Chick"en-breast`ed</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Having a
+<hw>Chick"en-breast`ed</hw> <pr>(-br<ecr/st`<ecr/d)</pr>, <pos>a.</pos> <def>Having a
 narrow, projecting chest, caused by forward curvature of the vertebral
 column.</def><br/
 [<source>1913 Webster</source>]</p>
