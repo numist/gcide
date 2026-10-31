@@ -40080,7 +40080,7 @@ Taylor.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Childcrowing</ent><br/
-<hw>Child"crow`ing</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Med.)</fld>
+<hw>Child"crow`ing</hw> <pr>(-kr<omac/`<icr/ng)</pr>, <pos>n.</pos> <fld>(Med.)</fld>
 <def>The crowing noise made by children affected with spasm of the
 laryngeal muscles; false croup.</def><br/
 [<source>1913 Webster</source>]</p>
