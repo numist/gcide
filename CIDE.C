@@ -39539,7 +39539,7 @@ also, the marmalade tree or its fruit.</def><br/
 
 <p><ent>Chick-pea</ent><br/
 <hw>Chick"-pea`</hw> <pr>(-p<emac/`)</pr>, <pos>n.</pos> <ety>[See
-<er>Chich</er>.]</ety> <sn>1.</sn> <fld>(Bot.)</fld> <def>A Small
+<er>Chich</er>.]</ety> <sn>1.</sn> <fld>(Bot.)</fld> <def>A
 leguminous plant (<spn>Cicer arietinum</spn>) of Asia, Africa, and the
 south of Europe; the chich; the dwarf pea; the gram.</def><br/
 [<source>1913 Webster</source>]</p>
