@@ -43169,7 +43169,7 @@ limps; a shuffler.</def> <mark>[Obs. or Prov. Eng.]</mark><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shafiite</ent><br/
-<hw>Sha"fi*ite</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A member of one of
+<hw>Sha"fi*ite</hw> <pr>(sh<aum/"f<icr/*<imac/t)</pr>, <pos>n.</pos> <def>A member of one of
 the four sects of the Sunnites, or Orthodox Mohammedans; -- so called
 from its founder, Mohammed al-<xex>Shafe<ium/</xex>.</def><br/
 [<source>1913 Webster</source>]</p>
