@@ -39380,10 +39380,10 @@ chick-pea.]</ety> <fld>(Bot.)</fld> <def>The chick-pea.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chichevache</ent><br/
-\'d8<hw>Chiche"vache`</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.
+\'d8<hw>Chiche"vache`</hw> <pr>(sh<esl/sh"v<acr/sh`)</pr>, <pos>n.</pos> <ety>[F.
 <ets>chiche</ets> lean + <ets>vache</ets> cow.]</ety> <def>A fabulous
 cow of enormous size, whose food was patient wives, and which was
-therefore in very lean condition.</def><br/
+therefore in very lean condition.</def> <rj><au>Chaucer.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chichling vetch</ent><br/
