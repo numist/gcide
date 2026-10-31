@@ -42684,7 +42684,7 @@ ground, and indicating a vein.</def> <rj><au>Raymond.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shaddock</ent><br/
-<hw>Shad"dock</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Said to be so
+<hw>Shad"dock</hw> <pr>(sh<acr/d"d<ucr/k)</pr>, <pos>n.</pos> <ety>[Said to be so
 called from a Captain <ets>Shaddock</ets>, who first brought this fruit
 from the East Indies.]</ety> <fld>(Bot.)</fld> <def>A tree (<spn>Citrus
 decumana</spn>) and its fruit, which is a large species of orange; --
