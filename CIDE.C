@@ -40012,7 +40012,7 @@ plural; <as>as, the <ex>children</ex> of Israel; the <ex>children</ex>
 of Edom</as>.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><sn>3.</sn> <def>One who, by character of practice, shows signs of
+<p><sn>3.</sn> <def>One who, by character or practice, shows signs of
 relationship to, or of the influence of, another; one closely connected
 with a place, occupation, character, etc.; <as>as, a <ex>child</ex> of
 God; a <ex>child</ex> of the devil; a <ex>child</ex> of disobedience; a
@@ -40023,16 +40023,16 @@ God; a <ex>child</ex> of the devil; a <ex>child</ex> of disobedience; a
 <mark>[Obs.]</mark> <rj><au>Chaucer.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
-<p><sn>5.</sn> <def>A young person of either sex. esp. one between
+<p><sn>5.</sn> <def>A young person of either sex, esp. one between
 infancy and youth; hence, one who exhibits the characteristics of a very
 young person, as innocence, obedience, trustfulness, limited
 understanding, etc.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><q>When I was <qex>child</qex>. I spake as a <qex>child</qex>, I
+<p><q>When I was a <qex>child</qex>, I spake as a <qex>child</qex>, I
 understood as a <qex>child</qex>, I thought as a <qex>child</qex>; but
-when I became a man, I put away childish things.</q> <rj><qau>1. Cor.
-xii. 11.</qau></rj><br/
+when I became a man, I put away childish things.</q> <rj><qau>1 Cor.
+xiii. 11.</qau></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><sn>6.</sn> <def>A female infant.</def> <mark>[Obs.]</mark><br/
