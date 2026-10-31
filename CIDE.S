@@ -43033,7 +43033,7 @@ detective <ex>shadows</ex> a criminal</as>.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shadowiness</ent><br/
-<hw>Shad"ow*i*ness</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The quality or
+<hw>Shad"ow*i*ness</hw> <pr>(-<icr/*n<ecr/s)</pr>, <pos>n.</pos> <def>The quality or
 state of being shadowy.</def><br/
 [<source>1913 Webster</source>]</p>
 
