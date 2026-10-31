@@ -43296,7 +43296,7 @@ motion.</def><br/
 <p><ent>Shaftment</ent><br/
 <ent>Shaftman</ent><br/
 <mhw>{ <hw>Shaft"man</hw> <pr>(-m<ait/n)</pr>, <hw>Shaft"ment</hw>
-<pr>(?)</pr>, }</mhw> <pos>n.</pos> <ety>[AS.
+<pr>(-ment)</pr>, }</mhw> <pos>n.</pos> <ety>[AS.
 <ets>sceaftmund</ets>.]</ety> <def>A measure of about six inches.</def>
 <mark>[Obs.]</mark><br/
 [<source>1913 Webster</source>]</p>
