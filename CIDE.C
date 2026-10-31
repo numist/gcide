@@ -39270,7 +39270,7 @@ crystal.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chibbal</ent><br/
-<hw>Chib"bal</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Bot.)</fld> <def>See
+<hw>Chib"bal</hw> <pr>(ch<icr/b"b<ait/l)</pr>, <pos>n.</pos> <fld>(Bot.)</fld> <def>See
 <er>Cibol</er>.</def><br/
 [<source>1913 Webster</source>]</p>
 
