@@ -42643,7 +42643,7 @@ fishes, as the gizzard shad (see under <er>Gizzard</er>), called also
 <altname>winter shad</altname>.</note><br/
 [<source>1913 Webster</source>]</p>
 
-<p><cs><mcol><col><b>Hardboaded shad</b></col>, <it>or</it>
+<p><cs><mcol><col><b>Hardheaded shad</b></col>, <it>or</it>
 <col><b>Yellow-tailed shad</b></col></mcol>, <cd>the menhaden.</cd> --
 <mcol><col><b>Hickory shad</b></col>, <it>or</it> <col><b>Tailor
 shad</b></col></mcol>, <cd>the <er>mattowacca</er>.</cd> --
