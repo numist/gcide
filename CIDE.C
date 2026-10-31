@@ -39659,7 +39659,7 @@ quarrels.</def> <rj><au>Shak.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chidingly</ent><br/
-<hw>Chid"ing*ly</hw> <pr>(?)</pr>, <pos>adv.</pos> <def>In a chiding or
+<hw>Chid"ing*ly</hw> <pr>(ch<imac/d"<icr/ng*l<ycr/)</pr>, <pos>adv.</pos> <def>In a chiding or
 reproving manner.</def><br/
 [<source>1913 Webster</source>]</p>
 
