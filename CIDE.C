@@ -39277,7 +39277,7 @@ crystal.</def><br/
 <p><ent>Chibouk</ent><br/
 <ent>Chibouque</ent><br/
 <mhw>{ \'d8<hw>Chi*bouque"</hw>, <hw>Chi*bouk"</hw> }</mhw>
-<pr>(ch<isl/*b<oomac/k")</pr>, <pos>n.</pos> <ety>[F. <ets>chibouque</ets>, fr.
+<pr>(ch<icr/*b<oomac/k")</pr>, <pos>n.</pos> <ety>[F. <ets>chibouque</ets>, fr.
 Turk.]</ety> <def>A Turkish pipe, usually with a mouthpiece of amber, a
 stem, four or five feet long and not pliant, of some valuable wood, and
 a bowl of baked clay.</def><br/
