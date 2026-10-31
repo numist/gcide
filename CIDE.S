@@ -43164,8 +43164,8 @@ fifty.</cd> <mark>[Colloq.]</mark> -- <col><b>To keep shady</b></col>,
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shaffler</ent><br/
-<hw>Shaf"fler</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A hobbler; one who
-limps; a shuffer.</def> <mark>[Obs. or Prov. Eng.]</mark><br/
+<hw>Shaf"fler</hw> <pr>(-fl<etil/r)</pr>, <pos>n.</pos> <def>A hobbler; one who
+limps; a shuffler.</def> <mark>[Obs. or Prov. Eng.]</mark><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shafiite</ent><br/
