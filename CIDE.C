@@ -1,6 +1,8 @@
 <-- This file is part 3 of the GNU version of
     The Collaborative International Dictionary of English (GCIDE)
 
+\'d8<hw>Chic</hw> <pr>(sh<emac/k)</pr>, <pos>n.</pos> <ety>[F.]</ety>
+<def>Good form; style.</def> <mark>[Slang]</mark><br/
     Copyright (C) 1992-2012 Patrick J. Cassidy
     Copyright (C) 2012-2024 Sergey Poznyakoff
 
