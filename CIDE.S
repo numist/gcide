@@ -43099,7 +43099,7 @@ and fictitious nature, in the persons of Sin and Death.</q>
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shadrach</ent><br/
-<hw>Sha"drach</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Metal.)</fld>
+<hw>Sha"drach</hw> <pr>(sh<amac/"dr<acr/k)</pr>, <pos>n.</pos> <fld>(Metal.)</fld>
 <def>A mass of iron on which the operation of smelting has failed of its
 intended effect; -- so called from <xex>Shadrach</xex>, one of the three
 Hebrews who came forth unharmed from the fiery furnace of
