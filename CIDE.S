@@ -42865,7 +42865,7 @@ shaded.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shader</ent><br/
-<hw>Shad"er</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One who, or that
+<hw>Shad"er</hw> <pr>(sh<amac/d"<etil/r)</pr>, <pos>n.</pos> <def>One who, or that
 which, shades.</def><br/
 [<source>1913 Webster</source>]</p>
 
