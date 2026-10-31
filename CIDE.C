@@ -39845,10 +39845,10 @@ regard.</def> <mark>[Obs.]</mark> <au>Chaucer.</au><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chievance</ent><br/
-<hw>Chiev"ance</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[OF.
-<ets>chevance</ets> property, equiv. To <ets>chevisance</ets>, fr.
+<hw>Chiev"ance</hw> <pr>(ch<emac/v"<ait/ns)</pr>, <pos>n.</pos> <ety>[OF.
+<ets>chevance</ets> property, equiv. to <ets>chevisance</ets>, fr.
 <ets>chevir</ets> to accomplish. See <er>Chevisance</er>.]</ety> <def>An
-unlawful bargain; traffic in which money is exported as discount.</def>
+unlawful bargain; traffic in which money is extorted as discount.</def>
 <mark>[Obs.]</mark> <rj><au>Bacon.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
