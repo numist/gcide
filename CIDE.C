@@ -39643,7 +39643,7 @@ angrily.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chider</ent><br/
-<hw>Chid"er</hw> <pr>(?)</pr>, <pos>n.</pos> <def>One who chides or
+<hw>Chid"er</hw> <pr>(-<etil/r)</pr>, <pos>n.</pos> <def>One who chides or
 quarrels.</def> <rj><au>Shak.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
