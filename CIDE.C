@@ -39314,9 +39314,9 @@ California.</def><br/
 [<source>Webster 1913 Suppl.</source>]</p>
 
 <p><ent>Chicane</ent><br/
-<hw>Chi*cane"</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F., prob. earlier
+<hw>Chi*cane"</hw> <pr>(sh<icr/*k<amac/n")</pr>, <pos>n.</pos> <ety>[F., prob. earlier
 meaning a <ets>dispute</ets>, orig. in the game of mall (F.
-<er>mail</er>), fr. LGr. <?/ the game of mall, fr Pers
+<ets>mail</ets>), fr. LGr. <grk>tzyka`nion</grk> the game of mall, fr. Pers.
 <ets>chaug<amac/n</ets> club or bat; or possibly ultimately fr. L.
 <ets>ciccus</ets> a trifle.]</ety> <sn>1.</sn> <def>The use of artful
 subterfuge, designed to draw away attention from the merits of a case or
