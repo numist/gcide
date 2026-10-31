@@ -39293,12 +39293,12 @@ form; stylish; in current fashion, fashionable.</def>
 [<source>Webster 1913 Suppl.</source> + <source>PJC</source>]</p>
 
 <p><ent>Chica</ent><br/
-\'d8<hw>Chi"ca</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Sp.]</ety> <def>A
+\'d8<hw>Chi"ca</hw> <pr>(ch<emac/"k<adot/)</pr>, <pos>n.</pos> <ety>[Sp.]</ety> <def>A
 red coloring matter, extracted from the <spn>Bignonia Chica</spn>, used
 by some tribes of South American Indians to stain the skin.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><sn>2.</sn> <def>A fermented liquor or beer made in South American
+<p><sn>2.</sn> <def>A fermented liquor or beer made in South America
 from a decoction of maize.</def><br/
 [<source>1913 Webster</source>]</p>
 
