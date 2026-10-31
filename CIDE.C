@@ -39839,7 +39839,7 @@ chieftain.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chierte</ent><br/
-<hw>Chier"te</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[OF.
+<hw>Chier"te</hw> <pr>(ch<emac/r"t<esl/)</pr>, <pos>n.</pos> <ety>[OF.
 <ets>chert<eacute/</ets>. See <er>Charity</er>.]</ety> <def>Love; tender
 regard.</def> <mark>[Obs.]</mark> <au>Chaucer.</au><br/
 [<source>1913 Webster</source>]</p>
