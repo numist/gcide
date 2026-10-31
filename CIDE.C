@@ -39479,7 +39479,7 @@ money.</def><br/
 <p><ent>Chicken-hearted</ent><br/
 <ent>chickenhearted</ent><br/
 <mhw><hw>chickenhearted</hw>, <hw>Chick"en-heart`ed</hw></mhw>
-<pr>(?)</pr>, <pos>a.</pos> <def>Timid; fearful; cowardly; easily
+<pr>(-h<aum/rt`<ecr/d)</pr>, <pos>a.</pos> <def>Timid; fearful; cowardly; easily
 frightened.</def> <rj><au>Bunyan.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
