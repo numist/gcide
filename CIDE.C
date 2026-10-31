@@ -39415,7 +39415,7 @@ endearment.</def> <rj><au>Shak.</au></rj><br/
 [<source>PJC</source>]</p>
 
 <p><ent>Chickabiddy</ent><br/
-<hw>Chick"a*bid`dy</hw> <pr>(?)</pr>, <pos>n.</pos> <def>A chicken; a
+<hw>Chick"a*bid`dy</hw> <pr>(-<adot/*b<icr/d`d<ycr/)</pr>, <pos>n.</pos> <def>A chicken; a
 fowl; also, a trivial term of endearment for a child.</def><br/
 [<source>1913 Webster</source>]</p>
 
