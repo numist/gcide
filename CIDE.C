@@ -40063,7 +40063,7 @@ young.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Childbearing</ent><br/
-<hw>Child"bear`ing</hw> <pr>(?)</pr>, <pos>n.</pos> <def>The act of
+<hw>Child"bear`ing</hw> <pr>(-b<acir/r`<icr/ng)</pr>, <pos>n.</pos> <def>The act of
 producing or bringing forth children; parturition.</def> <rj><au>Milton.
 Addison.</au></rj><br/
 [<source>1913 Webster</source>]</p>
