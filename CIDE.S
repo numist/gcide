@@ -42937,7 +42937,7 @@ follower.</def><br/
 
 <p><sn>6.</sn> <def>A spirit; a ghost; a shade; a phantom.</def>
 <ldquo/Hence, horrible <xex>shadow</xex>!<rdquo/
-<rj><au>Shak.</au></rj><br/
+<mark>[Obs.]</mark> <rj><au>Shak.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><sn>7.</sn> <def>An imperfect and faint representation; adumbration;
@@ -42962,7 +42962,7 @@ i. 17.</au></rj><br/
 invited.</def> <mark>[A Latinism]</mark> <rj><au>Nares.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
-<p><q>I must not have my board pastered with <qex>shadows</qex><br/
+<p><q>I must not have my board pestered with <qex>shadows</qex><br/
 That under other men's protection break in<br/
 Without invitement.</q> <rj><qau>Massinger.</qau></rj><br/
 [<source>1913 Webster</source>]</p>
@@ -42974,11 +42974,11 @@ xxiii. 4.</au></rj></cs><br/
 
 <p><ent>Shadow</ent><br/
 <hw>Shad"ow</hw>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p. p.</pos>
-<conjf>Shadowed</conjf> <pr>(?)</pr>; <pos>p. pr. & vb. n.</pos>
+<conjf>Shadowed</conjf> <pr>(-<osl/d)</pr>; <pos>p. pr. & vb. n.</pos>
 <conjf>Shadowing</conjf>.]</vmorph> <ety>[OE. <ets>shadowen</ets>, AS.
-<ets>sceadwian</ets>. See <er>adow</er>, <pos>n.</pos>]</ety>
+<ets>sceadwian</ets>. See <er>Shadow</er>, <pos>n.</pos>]</ety>
 <sn>1.</sn> <def>To cut off light from; to put in shade; to shade; to
-throw a shadow upon; to overspead with obscurity.</def><br/
+throw a shadow upon; to overspread with obscurity.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><q>The warlike elf much wondered at this tree,<br/
@@ -43023,7 +43023,7 @@ hence, to represent typically.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><q>Why sad?<br/
-I must not see the face O love thus <qex>shadowed</qex>.</q>
+I must not see the face I love thus <qex>shadowed</qex>.</q>
 <rj><qau>Beau. & Fl.</qau></rj><br/
 [<source>1913 Webster</source>]</p>
 
