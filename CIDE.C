@@ -39853,7 +39853,7 @@ unlawful bargain; traffic in which money is extorted as discount.</def>
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chieve</ent><br/
-<hw>Chieve</hw> <pr>(?)</pr>, <pos>v. i.</pos> <def>See <er>Cheve</er>,
+<hw>Chieve</hw> <pr>(ch<emac/v)</pr>, <pos>v. i.</pos> <def>See <er>Cheve</er>,
 <pos>v. i.</pos></def> <mark>[Obs.]</mark><br/
 [<source>1913 Webster</source>]</p>
 
