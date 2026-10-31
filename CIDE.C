@@ -39563,10 +39563,10 @@ fowls.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chicory</ent><br/
-<hw>Chic"o*ry</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F.
+<hw>Chic"o*ry</hw> <pr>(ch<icr/k"<osl/*r<ycr/)</pr>, <pos>n.</pos> <ety>[F.
 <ets>chicor<eacute/e</ets>, earlier also <ets>cichor<eacute/e</ets>, L.
-<ets>cichorium</ets>, fr. Gr. <ets><?/</ets>, <ets><?/</ets>,
-<ets>Cf</ets>. <er>Succory</er>.]</ety> <sn>1.</sn> <fld>(Bot.)</fld>
+<ets>cichorium</ets>, fr. Gr. <grk>ki`chora</grk>,
+<grk>kicho`reia</grk>. Cf. <er>Succory</er>.]</ety> <sn>1.</sn> <fld>(Bot.)</fld>
 <def>A branching perennial plant (<spn>Cichorium Intybus</spn>) with
 bright blue flowers, growing wild in Europe, Asia, and America; also
 cultivated for its roots and as a salad plant; succory; wild endive. See
