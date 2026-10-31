@@ -39664,10 +39664,10 @@ reproving manner.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chief</ent><br/
-<hw>Chief</hw> <pr>(ch<emac/n)</pr>, <pos>n.</pos> <ety>[OE.
-<ets>chief</ets>, <ets>chef</ets>, OF. chief, F. <ets>chef</ets>, fr. L.
+<hw>Chief</hw> <pr>(ch<emac/f)</pr>, <pos>n.</pos> <ety>[OE.
+<ets>chief</ets>, <ets>chef</ets>, OF. <ets>chief</ets>, F. <ets>chef</ets>, fr. L.
 <ets>caput</ets> head, possibly akin to E. <ets>head</ets>. Cf.
-<er>Captain</er>, <er>Chapter</er>]</ety> <sn>1.</sn> <def>The head or
+<er>Captain</er>, <er>Chapter</er>.]</ety> <sn>1.</sn> <def>The head or
 leader of any body of men; a commander, as of an army; a head man, as of
 a tribe, clan, or family; a person in authority who directs the work of
 others; the principal actor or agent.</def><br/
@@ -39677,8 +39677,8 @@ others; the principal actor or agent.</def><br/
 portion.</def><br/
 [<source>1913 Webster</source>]</p>
 
-<p><q>The <qex>chief</qex> of the things which should be utterly
-destroyed.</q> <rj><qau>1 Sam. xv. 21</qau></rj><br/
+<p><q>The <qex>chief</qex> of the things which should have been utterly
+destroyed.</q> <rj><qau>1 Sam. xv. 21.</qau></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><sn>3.</sn> <fld>(Her.)</fld> <def>The upper third part of the field.
@@ -39700,7 +39700,7 @@ term <xex>chief</xex> is now more usually applied to one who is a head
 man, leader, or commander in civil or military affairs, or holds a
 hereditary or acquired rank in a tribe or clan; as, the <xex>chief</xex>
 of police; the <xex>chief</xex> of an Indian tribe. A
-<xex>chieftain</xex> is the chief of a clan or tribe , or a military
+<xex>chieftain</xex> is the chief of a clan or tribe, or a military
 leader. A <xex>commander</xex> directs the movements of or has control
 over a body of men, as a military or naval force. A <xex>leader</xex> is
 one whom men follow, as in a political party, a legislative body, a
@@ -39711,7 +39711,7 @@ gives direction in particular enterprises.</usage><br/
 <p><ent>Chief</ent><br/
 <hw>Chief</hw>, <pos>a.</pos> <sn>1.</sn> <def>Highest in office or
 rank; principal; head.</def> <ldquo/<xex>Chief</xex> rulers.<rdquo/
-<rj><au>John. xii. 42.</au></rj><br/
+<rj><au>John xii. 42.</au></rj><br/
 [<source>1913 Webster</source>]</p>
 
 <p><sn>2.</sn> <def>Principal or most eminent in any quality or action;
