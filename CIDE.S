@@ -43112,7 +43112,7 @@ Nebuchadnezzar. (See <au>Dan. iii. 26, 27.</au>)</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shad-waiter</ent><br/
-<hw>Shad"-wait`er</hw> <pr>(?)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
+<hw>Shad"-wait`er</hw> <pr>(-w<amac/t`<etil/r)</pr>, <pos>n.</pos> <fld>(Zool.)</fld>
 <def>A lake whitefish; the roundfish. See <er>Roundfish</er>.</def><br/
 [<source>1913 Webster</source>]</p>
 
