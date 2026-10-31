@@ -43158,7 +43158,7 @@ fifty.</cd> <mark>[Colloq.]</mark> -- <col><b>To keep shady</b></col>,
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shaffle</ent><br/
-<hw>Shaf"fle</hw> <pr>(?)</pr>, <pos>v. i.</pos> <ety>[See
+<hw>Shaf"fle</hw> <pr>(sh<acr/f"f'l)</pr>, <pos>v. i.</pos> <ety>[See
 <er>Shuffle</er>.]</ety> <def>To hobble or limp; to shuffle.</def>
 <mark>[Obs. or Prov. Eng.]</mark><br/
 [<source>1913 Webster</source>]</p>
