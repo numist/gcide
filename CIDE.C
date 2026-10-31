@@ -39975,7 +39975,7 @@ believed to antedate Aztec civilization.</def><br/
 [<source>WordNet 1.5</source>]</p>
 
 <p><ent>Chikara</ent><br/
-\'d8<hw>Chi*ka"ra</hw> <pr>(<?/)</pr>, <pos>n.</pos> <ety>[Hind.]</ety>
+\'d8<hw>Chi*ka"ra</hw> <pr>(ch<esl/*k<aum/"r<adot/)</pr>, <pos>n.</pos> <ety>[Hind.]</ety>
 <fld>(Zool.)</fld> <sd>(a)</sd> <def>The goat antelope (<spn>Tragops
 Bennettii</spn>) of India.</def> <sd>(b)</sd> <def>The Indian
 four-horned antelope (<spn>Tetraceros quadricornis</spn>).</def><br/
