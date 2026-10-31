@@ -42855,7 +42855,7 @@ Gurney.</qau></rj><br/
 [<source>Webster 1913 Suppl.</source>]</p>
 
 <p><ent>Shadeful</ent><br/
-<hw>Shade"ful</hw> <pr>(?)</pr>, <pos>a.</pos> <def>Full of shade;
+<hw>Shade"ful</hw> <pr>(-f<usdot/l)</pr>, <pos>a.</pos> <def>Full of shade;
 shady.</def><br/
 [<source>1913 Webster</source>]</p>
 
