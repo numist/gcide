@@ -39388,8 +39388,8 @@ therefore in very lean condition.</def> <rj><au>Chaucer.</au></rj><br/
 
 <p><ent>Chichling vetch</ent><br/
 <ent>Chichling</ent><br/
-<mhw>{ <hw>Chich"ling</hw> <pr>(?)</pr>, <hw>Chich"ling vetch`</hw>
-<pr>(?)</pr>, }</mhw> <pos>n.</pos> <ety>[<ets>Chich</ets> +
+<mhw>{ <hw>Chich"ling</hw> <pr>(ch<icr/ch"l<icr/ng)</pr>, <hw>Chich"ling vetch`</hw>
+<pr>(v<ecr/ch`)</pr>, }</mhw> <pos>n.</pos> <ety>[<ets>Chich</ets> +
 <ets>-ling</ets>.]</ety> <fld>(Bot.)</fld> <def>A leguminous plant
 (<spn>Lathyrus sativus</spn>), with broad flattened seeds which are
 sometimes used for food.</def><br/
