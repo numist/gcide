@@ -42571,8 +42571,8 @@ of spines in some fishes.</cd></cs><br/
 <p><-- p. 1321 --></p>
 
 <p><ent>Shackle</ent><br/
-<hw>Shac"kle</hw> <pr>(?)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p.
-p.</pos> <conjf>Shackled</conjf> <pr>(?)</pr>; <pos>p. pr. & vb.
+<hw>Shac"kle</hw> <pr>(sh<acr/k"k'l)</pr>, <pos>v. t.</pos> <vmorph>[<pos>imp. & p.
+p.</pos> <conjf>Shackled</conjf> <pr>(-k'ld)</pr>; <pos>p. pr. & vb.
 n.</pos> <conjf>Shackling</conjf>.]</vmorph> <sn>1.</sn> <def>To tie or
 confine the limbs of, so as to prevent free motion; to bind with
 shackles; to fetter; to chain.</def><br/
