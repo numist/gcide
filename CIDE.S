@@ -42990,7 +42990,7 @@ So fair and great, that <qex>shadowed</qex> all the ground.</q>
 <mark>[R.]</mark><br/
 [<source>1913 Webster</source>]</p>
 
-<p><q>Let every soldier hew him down a bough.<br/
+<p><q>Let every soldier hew him down a bough,<br/
 And bear't before him; thereby shall we <qex>shadow</qex><br/
 The numbers of our host.</q> <rj><qau>Shak.</qau></rj><br/
 [<source>1913 Webster</source>]</p>
