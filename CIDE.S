@@ -42665,7 +42665,7 @@ rivers.</cd> -- <col><b>Trout shad</b></col>, <cd>the squeteague.</cd>
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shadbird</ent><br/
-<hw>Shad"bird`</hw> <pr>(sh<acr/d"b<etil/rd)</pr>, <pos>n.</pos>
+<hw>Shad"bird`</hw> <pr>(-b<etil/rd`)</pr>, <pos>n.</pos>
 <fld>(Zool.)</fld> <sd>(a)</sd> <def>The American, or Wilson's, snipe.
 See under <er>Snipe</er>. So called because it appears at the same time
 as the shad.</def> <sd>(b)</sd> <def>The common European
