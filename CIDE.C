@@ -39770,7 +39770,7 @@ curious family <fam>Lagomyid<ae/</fam>.</note><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chief justice</ent><br/
-<hw>Chief" jus"tice</hw> <pr>(?)</pr>. <def>The presiding justice, or
+<hw>Chief" jus"tice</hw> <pr>(j<ucr/s"t<icr/s)</pr>. <def>The presiding justice, or
 principal judge, of a court.</def><br/
 [<source>1913 Webster</source>]</p>
 
