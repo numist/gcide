@@ -43117,8 +43117,8 @@ Nebuchadnezzar. (See <au>Dan. iii. 26, 27.</au>)</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Shady</ent><br/
-<hw>Shad"y</hw> <pr>(?)</pr>, <pos>a.</pos> <amorph>[<pos>Compar.</pos>
-<adjf>Shadier</adjf> <pr>(?)</pr>; <pos>superl.</pos>
+<hw>Shad"y</hw> <pr>(sh<amac/d"<ycr/)</pr>, <pos>a.</pos> <amorph>[<pos>Compar.</pos>
+<adjf>Shadier</adjf> <pr>(-<icr/*<etil/r)</pr>; <pos>superl.</pos>
 <adjf>Shadiest</adjf>.]</amorph> <sn>1.</sn> <def>Abounding in shade or
 shades; overspread with shade; causing shade.</def><br/
 [<source>1913 Webster</source>]</p>
