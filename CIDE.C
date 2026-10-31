@@ -39983,7 +39983,7 @@ four-horned antelope (<spn>Tetraceros quadricornis</spn>).</def><br/
 
 <p><ent>chilblains</ent><br/
 <ent>Chilblain</ent><br/
-<mhw><hw>Chil"blain`</hw>, <hw>chil"blains</hw></mhw> <pr>(?)</pr>,
+<mhw><hw>Chil"blain`</hw> <pr>(ch<icr/l"bl<amac/n`)</pr>, <hw>chil"blains</hw></mhw>,
 <pos>n.</pos> <ety>[<ets>Chill</ets> + <ets>Blain</ets>.]</ety> <def>A
 blain, sore, or inflammatory swelling of the feet or hands, produced by
 exposure to cold, and attended by itching, pain, and sometimes
