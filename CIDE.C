@@ -39375,7 +39375,7 @@ chick-pea.]</ety> <fld>(Bot.)</fld> <def>The chick-pea.</def><br/
 [<source>1913 Webster</source>]</p>
 
 <p><ent>Chicha</ent><br/
-\'d8<hw>Chi"cha</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[Sp.]</ety>
+\'d8<hw>Chi"cha</hw> <pr>(ch<emac/"ch<adot/)</pr>, <pos>n.</pos> <ety>[Sp.]</ety>
 <def>See <er>Chica</er>.</def><br/
 [<source>1913 Webster</source>]</p>
 
