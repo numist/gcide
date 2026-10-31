@@ -39315,8 +39315,8 @@ California.</def><br/
 <hw>Chi*cane"</hw> <pr>(?)</pr>, <pos>n.</pos> <ety>[F., prob. earlier
 meaning a <ets>dispute</ets>, orig. in the game of mall (F.
 <er>mail</er>), fr. LGr. <?/ the game of mall, fr Pers
-<ets>chaug<amac/n</ets> club or bat; or possibly ultimated fr. L.
-<ets>ciccus</ets> a trible.]</ety> <sn>1.</sn> <def>The use of artful
+<ets>chaug<amac/n</ets> club or bat; or possibly ultimately fr. L.
+<ets>ciccus</ets> a trifle.]</ety> <sn>1.</sn> <def>The use of artful
 subterfuge, designed to draw away attention from the merits of a case or
 question; -- specifically applied to legal proceedings; trickery;
 chicanery; caviling; sophistry.</def> <rj><au>Prior.</au></rj><br/
